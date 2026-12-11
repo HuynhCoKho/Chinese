@@ -71,9 +71,9 @@
     }
     .topright{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
     /* Pages: compact account header */
-    .topright{max-width:100%;min-width:0}
-    .topright .course-select{max-width:min(240px,100%)}
-    .user-actions{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;min-width:0;max-width:100%}
+    .topright{max-width:100%;min-width:0;flex-wrap:nowrap}
+    .topright .course-select{flex:1 1 160px;min-width:0;max-width:240px}
+    .user-actions{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;flex:0 1 auto;min-width:0;max-width:100%}
     .user-actions .user-pill{max-width:220px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .user-actions .btn{flex-shrink:0;white-space:nowrap}
     /* End compact account header */
