@@ -4,6 +4,8 @@
 
 Gồm tài khoản học viên, chọn khóa học, giáo trình từng ngày, bài tập, sổ tay từ vựng, flashcard, luyện hội thoại, kiểm tra, hồ sơ và báo cáo tiến độ. Giao diện, nội dung hiển thị và logic học tập được chuyển từ ứng dụng Apps Script hiện có.
 
+Riêng thanh đầu trang Pages được thu gọn theo yêu cầu: tên người dùng và nút Đăng xuất luôn nằm cạnh nhau trên một hàng; tên dài được rút gọn khi màn hình hẹp, còn ô chọn khóa học có thể xuống hàng riêng.
+
 ## Dữ liệu dùng chung
 
 GitHub Pages phục vụ HTML/CSS/JavaScript. Google Apps Script xử lý đăng nhập và đọc/ghi Google Sheet riêng tư. Hai giao diện dùng cùng tài khoản và dữ liệu học tập; phiên đăng nhập lưu riêng theo từng website.

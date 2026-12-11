@@ -70,6 +70,13 @@
       background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);box-shadow:var(--shadow);
     }
     .topright{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    /* Pages: compact account header */
+    .topright{max-width:100%;min-width:0}
+    .topright .course-select{max-width:min(240px,100%)}
+    .user-actions{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;min-width:0;max-width:100%}
+    .user-actions .user-pill{max-width:220px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .user-actions .btn{flex-shrink:0;white-space:nowrap}
+    /* End compact account header */
     .eyebrow{color:var(--green);font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
     .topbar h1{margin:5px 0 0;font-size:25px}
     .user-pill{
@@ -257,8 +264,10 @@
       <div><div class="eyebrow">PERSONAL MANDARIN LEARNING</div><h1 id="pageTitle">Chào mừng trở lại!</h1></div>
       <div class="topright">
         <select class="field course-select" id="courseSelect" title="Chọn khóa học" onchange="switchCourse(this.value)"><option>Đang tải...</option></select>
-        <div class="user-pill" id="userName">👤 Học viên</div>
-        <button class="btn ghost small" onclick="logout()">⎋ Đăng xuất</button>
+        <div class="user-actions">
+          <div class="user-pill" id="userName">👤 Học viên</div>
+          <button class="btn ghost small" onclick="logout()">⎋ Đăng xuất</button>
+        </div>
       </div>
     </header>
 
