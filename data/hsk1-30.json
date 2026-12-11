@@ -171,7 +171,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "谢谢您！",
+            "prompt": "Người nói đang làm gì?",
             "options": [
               "Cảm ơn",
               "Xin lỗi",
@@ -179,11 +179,11 @@
             ],
             "answer": 0,
             "explanation": "谢谢 là lời cảm ơn; 您 thể hiện kính trọng.",
-            "audio": "Người nói đang làm gì?"
+            "audio": "谢谢您！"
           },
           {
             "kind": "listening",
-            "prompt": "对不起！",
+            "prompt": "Nên đáp lại thế nào?",
             "options": [
               "谢谢",
               "没关系",
@@ -191,11 +191,11 @@
             ],
             "answer": 1,
             "explanation": "没关系 đáp lời xin lỗi, nghĩa là không sao.",
-            "audio": "Nên đáp lại thế nào?"
+            "audio": "对不起！"
           },
           {
             "kind": "listening",
-            "prompt": "你好！再见！",
+            "prompt": "Lời nào được nói sau cùng?",
             "options": [
               "Xin chào",
               "Cảm ơn",
@@ -203,7 +203,7 @@
             ],
             "answer": 2,
             "explanation": "再见 đứng cuối, là lời tạm biệt.",
-            "audio": "Lời nào được nói sau cùng?"
+            "audio": "你好！再见！"
           },
           {
             "kind": "reading",
@@ -391,7 +391,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "你好，我叫安。",
+            "prompt": "Tên người nói là gì?",
             "options": [
               "安",
               "中国",
@@ -399,11 +399,11 @@
             ],
             "answer": 0,
             "explanation": "叫安 cho biết tên là An, không phải quốc tịch hay ngôn ngữ.",
-            "audio": "Tên người nói là gì?"
+            "audio": "你好，我叫安。"
           },
           {
             "kind": "listening",
-            "prompt": "你是中国人吗？不是。",
+            "prompt": "Người trả lời có phải người Trung Quốc không?",
             "options": [
               "Chưa có tên",
               "Không",
@@ -411,11 +411,11 @@
             ],
             "answer": 1,
             "explanation": "不是 phủ định 是; câu trả lời là không.",
-            "audio": "Người trả lời có phải người Trung Quốc không?"
+            "audio": "你是中国人吗？不是。"
           },
           {
             "kind": "listening",
-            "prompt": "我叫明，你呢？",
+            "prompt": "你呢 ở đây muốn biết điều gì?",
             "options": [
               "Quốc tịch của người nghe",
               "Ngôn ngữ người nghe biết",
@@ -423,7 +423,7 @@
             ],
             "answer": 2,
             "explanation": "呢 hỏi lại chủ đề vừa nói là tên.",
-            "audio": "你呢 ở đây muốn biết điều gì?"
+            "audio": "我叫明，你呢？"
           },
           {
             "kind": "reading",
@@ -608,7 +608,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "二十五",
+            "prompt": "Số nào được đọc?",
             "options": [
               "25",
               "52",
@@ -616,11 +616,11 @@
             ],
             "answer": 0,
             "explanation": "二十 là20, thêm 五 thành25.",
-            "audio": "Số nào được đọc?"
+            "audio": "二十五"
           },
           {
             "kind": "listening",
-            "prompt": "一百",
+            "prompt": "Số nào được đọc?",
             "options": [
               "101",
               "100",
@@ -628,11 +628,11 @@
             ],
             "answer": 1,
             "explanation": "一百 là100; không có 零一 phía sau.",
-            "audio": "Số nào được đọc?"
+            "audio": "一百"
           },
           {
             "kind": "listening",
-            "prompt": "八，零，三，九。",
+            "prompt": "Chuỗi chữ số nào đúng?",
             "options": [
               "8309",
               "8093",
@@ -640,7 +640,7 @@
             ],
             "answer": 2,
             "explanation": "Đọc từng chữ số: 八8、零0、三3、九9.",
-            "audio": "Chuỗi chữ số nào đúng?"
+            "audio": "八，零，三，九。"
           },
           {
             "kind": "reading",
@@ -830,7 +830,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "这是我爸爸，这是我妈妈。",
+            "prompt": "Người nói giới thiệu ai?",
             "options": [
               "Bố và mẹ",
               "Anh và chị",
@@ -838,11 +838,11 @@
             ],
             "answer": 0,
             "explanation": "爸爸 là bố, 妈妈 là mẹ.",
-            "audio": "Người nói giới thiệu ai?"
+            "audio": "这是我爸爸，这是我妈妈。"
           },
           {
             "kind": "listening",
-            "prompt": "她不是姐姐，她是妹妹。",
+            "prompt": "Quan hệ được xác nhận là gì?",
             "options": [
               "Mẹ",
               "Em gái",
@@ -850,11 +850,11 @@
             ],
             "answer": 1,
             "explanation": "不是姐姐 phủ định chị gái, sau đó xác nhận 妹妹.",
-            "audio": "Quan hệ được xác nhận là gì?"
+            "audio": "她不是姐姐，她是妹妹。"
           },
           {
             "kind": "listening",
-            "prompt": "我和哥哥学习汉语。",
+            "prompt": "Ai cùng người nói học tiếng Hán?",
             "options": [
               "Em trai",
               "Bố",
@@ -862,7 +862,7 @@
             ],
             "answer": 2,
             "explanation": "哥哥 là anh trai; 弟弟 mới là em trai.",
-            "audio": "Ai cùng người nói học tiếng Hán?"
+            "audio": "我和哥哥学习汉语。"
           },
           {
             "kind": "reading",
@@ -1048,7 +1048,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我家有四口人。",
+            "prompt": "Gia đình có mấy người?",
             "options": [
               "4",
               "2",
@@ -1056,11 +1056,11 @@
             ],
             "answer": 0,
             "explanation": "四口人 nghĩa là bốn người trong gia đình.",
-            "audio": "Gia đình có mấy người?"
+            "audio": "我家有四口人。"
           },
           {
             "kind": "listening",
-            "prompt": "我有两本书。",
+            "prompt": "Có bao nhiêu quyển sách?",
             "options": [
               "20",
               "2",
@@ -1068,11 +1068,11 @@
             ],
             "answer": 1,
             "explanation": "两本书 là hai quyển sách; 本 là lượng từ cho sách.",
-            "audio": "Có bao nhiêu quyển sách?"
+            "audio": "我有两本书。"
           },
           {
             "kind": "listening",
-            "prompt": "第三个。",
+            "prompt": "Người/vật ở vị trí nào?",
             "options": [
               "Ba cái",
               "Ba mươi",
@@ -1080,7 +1080,7 @@
             ],
             "answer": 2,
             "explanation": "第 trước số tạo số thứ tự; 第三 là thứ ba.",
-            "audio": "Người/vật ở vị trí nào?"
+            "audio": "第三个。"
           },
           {
             "kind": "reading",
@@ -1266,7 +1266,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "这不是我的书，那是我的书。",
+            "prompt": "Sách của người nói là quyển nào?",
             "options": [
               "Quyển kia",
               "Quyển này",
@@ -1274,11 +1274,11 @@
             ],
             "answer": 0,
             "explanation": "这不是 phủ định quyển này; 那是 xác nhận quyển kia.",
-            "audio": "Sách của người nói là quyển nào?"
+            "audio": "这不是我的书，那是我的书。"
           },
           {
             "kind": "listening",
-            "prompt": "我没有那些书。",
+            "prompt": "Người nói muốn nói gì?",
             "options": [
               "Không thích đọc sách",
               "Không có những quyển sách kia",
@@ -1286,11 +1286,11 @@
             ],
             "answer": 1,
             "explanation": "没有 là không có; câu không đề cập sở thích.",
-            "audio": "Người nói muốn nói gì?"
+            "audio": "我没有那些书。"
           },
           {
             "kind": "listening",
-            "prompt": "这些是汉字。",
+            "prompt": "这些 chỉ số lượng như thế nào?",
             "options": [
               "Một chữ ở xa",
               "Không có chữ nào",
@@ -1298,7 +1298,7 @@
             ],
             "answer": 2,
             "explanation": "这些 chỉ nhiều đối tượng ở gần người nói.",
-            "audio": "这些 chỉ số lượng như thế nào?"
+            "audio": "这些是汉字。"
           },
           {
             "kind": "reading",
@@ -1416,7 +1416,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我叫安，这是我妈妈。",
+            "prompt": "Người thứ hai được giới thiệu là ai?",
             "options": [
               "Mẹ của An",
               "Em gái An",
@@ -1424,11 +1424,11 @@
             ],
             "answer": 0,
             "explanation": "我妈妈 nghĩa là mẹ tôi, đối chiếu với người tự xưng tên An.",
-            "audio": "Người thứ hai được giới thiệu là ai?"
+            "audio": "我叫安，这是我妈妈。"
           },
           {
             "kind": "listening",
-            "prompt": "我家有五口人，爸爸、妈妈、哥哥、妹妹和我。",
+            "prompt": "Có bao nhiêu người?",
             "options": [
               "6",
               "5",
@@ -1436,11 +1436,11 @@
             ],
             "answer": 1,
             "explanation": "Năm người được liệt kê; 五口人 xác nhận số lượng.",
-            "audio": "Có bao nhiêu người?"
+            "audio": "我家有五口人，爸爸、妈妈、哥哥、妹妹和我。"
           },
           {
             "kind": "listening",
-            "prompt": "这本书是我的，那本书是你的。",
+            "prompt": "Quyển sách kia thuộc về ai?",
             "options": [
               "Người nói",
               "Cả hai",
@@ -1448,11 +1448,11 @@
             ],
             "answer": 2,
             "explanation": "那本书是你的: quyển kia là của bạn, tức người nghe.",
-            "audio": "Quyển sách kia thuộc về ai?"
+            "audio": "这本书是我的，那本书是你的。"
           },
           {
             "kind": "listening",
-            "prompt": "你有几本书？我有三本。",
+            "prompt": "Câu trả lời nói số lượng vật gì?",
             "options": [
               "Sách",
               "Người",
@@ -1460,11 +1460,11 @@
             ],
             "answer": 0,
             "explanation": "本 là lượng từ cho 书; 三本 là ba quyển.",
-            "audio": "Câu trả lời nói số lượng vật gì?"
+            "audio": "你有几本书？我有三本。"
           },
           {
             "kind": "listening",
-            "prompt": "他不是中国人，她是中国人。",
+            "prompt": "Ai được xác nhận là người Trung Quốc?",
             "options": [
               "Cả hai",
               "Người nữ",
@@ -1472,11 +1472,11 @@
             ],
             "answer": 1,
             "explanation": "他不是 phủ định người nam; 她是 xác nhận người nữ.",
-            "audio": "Ai được xác nhận là người Trung Quốc?"
+            "audio": "他不是中国人，她是中国人。"
           },
           {
             "kind": "listening",
-            "prompt": "十六，六十。",
+            "prompt": "Số được đọc sau lớn hơn số đầu bao nhiêu?",
             "options": [
               "16",
               "60",
@@ -1484,7 +1484,7 @@
             ],
             "answer": 2,
             "explanation": "Số đầu16, số sau60;60−16=44. Có thể ghi số ra giấy khi ôn.",
-            "audio": "Số được đọc sau lớn hơn số đầu bao nhiêu?"
+            "audio": "十六，六十。"
           },
           {
             "kind": "reading",
@@ -1707,7 +1707,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我的手机是新的。",
+            "prompt": "Đồ vật nào mới?",
             "options": [
               "Điện thoại di động",
               "Máy tính",
@@ -1715,11 +1715,11 @@
             ],
             "answer": 0,
             "explanation": "手机 là điện thoại di động; 新 là mới.",
-            "audio": "Đồ vật nào mới?"
+            "audio": "我的手机是新的。"
           },
           {
             "kind": "listening",
-            "prompt": "桌子很大，椅子很小。",
+            "prompt": "Vật nào nhỏ?",
             "options": [
               "Cốc",
               "Ghế",
@@ -1727,11 +1727,11 @@
             ],
             "answer": 1,
             "explanation": "椅子很小 nói ghế nhỏ; bàn được tả là lớn.",
-            "audio": "Vật nào nhỏ?"
+            "audio": "桌子很大，椅子很小。"
           },
           {
             "kind": "listening",
-            "prompt": "这不是电脑，这是电视。",
+            "prompt": "Vật được xác nhận là gì?",
             "options": [
               "Máy tính",
               "Điện thoại",
@@ -1739,7 +1739,7 @@
             ],
             "answer": 2,
             "explanation": "不是电脑 phủ định máy tính; 是电视 xác nhận tivi.",
-            "audio": "Vật được xác nhận là gì?"
+            "audio": "这不是电脑，这是电视。"
           },
           {
             "kind": "reading",
@@ -1931,7 +1931,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我是大学生，我妹妹是小学生。",
+            "prompt": "Em gái học ở cấp nào?",
             "options": [
               "Tiểu học",
               "Đại học",
@@ -1939,11 +1939,11 @@
             ],
             "answer": 0,
             "explanation": "妹妹是小学生 xác nhận em gái là học sinh tiểu học.",
-            "audio": "Em gái học ở cấp nào?"
+            "audio": "我是大学生，我妹妹是小学生。"
           },
           {
             "kind": "listening",
-            "prompt": "她不是学生，她是老师。",
+            "prompt": "Cô ấy làm gì?",
             "options": [
               "Bạn học",
               "Giáo viên",
@@ -1951,11 +1951,11 @@
             ],
             "answer": 1,
             "explanation": "不是学生 phủ định học sinh; 是老师 xác nhận giáo viên.",
-            "audio": "Cô ấy làm gì?"
+            "audio": "她不是学生，她是老师。"
           },
           {
             "kind": "listening",
-            "prompt": "我们在学校学习汉语。",
+            "prompt": "Họ học gì?",
             "options": [
               "Số học",
               "Âm nhạc",
@@ -1963,7 +1963,7 @@
             ],
             "answer": 2,
             "explanation": "学习后面的汉语 là nội dung học.",
-            "audio": "Họ học gì?"
+            "audio": "我们在学校学习汉语。"
           },
           {
             "kind": "reading",
@@ -2150,7 +2150,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我们都知道这个字。",
+            "prompt": "Có bao nhiêu người trong nhóm biết chữ đó?",
             "options": [
               "Tất cả",
               "Không ai",
@@ -2158,11 +2158,11 @@
             ],
             "answer": 0,
             "explanation": "都 biểu thị toàn bộ nhóm được nói tới.",
-            "audio": "Có bao nhiêu người trong nhóm biết chữ đó?"
+            "audio": "我们都知道这个字。"
           },
           {
             "kind": "listening",
-            "prompt": "请听老师说。",
+            "prompt": "Học sinh nên làm gì?",
             "options": [
               "Tan học",
               "Nghe giáo viên nói",
@@ -2170,11 +2170,11 @@
             ],
             "answer": 1,
             "explanation": "听老师说 là nghe giáo viên nói.",
-            "audio": "Học sinh nên làm gì?"
+            "audio": "请听老师说。"
           },
           {
             "kind": "listening",
-            "prompt": "我会读，也会写。",
+            "prompt": "Người nói có những kỹ năng nào?",
             "options": [
               "Chỉ đọc",
               "Chỉ nghe",
@@ -2182,7 +2182,7 @@
             ],
             "answer": 2,
             "explanation": "也 bổ sung kỹ năng viết bên cạnh đọc.",
-            "audio": "Người nói có những kỹ năng nào?"
+            "audio": "我会读，也会写。"
           },
           {
             "kind": "reading",
@@ -2374,7 +2374,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "今天是五月八号。",
+            "prompt": "Hôm nay là ngày nào?",
             "options": [
               "8 tháng 5",
               "5 tháng 8",
@@ -2382,11 +2382,11 @@
             ],
             "answer": 0,
             "explanation": "Tháng trước ngày: 五月 là tháng5, 八号 là ngày8.",
-            "audio": "Hôm nay là ngày nào?"
+            "audio": "今天是五月八号。"
           },
           {
             "kind": "listening",
-            "prompt": "明天是星期天。",
+            "prompt": "Ngày mai là thứ mấy?",
             "options": [
               "Thứ Hai",
               "Chủ nhật",
@@ -2394,11 +2394,11 @@
             ],
             "answer": 1,
             "explanation": "星期天 và 星期日 đều là Chủ nhật.",
-            "audio": "Ngày mai là thứ mấy?"
+            "audio": "明天是星期天。"
           },
           {
             "kind": "listening",
-            "prompt": "今年是二零二六年。",
+            "prompt": "Năm nào được đọc?",
             "options": [
               "2062",
               "2025",
@@ -2406,7 +2406,7 @@
             ],
             "answer": 2,
             "explanation": "Năm đọc từng chữ số: 二零二六 là2026.",
-            "audio": "Năm nào được đọc?"
+            "audio": "今年是二零二六年。"
           },
           {
             "kind": "reading",
@@ -2593,7 +2593,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "现在下午两点十分。",
+            "prompt": "Bây giờ là mấy giờ?",
             "options": [
               "14:10",
               "10:20",
@@ -2601,11 +2601,11 @@
             ],
             "answer": 0,
             "explanation": "下午两点 là14giờ; 十分 là10phút.",
-            "audio": "Bây giờ là mấy giờ?"
+            "audio": "现在下午两点十分。"
           },
           {
             "kind": "listening",
-            "prompt": "我们上午八点上课，十点下课。",
+            "prompt": "Mấy giờ tan học?",
             "options": [
               "10 giờ tối",
               "10 giờ sáng",
@@ -2613,11 +2613,11 @@
             ],
             "answer": 1,
             "explanation": "上课 là vào học; 下课 là tan học, ở đây lúc 上午十点.",
-            "audio": "Mấy giờ tan học?"
+            "audio": "我们上午八点上课，十点下课。"
           },
           {
             "kind": "listening",
-            "prompt": "我学习三十分钟。",
+            "prompt": "Thời lượng học là bao lâu?",
             "options": [
               "3 giờ",
               "13 phút",
@@ -2625,7 +2625,7 @@
             ],
             "answer": 2,
             "explanation": "三十分钟 là30phút; không phải điểm giờ.",
-            "audio": "Thời lượng học là bao lâu?"
+            "audio": "我学习三十分钟。"
           },
           {
             "kind": "reading",
@@ -2817,7 +2817,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "书在桌子上。",
+            "prompt": "Sách ở đâu?",
             "options": [
               "Trên bàn",
               "Dưới ghế",
@@ -2825,11 +2825,11 @@
             ],
             "answer": 0,
             "explanation": "桌子上 nghĩa là trên bàn.",
-            "audio": "Sách ở đâu?"
+            "audio": "书在桌子上。"
           },
           {
             "kind": "listening",
-            "prompt": "我住在学校后边。",
+            "prompt": "Nhà người nói ở phía nào của trường?",
             "options": [
               "Bên trong",
               "Phía sau",
@@ -2837,11 +2837,11 @@
             ],
             "answer": 1,
             "explanation": "后边 là phía sau; 前边 là phía trước.",
-            "audio": "Nhà người nói ở phía nào của trường?"
+            "audio": "我住在学校后边。"
           },
           {
             "kind": "listening",
-            "prompt": "手机不在房间里，在外边。",
+            "prompt": "Điện thoại ở đâu?",
             "options": [
               "Trong phòng",
               "Dưới bàn",
@@ -2849,7 +2849,7 @@
             ],
             "answer": 2,
             "explanation": "不在房间里 phủ định ở trong phòng; 在外边 là ở ngoài.",
-            "audio": "Điện thoại ở đâu?"
+            "audio": "手机不在房间里，在外边。"
           },
           {
             "kind": "reading",
@@ -2968,7 +2968,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我的书在桌子上，手机在椅子上。",
+            "prompt": "Điện thoại ở đâu?",
             "options": [
               "Trên ghế",
               "Trên bàn",
@@ -2976,11 +2976,11 @@
             ],
             "answer": 0,
             "explanation": "Đối chiếu đúng danh từ: 手机在椅子上.",
-            "audio": "Điện thoại ở đâu?"
+            "audio": "我的书在桌子上，手机在椅子上。"
           },
           {
             "kind": "listening",
-            "prompt": "星期一上午八点上课，十点下课。",
+            "prompt": "Thời lượng buổi học là bao lâu?",
             "options": [
               "10 phút",
               "2 giờ",
@@ -2988,11 +2988,11 @@
             ],
             "answer": 1,
             "explanation": "Từ8giờ đến10giờ cùng buổi sáng là2giờ.",
-            "audio": "Thời lượng buổi học là bao lâu?"
+            "audio": "星期一上午八点上课，十点下课。"
           },
           {
             "kind": "listening",
-            "prompt": "今天是六月十号，明天是星期日。",
+            "prompt": "Ngày mai là ngày mấy?",
             "options": [
               "10 tháng6",
               "9 tháng6",
@@ -3000,11 +3000,11 @@
             ],
             "answer": 2,
             "explanation": "Ngày sau10tháng6 là11tháng6; thông tin 星期日 không đổi ngày tháng.",
-            "audio": "Ngày mai là ngày mấy?"
+            "audio": "今天是六月十号，明天是星期日。"
           },
           {
             "kind": "listening",
-            "prompt": "姐姐是中学生，弟弟是小学生。",
+            "prompt": "Em trai là học sinh cấp nào?",
             "options": [
               "Tiểu học",
               "Trung học",
@@ -3012,11 +3012,11 @@
             ],
             "answer": 0,
             "explanation": "弟弟是小学生: em trai học tiểu học.",
-            "audio": "Em trai là học sinh cấp nào?"
+            "audio": "姐姐是中学生，弟弟是小学生。"
           },
           {
             "kind": "listening",
-            "prompt": "我们都听老师说，也写汉字。",
+            "prompt": "Nhóm học sinh thực hiện những việc nào?",
             "options": [
               "Chỉ xem tivi",
               "Nghe và viết",
@@ -3024,11 +3024,11 @@
             ],
             "answer": 1,
             "explanation": "都 nghe, 也 bổ sung việc viết chữ Hán.",
-            "audio": "Nhóm học sinh thực hiện những việc nào?"
+            "audio": "我们都听老师说，也写汉字。"
           },
           {
             "kind": "listening",
-            "prompt": "学校前边有商店，我住在学校后边。",
+            "prompt": "Người nói sống ở đâu so với trường?",
             "options": [
               "Phía trước",
               "Trong trường",
@@ -3036,7 +3036,7 @@
             ],
             "answer": 2,
             "explanation": "我住在学校后边 trả lời nơi ở; cửa hàng ở trước là thông tin khác.",
-            "audio": "Người nói sống ở đâu so với trường?"
+            "audio": "学校前边有商店，我住在学校后边。"
           },
           {
             "kind": "reading",
@@ -3259,7 +3259,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我坐火车去学校。",
+            "prompt": "Người nói đi bằng gì?",
             "options": [
               "Tàu hỏa",
               "Máy bay",
@@ -3267,11 +3267,11 @@
             ],
             "answer": 0,
             "explanation": "火车 là tàu hỏa; 飞机 là máy bay.",
-            "audio": "Người nói đi bằng gì?"
+            "audio": "我坐火车去学校。"
           },
           {
             "kind": "listening",
-            "prompt": "我去书店买书。",
+            "prompt": "Mục đích tới hiệu sách là gì?",
             "options": [
               "Ăn cơm",
               "Mua sách",
@@ -3279,11 +3279,11 @@
             ],
             "answer": 1,
             "explanation": "买书 là hành động sau, nêu mục đích của 去书店.",
-            "audio": "Mục đích tới hiệu sách là gì?"
+            "audio": "我去书店买书。"
           },
           {
             "kind": "listening",
-            "prompt": "下午五点我们回家。",
+            "prompt": "Nhóm người sẽ làm gì lúc5giờ chiều?",
             "options": [
               "Tới trường",
               "Đến hiệu sách",
@@ -3291,7 +3291,7 @@
             ],
             "answer": 2,
             "explanation": "回家 nghĩa là về nhà.",
-            "audio": "Nhóm người sẽ làm gì lúc5giờ chiều?"
+            "audio": "下午五点我们回家。"
           },
           {
             "kind": "reading",
@@ -3483,7 +3483,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "这本书二十块。",
+            "prompt": "Quyển sách giá bao nhiêu?",
             "options": [
               "20 tệ",
               "12 tệ",
@@ -3491,11 +3491,11 @@
             ],
             "answer": 0,
             "explanation": "二十 là20; 块 là cách nói khẩu ngữ của 元.",
-            "audio": "Quyển sách giá bao nhiêu?"
+            "audio": "这本书二十块。"
           },
           {
             "kind": "listening",
-            "prompt": "两本书四十元。",
+            "prompt": "Hai quyển sách tổng cộng bao nhiêu?",
             "options": [
               "80 tệ",
               "40 tệ",
@@ -3503,11 +3503,11 @@
             ],
             "answer": 1,
             "explanation": "四十元 là tổng số tiền được nói cho 两本书.",
-            "audio": "Hai quyển sách tổng cộng bao nhiêu?"
+            "audio": "两本书四十元。"
           },
           {
             "kind": "listening",
-            "prompt": "我去超市买一些水果。",
+            "prompt": "Người nói tới đâu?",
             "options": [
               "Hiệu sách",
               "Trường học",
@@ -3515,7 +3515,7 @@
             ],
             "answer": 2,
             "explanation": "超市 là siêu thị; mua một ít trái cây.",
-            "audio": "Người nói tới đâu?"
+            "audio": "我去超市买一些水果。"
           },
           {
             "kind": "reading",
@@ -3702,7 +3702,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我早饭吃面包和鸡蛋。",
+            "prompt": "Bữa sáng có gì?",
             "options": [
               "Bánh mì và trứng",
               "Cơm và trà",
@@ -3710,11 +3710,11 @@
             ],
             "answer": 0,
             "explanation": "面包 bánh mì, 鸡蛋 trứng; cả hai là đồ ăn.",
-            "audio": "Bữa sáng có gì?"
+            "audio": "我早饭吃面包和鸡蛋。"
           },
           {
             "kind": "listening",
-            "prompt": "我不喝茶，我喝牛奶。",
+            "prompt": "Người nói uống gì?",
             "options": [
               "Nước",
               "Sữa",
@@ -3722,11 +3722,11 @@
             ],
             "answer": 1,
             "explanation": "不喝茶 phủ định trà, 喝牛奶 xác nhận sữa.",
-            "audio": "Người nói uống gì?"
+            "audio": "我不喝茶，我喝牛奶。"
           },
           {
             "kind": "listening",
-            "prompt": "我们中午吃米饭。",
+            "prompt": "Họ ăn cơm vào lúc nào?",
             "options": [
               "Buổi sáng",
               "Buổi tối",
@@ -3734,7 +3734,7 @@
             ],
             "answer": 2,
             "explanation": "中午 là buổi trưa.",
-            "audio": "Họ ăn cơm vào lúc nào?"
+            "audio": "我们中午吃米饭。"
           },
           {
             "kind": "reading",
@@ -3921,7 +3921,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我想吃饺子，不想吃面条儿。",
+            "prompt": "Người nói muốn ăn gì?",
             "options": [
               "Sủi cảo",
               "Mì sợi",
@@ -3929,11 +3929,11 @@
             ],
             "answer": 0,
             "explanation": "想吃饺子 xác nhận sủi cảo; 不想吃面条儿 phủ định mì.",
-            "audio": "Người nói muốn ăn gì?"
+            "audio": "我想吃饺子，不想吃面条儿。"
           },
           {
             "kind": "listening",
-            "prompt": "这儿的包子很好吃。",
+            "prompt": "Nhận xét về bánh bao là gì?",
             "options": [
               "Rất ít",
               "Rất ngon",
@@ -3941,11 +3941,11 @@
             ],
             "answer": 1,
             "explanation": "好吃 nói đồ ăn ngon, không nói giá.",
-            "audio": "Nhận xét về bánh bao là gì?"
+            "audio": "这儿的包子很好吃。"
           },
           {
             "kind": "listening",
-            "prompt": "我还要一些水果。",
+            "prompt": "Người nói muốn thêm gì?",
             "options": [
               "Một bát mì",
               "Một cốc trà",
@@ -3953,7 +3953,7 @@
             ],
             "answer": 2,
             "explanation": "还要 là còn muốn; 水果 là trái cây.",
-            "audio": "Người nói muốn thêm gì?"
+            "audio": "我还要一些水果。"
           },
           {
             "kind": "reading",
@@ -4140,7 +4140,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我早上六点起床。",
+            "prompt": "Mấy giờ người nói thức dậy?",
             "options": [
               "6 giờ sáng",
               "6 giờ tối",
@@ -4148,11 +4148,11 @@
             ],
             "answer": 0,
             "explanation": "早上六点 là6giờ sáng; 起床 là thức dậy.",
-            "audio": "Mấy giờ người nói thức dậy?"
+            "audio": "我早上六点起床。"
           },
           {
             "kind": "listening",
-            "prompt": "我在公司工作，下午五点下班。",
+            "prompt": "Mấy giờ người nói tan làm?",
             "options": [
               "8 giờ sáng",
               "5 giờ chiều",
@@ -4160,11 +4160,11 @@
             ],
             "answer": 1,
             "explanation": "下午五点下班 là tan làm lúc17giờ.",
-            "audio": "Mấy giờ người nói tan làm?"
+            "audio": "我在公司工作，下午五点下班。"
           },
           {
             "kind": "listening",
-            "prompt": "今天很忙，我想休息。",
+            "prompt": "Người nói muốn làm gì?",
             "options": [
               "Đi học",
               "Mua quần áo",
@@ -4172,7 +4172,7 @@
             ],
             "answer": 2,
             "explanation": "很忙 nói bận; 想休息 nói muốn nghỉ.",
-            "audio": "Người nói muốn làm gì?"
+            "audio": "今天很忙，我想休息。"
           },
           {
             "kind": "reading",
@@ -4364,7 +4364,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我喜欢看电影，也喜欢唱歌。",
+            "prompt": "Người nói thích hoạt động nào?",
             "options": [
               "Xem phim và hát",
               "Đọc sách và ngủ",
@@ -4372,11 +4372,11 @@
             ],
             "answer": 0,
             "explanation": "也 nối thêm một sở thích: 唱歌 bên cạnh 看电影.",
-            "audio": "Người nói thích hoạt động nào?"
+            "audio": "我喜欢看电影，也喜欢唱歌。"
           },
           {
             "kind": "listening",
-            "prompt": "我们下午去电影院吧。",
+            "prompt": "Lời đề nghị là gì?",
             "options": [
               "Tối tới hiệu sách",
               "Chiều đi rạp chiếu phim",
@@ -4384,11 +4384,11 @@
             ],
             "answer": 1,
             "explanation": "下午 nêu thời gian, 电影院 là rạp chiếu phim, 吧 làm lời rủ.",
-            "audio": "Lời đề nghị là gì?"
+            "audio": "我们下午去电影院吧。"
           },
           {
             "kind": "listening",
-            "prompt": "歌很好听。",
+            "prompt": "Bài hát được nhận xét thế nào?",
             "options": [
               "Rất đắt",
               "Rất lạnh",
@@ -4396,7 +4396,7 @@
             ],
             "answer": 2,
             "explanation": "好听 mô tả thứ nghe hay.",
-            "audio": "Bài hát được nhận xét thế nào?"
+            "audio": "歌很好听。"
           },
           {
             "kind": "reading",
@@ -4515,7 +4515,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我早上七点吃饭，八点去公司。",
+            "prompt": "Người nói ăn sáng trước khi đi công ty bao lâu?",
             "options": [
               "1 giờ",
               "2 giờ",
@@ -4523,11 +4523,11 @@
             ],
             "answer": 0,
             "explanation": "7giờ ăn,8giờ đi: cách1giờ.",
-            "audio": "Người nói ăn sáng trước khi đi công ty bao lâu?"
+            "audio": "我早上七点吃饭，八点去公司。"
           },
           {
             "kind": "listening",
-            "prompt": "一本书十二元，两本书二十四元。",
+            "prompt": "Hai quyển sách giá bao nhiêu?",
             "options": [
               "42 tệ",
               "24 tệ",
@@ -4535,11 +4535,11 @@
             ],
             "answer": 1,
             "explanation": "两本书二十四元 cho biết tổng giá hai quyển.",
-            "audio": "Hai quyển sách giá bao nhiêu?"
+            "audio": "一本书十二元，两本书二十四元。"
           },
           {
             "kind": "listening",
-            "prompt": "我坐火车去，爸爸开车去。",
+            "prompt": "Bố đi bằng cách nào?",
             "options": [
               "Đi tàu hỏa",
               "Đi máy bay",
@@ -4547,11 +4547,11 @@
             ],
             "answer": 2,
             "explanation": "爸爸开车去 là bố lái xe đi, khác phương tiện của người nói.",
-            "audio": "Bố đi bằng cách nào?"
+            "audio": "我坐火车去，爸爸开车去。"
           },
           {
             "kind": "listening",
-            "prompt": "午饭我想吃饺子，喝水。",
+            "prompt": "Người nói muốn uống gì?",
             "options": [
               "Nước",
               "Trà",
@@ -4559,11 +4559,11 @@
             ],
             "answer": 0,
             "explanation": "喝水 chỉ đồ uống; 饺子 là món ăn.",
-            "audio": "Người nói muốn uống gì?"
+            "audio": "午饭我想吃饺子，喝水。"
           },
           {
             "kind": "listening",
-            "prompt": "我下午五点下班，六点和朋友看电影。",
+            "prompt": "Hoạt động sau khi tan làm là gì?",
             "options": [
               "Mua sách",
               "Xem phim với bạn",
@@ -4571,11 +4571,11 @@
             ],
             "answer": 1,
             "explanation": "六点和朋友看电影 là hoạt động diễn ra sau17giờ.",
-            "audio": "Hoạt động sau khi tan làm là gì?"
+            "audio": "我下午五点下班，六点和朋友看电影。"
           },
           {
             "kind": "listening",
-            "prompt": "我喜欢唱歌，不喜欢看电视。",
+            "prompt": "Người nói thích gì?",
             "options": [
               "Xem tivi",
               "Cả hai",
@@ -4583,7 +4583,7 @@
             ],
             "answer": 2,
             "explanation": "喜欢唱歌 khẳng định hát; 不喜欢 phủ định xem tivi.",
-            "audio": "Người nói thích gì?"
+            "audio": "我喜欢唱歌，不喜欢看电视。"
           },
           {
             "kind": "reading",
@@ -4806,7 +4806,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "今天很冷，还下雨。",
+            "prompt": "Thời tiết hôm nay thế nào?",
             "options": [
               "Lạnh và mưa",
               "Nóng và nắng",
@@ -4814,11 +4814,11 @@
             ],
             "answer": 0,
             "explanation": "很冷 là lạnh, 还下雨 bổ sung trời mưa.",
-            "audio": "Thời tiết hôm nay thế nào?"
+            "audio": "今天很冷，还下雨。"
           },
           {
             "kind": "listening",
-            "prompt": "明天也很热。",
+            "prompt": "Ngày mai thời tiết thế nào?",
             "options": [
               "Có tuyết",
               "Cũng nóng",
@@ -4826,11 +4826,11 @@
             ],
             "answer": 1,
             "explanation": "也很热 là cũng nóng.",
-            "audio": "Ngày mai thời tiết thế nào?"
+            "audio": "明天也很热。"
           },
           {
             "kind": "listening",
-            "prompt": "太冷了！我想回家。",
+            "prompt": "Vì sao người nói muốn về nhà?",
             "options": [
               "Vì quá nóng",
               "Vì thích tuyết",
@@ -4838,7 +4838,7 @@
             ],
             "answer": 2,
             "explanation": "太冷了 bộc lộ trời quá lạnh.",
-            "audio": "Vì sao người nói muốn về nhà?"
+            "audio": "太冷了！我想回家。"
           },
           {
             "kind": "reading",
@@ -5030,7 +5030,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我生病了，今天不能上班。",
+            "prompt": "Vì sao người nói không đi làm?",
             "options": [
               "Bị ốm",
               "Không biết làm việc",
@@ -5038,11 +5038,11 @@
             ],
             "answer": 0,
             "explanation": "生病了 báo trạng thái bị ốm, 不能 nói hôm nay không thể.",
-            "audio": "Vì sao người nói không đi làm?"
+            "audio": "我生病了，今天不能上班。"
           },
           {
             "kind": "listening",
-            "prompt": "医生说要休息，不要上班。",
+            "prompt": "Bác sĩ khuyên điều gì?",
             "options": [
               "Đi mua sắm",
               "Nghỉ ngơi",
@@ -5050,11 +5050,11 @@
             ],
             "answer": 1,
             "explanation": "要休息 là cần nghỉ; 不要上班 là đừng đi làm.",
-            "audio": "Bác sĩ khuyên điều gì?"
+            "audio": "医生说要休息，不要上班。"
           },
           {
             "kind": "listening",
-            "prompt": "我会说汉语，可以去吗？",
+            "prompt": "会 trong câu nói về điều gì?",
             "options": [
               "Một cuộc họp",
               "Địa điểm bệnh viện",
@@ -5062,7 +5062,7 @@
             ],
             "answer": 2,
             "explanation": "会 + động từ chỉ kỹ năng đã học; 可以去吗 hỏi có được đi không.",
-            "audio": "会 trong câu nói về điều gì?"
+            "audio": "我会说汉语，可以去吗？"
           },
           {
             "kind": "reading",
@@ -5249,7 +5249,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "学校在那边，在书店后边。",
+            "prompt": "Trường ở đâu so với hiệu sách?",
             "options": [
               "Phía sau",
               "Phía trước",
@@ -5257,11 +5257,11 @@
             ],
             "answer": 0,
             "explanation": "书店后边 là phía sau hiệu sách.",
-            "audio": "Trường ở đâu so với hiệu sách?"
+            "audio": "学校在那边，在书店后边。"
           },
           {
             "kind": "listening",
-            "prompt": "你要哪个杯子？我要这个。",
+            "prompt": "Người trả lời chọn cốc nào?",
             "options": [
               "Tất cả các cốc",
               "Cốc này",
@@ -5269,11 +5269,11 @@
             ],
             "answer": 1,
             "explanation": "这个 chỉ cốc này ở gần.",
-            "audio": "Người trả lời chọn cốc nào?"
+            "audio": "你要哪个杯子？我要这个。"
           },
           {
             "kind": "listening",
-            "prompt": "我怎么去？你可以坐车去。",
+            "prompt": "Câu hỏi muốn biết điều gì?",
             "options": [
               "Tên người",
               "Ngày tháng",
@@ -5281,7 +5281,7 @@
             ],
             "answer": 2,
             "explanation": "怎么去 hỏi đi bằng cách nào; 坐车 là câu trả lời về cách đi.",
-            "audio": "Câu hỏi muốn biết điều gì?"
+            "audio": "我怎么去？你可以坐车去。"
           },
           {
             "kind": "reading",
@@ -5473,7 +5473,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "大家好，她们是我的朋友。",
+            "prompt": "Người nói đang giới thiệu ai?",
             "options": [
               "Những người bạn",
               "Bố mẹ",
@@ -5481,11 +5481,11 @@
             ],
             "answer": 0,
             "explanation": "朋友 là bạn; 大家好 là chào cả nhóm.",
-            "audio": "Người nói đang giới thiệu ai?"
+            "audio": "大家好，她们是我的朋友。"
           },
           {
             "kind": "listening",
-            "prompt": "他们都是大学生。",
+            "prompt": "Những người được nói tới là ai?",
             "options": [
               "Chỉ một người đi học",
               "Đều là sinh viên",
@@ -5493,11 +5493,11 @@
             ],
             "answer": 1,
             "explanation": "都 áp dụng cho cả nhóm; 大学生 là sinh viên đại học.",
-            "audio": "Những người được nói tới là ai?"
+            "audio": "他们都是大学生。"
           },
           {
             "kind": "listening",
-            "prompt": "这是我的猫，它很小。",
+            "prompt": "Con vật được tả thế nào?",
             "options": [
               "To",
               "Đẹp",
@@ -5505,7 +5505,7 @@
             ],
             "answer": 2,
             "explanation": "很小 là nhỏ; 它 trong văn viết thay cho con mèo.",
-            "audio": "Con vật được tả thế nào?"
+            "audio": "这是我的猫，它很小。"
           },
           {
             "kind": "reading",
@@ -5697,7 +5697,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我正在打电话呢。",
+            "prompt": "Người nói đang làm gì?",
             "options": [
               "Gọi điện",
               "Viết chữ",
@@ -5705,11 +5705,11 @@
             ],
             "answer": 0,
             "explanation": "正在…呢 diễn tả việc đang diễn ra; 打电话 là gọi điện.",
-            "audio": "Người nói đang làm gì?"
+            "audio": "我正在打电话呢。"
           },
           {
             "kind": "listening",
-            "prompt": "请给我一本书。",
+            "prompt": "Người nói xin nhận gì?",
             "options": [
               "Một cuộc điện thoại",
               "Một quyển sách",
@@ -5717,11 +5717,11 @@
             ],
             "answer": 1,
             "explanation": "给我 là cho tôi; 一本书 là một quyển sách.",
-            "audio": "Người nói xin nhận gì?"
+            "audio": "请给我一本书。"
           },
           {
             "kind": "listening",
-            "prompt": "请再说一下时间。",
+            "prompt": "Người nói yêu cầu điều gì?",
             "options": [
               "Đổi ngày hẹn",
               "Tắt điện thoại",
@@ -5729,7 +5729,7 @@
             ],
             "answer": 2,
             "explanation": "再说 là nói lại; 一下 làm lời nhờ ngắn và nhẹ.",
-            "audio": "Người nói yêu cầu điều gì?"
+            "audio": "请再说一下时间。"
           },
           {
             "kind": "reading",
@@ -5921,7 +5921,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "我妹妹今年八岁。",
+            "prompt": "Em gái người nói bao nhiêu tuổi?",
             "options": [
               "8",
               "18",
@@ -5929,11 +5929,11 @@
             ],
             "answer": 0,
             "explanation": "八岁 là tám tuổi; 十八 là18, 八十 là80.",
-            "audio": "Em gái người nói bao nhiêu tuổi?"
+            "audio": "我妹妹今年八岁。"
           },
           {
             "kind": "listening",
-            "prompt": "这件衣服很漂亮。",
+            "prompt": "Đồ vật nào được nhận xét đẹp?",
             "options": [
               "Điện thoại",
               "Quần áo",
@@ -5941,11 +5941,11 @@
             ],
             "answer": 1,
             "explanation": "衣服 là quần áo; 件 là lượng từ phù hợp.",
-            "audio": "Đồ vật nào được nhận xét đẹp?"
+            "audio": "这件衣服很漂亮。"
           },
           {
             "kind": "listening",
-            "prompt": "我觉得猫很好玩儿。",
+            "prompt": "Người nói thấy mèo thế nào?",
             "options": [
               "Đắt",
               "Nóng",
@@ -5953,7 +5953,7 @@
             ],
             "answer": 2,
             "explanation": "觉得 đưa nhận xét cá nhân; 好玩儿 là vui, thú vị.",
-            "audio": "Người nói thấy mèo thế nào?"
+            "audio": "我觉得猫很好玩儿。"
           },
           {
             "kind": "reading",
@@ -6072,7 +6072,7 @@
         "quiz": [
           {
             "kind": "listening",
-            "prompt": "今天下雨，我不去电影院，在家看书。",
+            "prompt": "Người nói sẽ ở đâu?",
             "options": [
               "Ở nhà",
               "Ở rạp chiếu phim",
@@ -6080,11 +6080,11 @@
             ],
             "answer": 0,
             "explanation": "不去电影院 phủ định rạp; 在家看书 xác nhận ở nhà.",
-            "audio": "Người nói sẽ ở đâu?"
+            "audio": "今天下雨，我不去电影院，在家看书。"
           },
           {
             "kind": "listening",
-            "prompt": "我妹妹八岁，她正在学汉字。",
+            "prompt": "Em gái đang làm gì?",
             "options": [
               "Xem tivi",
               "Học chữ Hán",
@@ -6092,11 +6092,11 @@
             ],
             "answer": 1,
             "explanation": "正在学汉字 là hành động đang diễn ra; 八岁 chỉ tuổi.",
-            "audio": "Em gái đang làm gì?"
+            "audio": "我妹妹八岁，她正在学汉字。"
           },
           {
             "kind": "listening",
-            "prompt": "我会开车，今天生病了，不能开车。",
+            "prompt": "Hôm nay người nói lái xe được không?",
             "options": [
               "Không, vì chưa từng học lái",
               "Có, vì khỏe",
@@ -6104,11 +6104,11 @@
             ],
             "answer": 2,
             "explanation": "Có kỹ năng 会 nhưng hôm nay 不能 vì đang bị ốm.",
-            "audio": "Hôm nay người nói lái xe được không?"
+            "audio": "我会开车，今天生病了，不能开车。"
           },
           {
             "kind": "listening",
-            "prompt": "请给她两本书，给我一个杯子。",
+            "prompt": "Người nói muốn nhận gì?",
             "options": [
               "Một cái cốc",
               "Hai quyển sách",
@@ -6116,11 +6116,11 @@
             ],
             "answer": 0,
             "explanation": "给我一个杯子 là cho tôi một cốc; sách cho 她.",
-            "audio": "Người nói muốn nhận gì?"
+            "audio": "请给她两本书，给我一个杯子。"
           },
           {
             "kind": "listening",
-            "prompt": "学校在书店前边，医院在书店后边。",
+            "prompt": "Bệnh viện ở đâu so với hiệu sách?",
             "options": [
               "Trong hiệu sách",
               "Sau hiệu sách",
@@ -6128,11 +6128,11 @@
             ],
             "answer": 1,
             "explanation": "医院在书店后边: bệnh viện phía sau hiệu sách.",
-            "audio": "Bệnh viện ở đâu so với hiệu sách?"
+            "audio": "学校在书店前边，医院在书店后边。"
           },
           {
             "kind": "listening",
-            "prompt": "我觉得这件衣服很好看，也不贵。",
+            "prompt": "Người nói nhận xét quần áo thế nào?",
             "options": [
               "Đẹp nhưng đắt",
               "Không đẹp và đắt",
@@ -6140,7 +6140,7 @@
             ],
             "answer": 2,
             "explanation": "很好看 khẳng định đẹp; 不贵 phủ định đắt.",
-            "audio": "Người nói nhận xét quần áo thế nào?"
+            "audio": "我觉得这件衣服很好看，也不贵。"
           },
           {
             "kind": "reading",
@@ -6446,7 +6446,7 @@
           },
           {
             "kind": "listening",
-            "prompt": "Họ đi Bắc Kinh bằng cách nào?",
+            "prompt": "Họ đi Trung Quốc bằng cách nào?",
             "audio": "下午我们坐车去中国。",
             "options": [
               "Đi xe",
@@ -6936,7 +6936,7 @@
           },
           {
             "kind": "listening",
-            "prompt": "Người nói thường uống gì buổi sáng?",
+            "prompt": "Người nói uống gì buổi sáng?",
             "audio": "我早上喝牛奶。",
             "options": [
               "Sữa",
@@ -6944,7 +6944,7 @@
               "Cà phê"
             ],
             "answer": 0,
-            "explanation": "牛奶 là sữa; 早上 là mỗi buổi sáng."
+            "explanation": "牛奶 là sữa; 早上 là buổi sáng."
           },
           {
             "kind": "listening",
@@ -6960,7 +6960,7 @@
           },
           {
             "kind": "listening",
-            "prompt": "Vì sao họ không đi công viên?",
+            "prompt": "Vì sao họ không đi rạp chiếu phim?",
             "audio": "今天下雨，我们不去电影院。",
             "options": [
               "Không có xe",
@@ -7092,15 +7092,15 @@
           },
           {
             "kind": "listening",
-            "prompt": "Chiếc quần có vấn đề gì?",
+            "prompt": "Bộ quần áo có vấn đề gì?",
             "audio": "这件衣服太大了。",
             "options": [
               "Quá ngắn",
               "Quá nhỏ",
-              "Quá dài"
+              "Quá lớn"
             ],
             "answer": 2,
-            "explanation": "太长了 nghĩa là quá dài."
+            "explanation": "太大了 nghĩa là quá lớn."
           },
           {
             "kind": "listening",

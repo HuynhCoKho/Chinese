@@ -76,3 +76,56 @@ test('every lesson has usable bilingual practice, spaced review, and correctly k
     }
   }
 });
+
+test('listening questions keep Chinese speech separate from the visible Vietnamese question', () => {
+  const {lessons} = read('hsk1-30.json');
+  for (const lesson of lessons) {
+    for (const [index, question] of lesson.content.quiz.entries()) {
+      if (question.kind !== 'listening') continue;
+      const label = `Day ${lesson.day}, question ${index + 1}`;
+      assert.match(question.audio, /\p{Script=Han}/u, `${label}: audio must contain Chinese speech`);
+      assert.doesNotMatch(question.audio, /\p{Script=Latin}/u, `${label}: Chinese TTS must not receive the Vietnamese question`);
+      assert.match(question.prompt, /\p{Script=Latin}/u, `${label}: show the Vietnamese question before playback`);
+      assert.match(question.prompt, /\?\s*$/u, `${label}: prompt must ask a question`);
+    }
+  }
+});
+
+test('mock listening questions and answers describe what the Chinese speaker actually says', async t => {
+  const {lessons} = read('hsk1-30.json');
+  const question = (day, audio) => {
+    const found = lessons.find(lesson => lesson.day === day).content.quiz.find(q => q.kind === 'listening' && q.audio === audio);
+    assert.ok(found, `Day ${day}: missing listening question for ${audio}`);
+    return found;
+  };
+
+  await t.test('the destination is China', () => {
+    const destination = question(29, '下午我们坐车去中国。');
+    assert.match(destination.prompt, /Trung Quốc/u);
+    assert.doesNotMatch(destination.prompt, /Bắc Kinh/u);
+    assert.equal(destination.options[destination.answer], 'Đi xe');
+  });
+
+  await t.test('the rain prevents a visit to the cinema', () => {
+    const weather = question(30, '今天下雨，我们不去电影院。');
+    assert.match(weather.prompt, /rạp chiếu phim/u);
+    assert.doesNotMatch(weather.prompt, /công viên/u);
+    assert.equal(weather.options[weather.answer], 'Trời mưa');
+  });
+
+  await t.test('the clothes are too large', () => {
+    const clothes = question(30, '这件衣服太大了。');
+    assert.match(clothes.prompt, /quần áo/u);
+    assert.equal(clothes.options[clothes.answer], 'Quá lớn');
+    assert.match(clothes.explanation, /太大了/u);
+    assert.doesNotMatch(clothes.explanation, /太长了/u);
+  });
+
+  await t.test('morning does not assert a frequency', () => {
+    const morning = question(30, '我早上喝牛奶。');
+    assert.match(morning.prompt, /buổi sáng/u);
+    assert.doesNotMatch(morning.prompt, /thường|mỗi/u);
+    assert.doesNotMatch(morning.explanation, /thường|mỗi/u);
+    assert.equal(morning.options[morning.answer], 'Sữa');
+  });
+});

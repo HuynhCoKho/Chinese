@@ -2,7 +2,9 @@
 
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
+const { execFileSync } = require('node:child_process');
 const vm = require('node:vm');
 const { test } = require('node:test');
 
@@ -19,6 +21,46 @@ function backend() {
   vm.runInContext(source, context);
   return context;
 }
+
+test('actual HSK1 TSV export preserves every vocabulary triple through the backend parser', t => {
+  const destination = fs.mkdtempSync(path.join(os.tmpdir(), 'chinese-hsk1-vocab-'));
+  t.after(() => {
+    for (const file of fs.readdirSync(destination)) fs.unlinkSync(path.join(destination, file));
+    fs.rmdirSync(destination);
+  });
+  execFileSync(process.execPath, [path.join(root, 'scripts', 'export-hsk1.cjs'), destination], { cwd: root });
+  const rows = fs.readFileSync(path.join(destination, 'Curriculum-HSK1-rows.tsv'), 'utf8').trimEnd().split(/\r?\n/).map(line => line.split('\t'));
+  const gas = backend();
+  assert.equal(rows.length, 30);
+  for (const [index, row] of rows.entries()) {
+    assert.equal(row.length, 8);
+    assert.equal(Number(row[1]), lessons[index].day);
+    assert.deepEqual(plain(gas.parseVocab_(row[5])), lessons[index].vocab, `day ${row[1]} must preserve all words, Pinyin and meanings`);
+  }
+});
+
+test('legacy foundation vocabulary still round-trips for all thirty seed lessons', () => {
+  const gas = backend();
+  const seed = plain(gas.getSeedCurriculum_());
+  assert.equal(seed.length, 30);
+  for (const lesson of seed) {
+    const cell = lesson.vocab.map(word => word.join('|')).join(';');
+    assert.deepEqual(plain(gas.parseVocab_(cell)), lesson.vocab, `legacy day ${lesson.day}`);
+  }
+  assert.deepEqual(plain(gas.parseVocab_('')), []);
+  assert.deepEqual(plain(gas.parseVocab_(null)), []);
+});
+
+test('vocabulary preserves meanings with semicolons while accepting fullwidth and newline record separators', () => {
+  const gas = backend();
+  const cell = ' 您 ｜ nín ｜ ngài; ông/bà (kính ngữ) ； 我们 | wǒmen | chúng tôi； chúng ta\r\n在|zài|ở; tại; đang\n家｜jiā｜nhà; gia đình';
+  assert.deepEqual(plain(gas.parseVocab_(cell)), [
+    ['您', 'nín', 'ngài; ông/bà (kính ngữ)'],
+    ['我们', 'wǒmen', 'chúng tôi； chúng ta'],
+    ['在', 'zài', 'ở; tại; đang'],
+    ['家', 'jiā', 'nhà; gia đình']
+  ]);
+});
 
 test('all 30 authored lessons survive Apps Script parsing and Sheets row serialization', () => {
   const gas = backend();

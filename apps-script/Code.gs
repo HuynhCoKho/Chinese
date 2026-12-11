@@ -365,7 +365,8 @@ function touchLastLogin_(userId) {
 
 /* ================= ĐỌC GIÁO TRÌNH TỪ SHEET (dùng chung) ================= */
 function parseVocab_(s) {
-  return String(s || '').split(/[;\n；]/)
+  // A semicolon inside a meaning is not a record boundary; the next record has two pipes.
+  return String(s || '').split(/[;；](?=[^;；\r\n|｜]+[|｜][^;；\r\n|｜]*[|｜])|[\r\n]+/)
     .map(x => x.split(/[|｜]/).map(y => y.trim()))
     .filter(a => a[0])
     .map(a => [a[0], a[1] || '', a[2] || '']);
