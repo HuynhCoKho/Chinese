@@ -76,6 +76,14 @@
     .user-actions{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;flex:0 1 auto;min-width:0;max-width:100%}
     .user-actions .user-pill{max-width:220px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .user-actions .btn{flex-shrink:0;white-space:nowrap}
+    @media(max-width:600px){
+      .main .topbar{padding:10px 8px}
+      .topright{gap:6px;width:100%}
+      .topright .course-select{padding:8px 5px;font-size:11px}
+      .user-actions{gap:4px;flex-shrink:0;max-width:calc(100% - 56px)}
+      .user-actions .user-pill{padding:8px 6px;font-size:11px}
+      .topright .user-actions .btn{padding:8px 6px;font-size:11px}
+    }
     /* End compact account header */
     .eyebrow{color:var(--green);font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
     .topbar h1{margin:5px 0 0;font-size:25px}
@@ -201,6 +209,18 @@
 
     .quiz-q{padding:14px;border:1px solid rgba(255,255,255,.8);border-radius:14px;margin:12px 0;background:rgba(255,255,255,.6);box-shadow:0 4px 0 rgba(31,122,85,.10),0 8px 14px rgba(31,122,85,.08)}
     .quiz-q label{display:block;margin:9px 0;font-size:13px;cursor:pointer}
+    .study-tools{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:14px 0 20px}
+    .study-tools>div{flex:1;min-width:160px}.study-tools .btn{margin-bottom:4px}
+    .study-list{padding-left:22px;margin:8px 0;line-height:1.8;font-size:13px}
+    .grammar-item{padding:12px 0;border-bottom:1px solid rgba(31,122,85,.12);line-height:1.7;font-size:13px}
+    .grammar-item strong{font-size:19px;color:var(--green-dark)}
+    .quiz-review{padding:12px 0;border-top:1px solid rgba(31,122,85,.14);line-height:1.7;font-size:13px}
+    .quiz-q fieldset{border:0;padding:0;margin:0;min-width:0}.quiz-q legend{font-weight:700;line-height:1.6}
+    .btn:disabled{cursor:default;opacity:.62;transform:none;filter:none}
+    button:focus-visible,.flash:focus-visible{outline:3px solid var(--green);outline-offset:5px}
+    .flash-empty{min-height:220px;display:grid;place-items:center}
+    #courseReadiness{margin-top:18px}#courseReadiness p{margin:8px 0}
+    @media(max-width:600px){.study-tools>div{min-width:130px}.lesson-top{flex-wrap:wrap}.hist-row{flex-wrap:wrap}.hist-row span{white-space:normal}.quiz-q{padding:12px}}
 
     .hist-row{padding:10px 0;border-bottom:1px solid rgba(31,122,85,.12);font-size:12px;display:flex;gap:10px;justify-content:space-between}
     .hist-row b{color:var(--green-dark)}.hist-row span{color:var(--muted);white-space:nowrap}
@@ -281,7 +301,7 @@
       </div>
       <div class="two-col">
         <div class="panel"><h3 id="progTitle">Tiến độ khóa học</h3><div class="progress-line"><span id="overallBar" style="width:0%"></span></div><div class="muted" id="overallText">Bạn đã hoàn thành 0% lộ trình.</div><div class="section-head"><h3>Lịch học</h3><small id="daysSmall">0 ngày</small></div><div class="day-list" id="miniDays"></div></div>
-        <div class="panel"><h3>Bài học tiếp theo</h3><div class="muted" id="nextLessonText">Đang tải...</div><button class="btn" onclick="openToday()" style="margin-top:16px">Vào học ngay</button><hr style="border:0;border-top:1px solid rgba(31,122,85,.15);margin:22px 0"><h3>Mục tiêu học tập</h3><div class="muted" style="margin-bottom:12px">Khuyến nghị 20 phút mỗi ngày · 80% thực hành · 20% lý thuyết.</div><button class="btn ghost small" onclick="showView('profile')">Thiết lập hồ sơ</button></div>
+        <div class="panel"><h3>Bài học tiếp theo</h3><div class="muted" id="nextLessonText">Đang tải...</div><button class="btn" onclick="openToday()" style="margin-top:16px">Vào học ngay</button><hr style="border:0;border-top:1px solid rgba(31,122,85,.15);margin:22px 0"><h3>Mục tiêu học tập</h3><div class="muted" id="courseGoals" style="margin-bottom:12px">Học theo mục tiêu và lịch thực hành của từng khóa.</div><button class="btn ghost small" onclick="showView('profile')">Thiết lập hồ sơ</button></div>
       </div>
       <div class="section-head"><div><h3>Khóa học</h3><small class="muted">Chọn khóa học để tiếp tục lộ trình</small></div></div>
       <div class="course-grid" id="courseGrid"></div>
@@ -295,10 +315,13 @@
     <section class="view" id="view-lesson">
       <div class="panel">
         <div class="lesson-top"><div><div class="eyebrow" id="lessonWeek">TUẦN 1</div><h2 id="lessonTitle">Bài học 1</h2><div class="muted" id="lessonObjective"></div></div><button class="btn ghost small" onclick="showView('curriculum')">← Giáo trình</button></div>
+        <div class="section-head"><h3 id="lessonMinutes">Lịch thực hành trong ngày</h3></div><ol class="study-list" id="lessonTasks"></ol>
         <div class="section-head"><h3>Từ vựng trọng tâm</h3><small>Nghe · Đọc · Ghi nhớ</small></div><div class="word-grid" id="lessonWords"></div>
         <div class="section-head"><h3>Luyện phát âm</h3></div><div class="panel" style="background:rgba(244,251,247,.8);box-shadow:inset 0 3px 8px rgba(18,70,48,.08)"><p class="muted">Chọn nút nghe để trình duyệt đọc mẫu tiếng Trung. Sau đó đọc lại thành tiếng. Chất lượng nhận diện phụ thuộc trình duyệt và thiết bị.</p><button class="btn light" id="listenAll" onclick="speakLessonWords()">▶ Nghe mẫu các từ trong bài</button></div>
-        <div class="section-head"><h3>Hội thoại mẫu</h3></div><div class="chat" id="sampleDialogue"><div class="bubble teacher">你好！<small>Nǐ hǎo! · Xin chào!</small></div><div class="bubble user">你好！<small>Nǐ hǎo! · Xin chào!</small></div></div>
-        <div class="section-head"><h3>Bài tập thực hành</h3></div><p class="muted" id="practicePrompt"></p><input class="field" id="practiceAnswer" placeholder="Nhập câu trả lời bằng tiếng Trung..."><div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button class="btn" onclick="checkPractice()">Kiểm tra câu trả lời</button><button class="btn light" onclick="completeLesson()">Đánh dấu hoàn thành</button></div><div id="practiceFeedback" class="muted" style="margin-top:12px"></div>
+        <div class="section-head"><h3>Ngữ pháp và ví dụ</h3></div><div id="lessonGrammar"></div>
+        <div class="section-head"><h3>Hội thoại mẫu</h3></div><div class="chat" id="sampleDialogue"></div>
+        <div class="section-head"><h3>Bài tập thực hành</h3><small id="practiceCounter"></small></div><label class="muted" id="practicePrompt" for="practiceAnswer"></label><input class="field" id="practiceAnswer" style="margin-top:10px" placeholder="Nhập câu trả lời bằng tiếng Trung..."><div class="study-tools"><button class="btn ghost small" id="practicePrev" onclick="movePractice(-1)">← Câu trước</button><button class="btn" id="practiceCheck" onclick="checkPractice()">Kiểm tra câu trả lời</button><button class="btn light small" id="practiceNext" onclick="movePractice(1)">Câu tiếp →</button></div><div id="practiceFeedback" class="muted" aria-live="polite"></div>
+        <div class="study-tools"><button class="btn light" onclick="completeLesson()">Đánh dấu hoàn thành</button><button class="btn ghost" onclick="showView('quiz')">Kiểm tra bài đang chọn →</button></div>
       </div>
     </section>
 
@@ -326,17 +349,17 @@
 
     <section class="view" id="view-flashcards">
       <div class="section-head" style="margin-top:0"><div><h3>Flashcard</h3><small class="muted">Chạm vào thẻ để lật · tự kiểm tra khả năng nhớ từ</small></div></div>
-      <div class="panel"><div class="flash" id="flashCard" onclick="this.classList.toggle('flipped')"></div><div style="display:flex;justify-content:center;gap:12px;margin-top:22px;flex-wrap:wrap"><button class="btn ghost" onclick="prevCard()">← Trước</button><button class="btn light" onclick="speakCurrentCard()">🔊 Nghe</button><button class="btn" onclick="nextCard()">Tiếp theo →</button></div><div class="muted" style="text-align:center;margin-top:12px" id="flashCounter">1/1</div></div>
+      <div class="panel"><div class="study-tools"><div><label class="label" for="flashSource">Nguồn từ vựng</label><select class="field" id="flashSource" onchange="changeFlashSource()"><option value="lesson">Bài đang chọn</option><option value="learned">Từ đã học và bài ôn</option><option value="notebook">Sổ tay cá nhân</option></select></div><div><label class="label" for="flashDay">Bài học</label><select class="field" id="flashDay" onchange="setStudyDay(this.value)"></select></div></div><div class="flash" id="flashCard" role="button" tabindex="0" aria-label="Lật thẻ từ vựng" onclick="this.classList.toggle('flipped')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('flipped')}"></div><div style="display:flex;justify-content:center;gap:12px;margin-top:22px;flex-wrap:wrap"><button class="btn ghost" id="flashPrev" onclick="prevCard()">← Trước</button><button class="btn light" id="flashListen" onclick="speakCurrentCard()">🔊 Nghe</button><button class="btn" id="flashNext" onclick="nextCard()">Tiếp theo →</button></div><div class="muted" style="text-align:center;margin-top:12px" id="flashCounter">0/0</div></div>
     </section>
 
     <section class="view" id="view-quiz">
-      <div class="section-head" style="margin-top:0"><div><h3>Kiểm tra nhanh</h3><small class="muted">Bài kiểm tra mẫu 5 câu</small></div></div>
-      <div class="panel"><div id="quizQuestions"></div><button class="btn" onclick="submitQuiz()">Nộp bài và chấm điểm</button><div id="quizResult" style="margin-top:16px"></div></div>
+      <div class="section-head" style="margin-top:0"><div><h3>Kiểm tra kiến thức</h3><small class="muted">Nghe và đọc theo nội dung khóa học</small></div></div>
+      <div class="panel"><div class="study-tools"><div><label class="label" for="quizSource">Phạm vi kiểm tra</label><select class="field" id="quizSource" onchange="changeQuizSource()"><option value="lesson">Bài đang chọn</option><option value="cumulative">Tích lũy từ bài đã học và bài ôn</option><option value="mock">Đề cuối khóa · 40 câu</option></select></div><div><label class="label" for="quizDay">Bài học</label><select class="field" id="quizDay" onchange="setStudyDay(this.value)"></select></div><div id="mockDayBox" hidden><label class="label" for="mockDay">Chọn đề mô phỏng</label><select class="field" id="mockDay" onchange="changeQuizSource()"></select></div><button class="btn ghost small" onclick="renderQuiz(true)">Làm lại bộ câu hỏi</button></div><p class="muted" id="quizScope"></p><p class="muted">Câu nghe dùng giọng đọc của trình duyệt. Đọc lại câu hỏi bằng nút nghe; lời đọc và giải thích sẽ hiện sau khi nộp. Đây là bài luyện tập, không phải đề thi chính thức.</p><div id="quizQuestions"></div><button class="btn" id="quizSubmit" onclick="submitQuiz()">Nộp bài và chấm điểm</button><div id="quizResult" style="margin-top:16px" aria-live="polite"></div></div>
     </section>
 
     <section class="view" id="view-progress">
       <div class="section-head" style="margin-top:0"><div><h3>Báo cáo tiến độ &amp; lịch sử</h3><small class="muted">Tiến độ và lịch sử học tập được lưu tự động</small></div><button class="btn light small" onclick="loadData(true)">↻ Làm mới</button></div>
-      <div class="panel"><h3>Kết quả học tập</h3><div class="progress-line"><span id="reportBar" style="width:0%"></span></div><p class="muted" id="reportText">Chưa có dữ liệu học tập.</p><div id="reportRows"></div></div>
+      <div class="panel"><h3>Kết quả học tập</h3><div class="progress-line"><span id="reportBar" style="width:0%"></span></div><p class="muted" id="reportText">Chưa có dữ liệu học tập.</p><div id="courseReadiness" class="muted"></div><div id="reportRows"></div></div>
       <div class="panel" style="margin-top:18px"><h3>Lịch sử hoạt động</h3><div id="historyRows"></div></div>
     </section>
 
@@ -367,10 +390,13 @@
 
 <script src="assets/config.js"></script>
 <script src="assets/gas-client.js"></script>
+<script src="assets/learning.js"></script>
 <script>
 const emptyData=()=>({username:'',profile:{},courses:[],courseId:'',totalDays:0,progress:[],vocabulary:[],reviews:[],quizzes:[],history:[],curriculum:[]});
 let DATA=emptyData(), TOKEN='', authMode='login';
-let currentDay=1, flashIndex=0, lastChinese='你好！', currentPractice=null;
+let currentDay=1, nextDay=1, flashIndex=0, lastChinese='你好！', currentPractice=null;
+let practiceIndex=0, currentExercises=[],quizState=null,learningCourseId='';
+const Learning=window.ChineseLearning;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const enc=s=>encodeURIComponent(s==null?'':s).replace(/'/g,'%27');
@@ -387,18 +413,18 @@ function authFail(e){
   if(m.indexOf('AUTH_REQUIRED')>-1){showAuth('Phiên đăng nhập đã hết hạn, vui lòng đăng nhập lại.');return true}
   return false;
 }
-function callServer(fn,arg,success){
+function callServer(fn,arg,success,failure){
   document.body.classList.add('loading');
   google.script.run
     .withSuccessHandler(res=>{document.body.classList.remove('loading');if(success)success(res)})
-    .withFailureHandler(err=>{document.body.classList.remove('loading');if(!authFail(err))toast((err&&err.message)||String(err))})
+    .withFailureHandler(err=>{document.body.classList.remove('loading');if(failure)failure(err);if(!authFail(err))toast((err&&err.message)||String(err))})
     [fn](TOKEN,arg);
 }
 function loadData(showToast){
   if(!TOKEN){showAuth();return}
   document.body.classList.add('loading');
   google.script.run
-    .withSuccessHandler(d=>{document.body.classList.remove('loading');DATA=d;hideAuth();renderAll();if(showToast===true)toast('Đã làm mới dữ liệu.')})
+    .withSuccessHandler(d=>{document.body.classList.remove('loading');if(DATA.courseId&&DATA.courseId!==d.courseId)clearLearningState();DATA=d;hideAuth();renderAll();if(showToast===true)toast('Đã làm mới dữ liệu.')})
     .withFailureHandler(e=>{document.body.classList.remove('loading');if(!authFail(e))toast('Không tải được dữ liệu: '+((e&&e.message)||e))})
     .getBootstrapData(TOKEN);
 }
@@ -436,20 +462,30 @@ function submitAuth(){
     [fn]({username:username,password:password,displayName:$('aName').value});
 }
 function resetUi(){
-  flashIndex=0;currentDay=1;currentPractice=null;
-  $('quizResult').innerHTML='';
+  clearLearningState();
   ['vWord','vPinyin','vMeaning','vTopic','vExample','vExampleMeaning','chatInput','practiceAnswer'].forEach(id=>{if($(id))$(id).value=''});
   resetChat();
+}
+function clearLearningState(){
+  flashIndex=0;currentDay=1;nextDay=1;currentPractice=null;practiceIndex=0;currentExercises=[];quizState=null;learningCourseId='';
+  ['quizResult','quizQuestions','lessonWords','lessonGrammar','lessonTasks','sampleDialogue','practiceFeedback'].forEach(id=>$(id).innerHTML='');
+  $('practicePrompt').textContent='Chọn một bài trong giáo trình để bắt đầu.';
+  $('practiceAnswer').value='';$('practiceAnswer').disabled=true;$('practiceCounter').textContent='0/0';
+  $('lessonTitle').textContent='Chọn bài học';$('lessonObjective').textContent='';$('lessonWeek').textContent='';
+  $('flashCard').innerHTML='';$('flashSource').value='lesson';$('quizSource').value='lesson';
 }
 function logout(){
   showAuth('Bạn đã đăng xuất.');
   DATA=emptyData();resetUi();renderAll();showView('dashboard');
 }
-function getLesson(day){return DATA.curriculum.find(c=>c.day===day)}
+function getLesson(day){return DATA.curriculum.find(c=>Number(c.day)===Number(day))}
 function curCourse(){return DATA.courses.find(c=>c.id===DATA.courseId)||{name:'Khóa học',description:''}}
-function doneDays(){return DATA.progress.filter(x=>x.status==='completed').map(x=>Number(x.day))}
+function doneDays(){return [...new Set(DATA.progress.filter(x=>x.status==='completed').map(x=>Number(x.day)))]}
 
 function renderAll(){
+  if(learningCourseId&&learningCourseId!==DATA.courseId)clearLearningState();
+  const firstLoad=!learningCourseId&&!!DATA.courseId;
+  learningCourseId=DATA.courseId;
   const total=DATA.totalDays||DATA.curriculum.length;
   const done=doneDays().filter(d=>DATA.curriculum.some(c=>c.day===d)).length;
   const pct=total?Math.round(done/total*100):0;
@@ -469,19 +505,25 @@ function renderAll(){
   $('curriculumDesc').textContent=course.description||'Lộ trình học theo từng ngày';
   $('userName').textContent='👤 '+(DATA.profile.learnerName||DATA.username||'Học viên');
   $('profileName').value=DATA.profile.learnerName||'';
-  $('profileGoal').value=DATA.profile.dailyGoal||20;
+  $('profileGoal').value=DATA.profile.dailyGoal||60;
   $('profileNotes').value=DATA.profile.notes||'';
 
   const cur=DATA.curriculum;
   if(cur.length){
     const dd=doneDays();
     const next=cur.find(c=>!dd.includes(c.day));
-    if(next){currentDay=next.day;$('nextLessonText').textContent=`Bài ${next.day} · ${next.title}`}
-    else{currentDay=cur[cur.length-1].day;$('nextLessonText').textContent='Chúc mừng! Bạn đã hoàn thành khóa này. Hãy ôn lại hoặc chọn khóa học khác.'}
+    nextDay=Number(next?next.day:cur[cur.length-1].day);
+    if(firstLoad||!getLesson(currentDay))currentDay=nextDay;
+    if(next){$('nextLessonText').textContent=`Bài ${next.day} · ${next.title}`}
+    else{$('nextLessonText').textContent='Bạn đã đánh dấu hoàn thành khóa này. Hãy đối chiếu kết quả kiểm tra và ôn lại phần còn yếu.'}
   }else{
-    currentDay=1;$('nextLessonText').textContent='Khóa này chưa có bài học.';
+    currentDay=1;nextDay=1;$('nextLessonText').textContent='Khóa này chưa có bài học.';
   }
-  renderCourseSelect();renderCourseGrid();renderMiniDays();renderCurriculum();renderVocabulary();renderFlashcard();renderReport();renderHistory();renderQuiz();
+  const goals=Array.isArray(course.goals)?course.goals:[course.goals||'Học đều mỗi ngày, nghe và đọc lại nội dung; kiểm tra trước khi chuyển bài.'];
+  $('courseGoals').innerHTML=goals.map(g=>`<p>${esc(g)}</p>`).join('');
+  renderStudySelectors();
+  renderCourseSelect();renderCourseGrid();renderMiniDays();renderCurriculum();renderVocabulary();renderFlashcard();renderReport();renderHistory();
+  renderQuiz();
 }
 
 /* ===== Khóa học ===== */
@@ -498,7 +540,20 @@ function renderCourseGrid(){
 }
 function switchCourse(id){
   if(!id||id===DATA.courseId)return;
-  callServer('setCurrentCourse',id,()=>{toast('Đã chuyển khóa học.');loadData();showView('dashboard')});
+  callServer('setCurrentCourse',id,()=>{clearLearningState();toast('Đã chuyển khóa học.');loadData();showView('dashboard')});
+}
+function renderStudySelectors(){
+  const options=DATA.curriculum.map(c=>`<option value="${Number(c.day)}" ${Number(c.day)===Number(currentDay)?'selected':''}>Ngày ${Number(c.day)} · ${esc(c.title)}</option>`).join('');
+  ['flashDay','quizDay'].forEach(id=>$(id).innerHTML=options);
+  const old=$('mockDay').value;
+  const mocks=DATA.curriculum.filter(c=>c.content&&c.content.kind==='mock');
+  $('mockDay').innerHTML=mocks.map(c=>`<option value="${Number(c.day)}" ${String(c.day)===old?'selected':''}>Ngày ${Number(c.day)} · ${esc(c.title)}</option>`).join('');
+  $('mockDayBox').hidden=$('quizSource').value!=='mock';
+}
+function setStudyDay(day){
+  if(quizState&&quizState.saving){renderStudySelectors();toast('Đang lưu kết quả. Hãy đợi rồi đổi bài.');return}
+  if(!getLesson(Number(day)))return;
+  openLesson(Number(day),true);renderFlashcard();renderQuiz();
 }
 
 function renderMiniDays(){
@@ -506,6 +561,8 @@ function renderMiniDays(){
   $('miniDays').innerHTML=DATA.curriculum.map(c=>`<div class="day ${done.includes(c.day)?'done':''} ${c.day===currentDay?'current':''}" onclick="openLesson(${c.day})"><b>${c.day}${done.includes(c.day)?' ✓':''}</b></div>`).join('')||'<div class="empty" style="grid-column:1/-1">Chưa có bài học.</div>';
 }
 function showView(name){
+  if(name==='quiz')renderQuiz();
+  if(name==='flashcards')renderFlashcard();
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   const target=$('view-'+name);if(target)target.classList.add('active');
   document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===name));
@@ -516,23 +573,39 @@ function showView(name){
 document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
 
 /* ===== Bài học ===== */
-function openToday(){openLesson(currentDay)}
-function openLesson(day){
+function openToday(){openLesson(nextDay)}
+function openLesson(day,keepView){
+  if(quizState&&quizState.saving){toast('Đang lưu kết quả. Hãy đợi rồi đổi bài.');return}
   const c=getLesson(day);if(!c){toast('Chưa có bài học này.');return}
-  currentDay=day;
+  if(Number(currentDay)!==Number(day)){quizState=null;flashIndex=0}
+  currentDay=Number(day);renderStudySelectors();renderMiniDays();
   $('lessonWeek').textContent='TUẦN '+(Math.ceil(day/7))+(c.week?' · '+String(c.week).toUpperCase():'');
   $('lessonTitle').textContent='Bài '+day+' · '+c.title;
   $('lessonObjective').textContent=c.objective||'';
   $('lessonWords').innerHTML=c.vocab.length?c.vocab.map(v=>wordCard(v[0],v[1],v[2],true)).join(''):'<div class="empty">Bài này chưa có từ vựng.</div>';
+  const content=c.content||{};
+  $('lessonMinutes').textContent=content.minutes?'Lịch thực hành · '+content.minutes+' phút':'Lịch thực hành trong ngày';
+  const tasks=Array.isArray(content.tasks)&&content.tasks.length?content.tasks:['Nghe và đọc lại từ vựng trong bài.','Đọc hội thoại, luyện câu mẫu và tự kiểm tra.'];
+  $('lessonTasks').innerHTML=tasks.map(t=>`<li>${esc(t)}</li>`).join('');
+  $('lessonGrammar').innerHTML=Array.isArray(content.grammar)&&content.grammar.length?content.grammar.map(g=>`<div class="grammar-item"><strong>${esc(g.pattern)}</strong><div>${esc(g.explanation)}</div><div>${esc(g.example)} <button class="btn ghost small" onclick="speakText(dec('${enc(g.example)}'))">Nghe ví dụ</button></div><div class="muted">${esc(g.pinyin)} · ${esc(g.meaning)}</div></div>`).join(''):'<p class="muted">Bài cũ chưa có phần ngữ pháp riêng. Luyện theo từ và bài tập bên dưới.</p>';
+  $('sampleDialogue').innerHTML=Array.isArray(content.dialogue)&&content.dialogue.length?content.dialogue.map((line,i)=>`<div class="bubble ${i%2?'user':'teacher'}">${esc(line.zh)}<small>${esc(line.py)} · ${esc(line.vi)}</small><button class="btn ghost small" onclick="speakText(dec('${enc(line.zh)}'))">Nghe câu ${i+1}</button></div>`).join(''):'<div class="empty">Bài này chưa có hội thoại mẫu.</div>';
   setupPractice(c);
   $('practiceAnswer').value='';$('practiceFeedback').textContent='';
-  showView('lesson');
+  if(!keepView)showView('lesson');
 }
 function setupPractice(c){
-  if(c.practice&&c.practice.prompt){currentPractice=c.practice}
-  else if(c.vocab.length){const v=c.vocab[0];currentPractice={prompt:`Hãy viết chữ Hán cho từ: “${v[2]}”.`,answer:v[0],pinyin:v[1]}}
-  else currentPractice={prompt:'Hãy tự viết một câu tiếng Trung với nội dung bài vừa học.',answer:'',pinyin:''};
-  $('practicePrompt').textContent=currentPractice.prompt;
+  currentExercises=Learning.exercisesFor(c);practiceIndex=0;renderPractice();
+}
+function renderPractice(){
+  currentPractice=currentExercises[practiceIndex]||null;
+  $('practicePrompt').textContent=currentPractice?currentPractice.prompt:'Bài này chưa có bài tập chấm tự động.';
+  $('practiceCounter').textContent=currentPractice?(practiceIndex+1)+'/'+currentExercises.length:'0/0';
+  $('practiceAnswer').value='';$('practiceFeedback').textContent='';
+  $('practicePrev').disabled=practiceIndex<=0;$('practiceNext').disabled=practiceIndex>=currentExercises.length-1;
+  $('practiceCheck').disabled=!currentPractice;$('practiceAnswer').disabled=!currentPractice;
+}
+function movePractice(delta){
+  practiceIndex=Math.max(0,Math.min(currentExercises.length-1,practiceIndex+delta));renderPractice();
 }
 function wordCard(h,p,m,withSave){
   return `<div class="word-card tilt"><div class="han">${esc(h)}</div><div class="py">${esc(p)}</div><p>${esc(m)}</p><div class="wc-actions"><button class="btn ghost small" onclick="speakText(dec('${enc(h)}'))">🔊 Nghe</button>${withSave?`<button class="btn light small" onclick="quickSave('${enc(h)}','${enc(p)}','${enc(m)}')">＋ Lưu</button>`:''}</div></div>`;
@@ -541,14 +614,12 @@ function speakLessonWords(){
   const c=getLesson(currentDay);if(!c||!c.vocab.length)return;
   speakText(c.vocab.map(v=>v[0]).join('，')+'。');
 }
-function normZh(s){return String(s||'').replace(/[\s，。！？、,.!?；;：:“”"'‘’]/g,'')}
 function checkPractice(){
   const a=$('practiceAnswer').value.trim();const f=$('practiceFeedback');const p=currentPractice;
   if(!a){f.textContent='Bạn hãy nhập câu trả lời trước nhé.';return}
-  if(!p||!p.answer){f.textContent='Tốt! Bạn đã viết một câu. Hãy đọc to câu đó vài lần để nhớ nhé.';return}
+  if(!p||!p.answer){f.textContent='Bài này chưa có đáp án để chấm tự động. Hãy đối chiếu với nội dung bài học.';return}
   const sample=p.answer+(p.pinyin?' · '+p.pinyin:'');
-  if(normZh(a).includes(normZh(p.answer))){f.textContent='Chính xác! Đáp án mẫu: '+sample}
-  else{f.textContent='Gợi ý đáp án mẫu: '+sample+'. Bạn thử so sánh và viết lại nhé.'}
+  f.textContent=(Learning.acceptsAnswer(a,p)?'Chính xác! ':'Chưa khớp đáp án được chấp nhận. ')+'Đáp án mẫu: '+sample+(p.explanation?' · '+p.explanation:'');
 }
 function completeLesson(){
   const c=getLesson(currentDay);if(!c)return;
@@ -579,8 +650,12 @@ function renderVocabulary(){
 }
 
 /* ===== Flashcard lật 3D ===== */
+function flashWords(){return Learning.wordsFor({curriculum:DATA.curriculum,progress:DATA.progress,vocabulary:DATA.vocabulary,day:currentDay,source:$('flashSource').value||'lesson'})}
+function changeFlashSource(){flashIndex=0;renderFlashcard()}
 function renderFlashcard(){
-  const words=DATA.vocabulary.length?DATA.vocabulary:[{word:'你好',pinyin:'nǐ hǎo',meaning:'Xin chào',example:'',exampleMeaning:''}];
+  const words=flashWords();
+  ['flashPrev','flashNext','flashListen'].forEach(id=>$(id).disabled=!words.length);
+  if(!words.length){$('flashCard').innerHTML='<div class="empty flash-empty">Nguồn này chưa có từ. Chọn bài có từ vựng hoặc thêm từ vào sổ tay.</div>';$('flashCounter').textContent='0/0';return}
   flashIndex=Math.max(0,Math.min(flashIndex,words.length-1));
   const w=words[flashIndex];
   const fc=$('flashCard');fc.classList.remove('flipped');
@@ -588,9 +663,9 @@ function renderFlashcard(){
   fc.innerHTML=`<div class="flip-inner"><div class="face front"><div><div class="han">${esc(w.word)}</div><div class="py">${esc(w.pinyin||'')}</div><div class="muted">Chạm để lật thẻ</div></div></div><div class="face back"><div><div class="big">${esc(w.meaning)}</div>${ex}</div></div></div>`;
   $('flashCounter').textContent=(flashIndex+1)+'/'+words.length;
 }
-function nextCard(){const n=DATA.vocabulary.length||1;flashIndex=(flashIndex+1)%n;renderFlashcard()}
-function prevCard(){const n=DATA.vocabulary.length||1;flashIndex=(flashIndex-1+n)%n;renderFlashcard()}
-function speakCurrentCard(){const w=DATA.vocabulary[flashIndex];speakText(w?w.word:'你好')}
+function nextCard(){const n=flashWords().length;if(n){flashIndex=(flashIndex+1)%n;renderFlashcard()}}
+function prevCard(){const n=flashWords().length;if(n){flashIndex=(flashIndex-1+n)%n;renderFlashcard()}}
+function speakCurrentCard(){const w=flashWords()[flashIndex];if(w)speakText(w.word)}
 
 /* ===== Giọng nói & hội thoại ===== */
 function speakText(text){
@@ -636,29 +711,67 @@ function startVoiceInput(){
 }
 
 /* ===== Kiểm tra ===== */
-const quizData=[
-  {q:'你好 có nghĩa là gì?',opts:['Tạm biệt','Xin chào','Cảm ơn'],a:1},
-  {q:'Pinyin của 谢谢 là gì?',opts:['zàijiàn','xièxie','nǐ hǎo'],a:1},
-  {q:'我 nghĩa là gì?',opts:['Tôi','Bạn','Anh ấy'],a:0},
-  {q:'你叫什么名字？ dùng để hỏi điều gì?',opts:['Bạn ở đâu?','Bạn bao nhiêu tuổi?','Bạn tên là gì?'],a:2},
-  {q:'再见 có nghĩa là gì?',opts:['Xin lỗi','Tạm biệt','Không có gì'],a:1}
-];
-function renderQuiz(){
-  $('quizQuestions').innerHTML=quizData.map((q,i)=>`<div class="quiz-q"><b>Câu ${i+1}. ${esc(q.q)}</b>${q.opts.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div>`).join('');
+function changeQuizSource(){
+  if(quizState&&quizState.saving){$('quizSource').value=quizState.source;$('mockDay').value=String(quizState.day);toast('Đang lưu kết quả. Hãy đợi rồi đổi đề.');return}
+  quizState=null;renderStudySelectors();renderQuiz(true);
+}
+function renderQuiz(force){
+  const source=$('quizSource').value||'lesson';
+  const completedDays=source==='cumulative'?DATA.progress.filter(p=>p.status==='completed').map(p=>Number(p.day)).sort((a,b)=>a-b).join(','):'';
+  const key=[DATA.courseId,currentDay,source,source==='mock'?$('mockDay').value:'',completedDays].join('|');
+  if(!force&&quizState&&quizState.key===key)return;
+  if(quizState&&quizState.saving)return;
+  const built=Learning.buildQuiz({curriculum:DATA.curriculum,progress:DATA.progress,day:currentDay,courseId:DATA.courseId,source,mockDay:Number($('mockDay').value)});
+  quizState={...built,key,saving:false,saved:false,submitted:false};
+  $('quizResult').innerHTML='';$('quizSubmit').disabled=!built.questions.length;
+  $('quizSubmit').textContent='Nộp bài và chấm điểm';
+  $('mockDayBox').hidden=source!=='mock';
+  const counts=Learning.gradeQuiz(built.questions,[]).sections;
+  $('quizScope').textContent=`${curCourse().name} · ngày ${built.day} · ${built.questions.length} câu (${counts.listening.total} nghe, ${counts.reading.total} đọc).`;
+  $('quizQuestions').innerHTML=built.questions.length?built.questions.map((q,i)=>`<div class="quiz-q"><fieldset><legend>Câu ${i+1} · ${q.kind==='listening'?'Nghe':'Đọc'}. ${esc(q.prompt)}</legend>${q.kind==='listening'?`<button class="btn light small" type="button" onclick="playQuizAudio(${i})" aria-label="Nghe câu ${i+1}">Nghe câu ${i+1}</button>`:''}${q.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</fieldset></div>`).join(''):'<div class="empty">Phạm vi này chưa đủ câu hỏi. Hãy chọn một bài có nội dung hoặc thêm ít nhất hai từ có nghĩa khác nhau vào bài học.</div>';
+}
+function playQuizAudio(index){
+  const q=quizState&&quizState.questions[index];if(q&&q.kind==='listening')speakText(q.audio);
+}
+function quizReview(state,answers,grade){
+  const sections=grade.sections;
+  return `<b>Kết quả: ${grade.correct}/${grade.total} · ${grade.score}/100 điểm</b><p class="muted">Nghe: ${sections.listening.correct}/${sections.listening.total} · Đọc: ${sections.reading.correct}/${sections.reading.total}. Đối chiếu từng câu và luyện lại phần còn nhầm.</p>`+state.questions.map((q,i)=>`<div class="quiz-review"><b>Câu ${i+1}: ${answers[i]===q.answer?'Đúng':'Chưa đúng'}</b><div>Bạn chọn: ${esc(q.options[answers[i]])} · Đáp án: ${esc(q.options[q.answer])}</div>${q.kind==='listening'?`<div>Lời đọc: ${esc(q.audio)}</div>`:''}<div class="muted">${esc(q.explanation)}</div></div>`).join('');
 }
 function submitQuiz(){
-  let score=0,answered=0;
-  quizData.forEach((q,i)=>{const a=document.querySelector(`input[name="q${i}"]:checked`);if(a){answered++;if(Number(a.value)===q.a)score++}});
-  if(answered<quizData.length){toast('Hãy trả lời đủ 5 câu trước khi nộp.');return}
-  const pct=Math.round(score/quizData.length*100);
-  $('quizResult').innerHTML=`<b>Kết quả: ${score}/${quizData.length} · ${pct}/100 điểm</b><p class="muted">${pct>=80?'Rất tốt! Hãy tiếp tục luyện tập.':pct>=60?'Khá tốt. Ôn lại những phần còn nhầm nhé.':'Cần ôn lại từ vựng và cấu trúc cơ bản.'}</p>`;
-  callServer('saveQuizResult',{day:currentDay,score:pct,total:100,details:score+'/'+quizData.length,courseId:DATA.courseId},()=>{loadData();toast('Đã lưu kết quả kiểm tra.')});
+  const state=quizState;
+  if(!state||state.saving||state.saved)return;
+  if(state.courseId!==DATA.courseId){toast('Khóa học đã thay đổi. Hãy tạo lại bộ câu hỏi.');return}
+  const answers=state.answers||state.questions.map((q,i)=>{const a=document.querySelector(`input[name="q${i}"]:checked`);return a?Number(a.value):null});
+  const grade=Learning.gradeQuiz(state.questions,answers);
+  if(!grade.complete){toast(state.questions.length?'Hãy trả lời đủ '+state.questions.length+' câu trước khi nộp.':'Chưa có câu hỏi để nộp.');return}
+  state.answers=answers;state.submitted=true;state.saving=true;
+  $('quizSubmit').disabled=true;$('quizSubmit').textContent='Đang lưu kết quả...';
+  document.querySelectorAll('#quizQuestions input').forEach(input=>input.disabled=true);
+  $('quizResult').innerHTML=quizReview(state,answers,grade);
+  const sections=grade.sections;
+  const details=`${grade.correct}/${grade.total}; nghe ${sections.listening.correct}/${sections.listening.total}; đọc ${sections.reading.correct}/${sections.reading.total}; nguồn ${state.source}`;
+  callServer('saveQuizResult',{day:state.day,score:grade.score,total:100,details,courseId:state.courseId},()=>{
+    state.saving=false;state.saved=true;
+    if(quizState===state){$('quizSubmit').textContent='Đã lưu kết quả';$('quizSubmit').disabled=true}
+    loadData();toast('Đã lưu kết quả kiểm tra.');
+  },()=>{
+    state.saving=false;
+    if(quizState===state){$('quizSubmit').disabled=false;$('quizSubmit').textContent='Thử lưu lại kết quả'}
+  });
 }
 
 /* ===== Báo cáo & lịch sử ===== */
 function renderReport(){
   const rows=DATA.progress.filter(x=>x.status==='completed').sort((a,b)=>Number(a.day)-Number(b.day));
   $('reportRows').innerHTML=rows.length?rows.map(r=>`<div class="hist-row"><b>Ngày ${esc(r.day)}: ${esc(r.title)}</b><span style="color:var(--green)">Hoàn thành · ${esc(r.completedAt||'')}</span></div>`).join(''):'<div class="empty">Chưa có bài học hoàn thành.</div>';
+  const quizzes=DATA.quizzes.filter(q=>Number.isFinite(Number(q.score))&&Number(q.total)>0);
+  const average=quizzes.length?Math.round(quizzes.reduce((sum,q)=>sum+Number(q.score)/Number(q.total)*100,0)/quizzes.length):null;
+  const done=doneDays().filter(day=>getLesson(day)).length,total=DATA.curriculum.length;
+  const testedDays=new Set(quizzes.map(q=>Number(q.day))).size;
+  const mockDays=DATA.curriculum.filter(c=>c.content&&c.content.kind==='mock').map(c=>Number(c.day));
+  const mocks=quizzes.filter(q=>mockDays.includes(Number(q.day))&&/\/40(?:;|$)/.test(q.details||''));
+  const lastMock=mocks[mocks.length-1];
+  $('courseReadiness').innerHTML=`<h3>Mức độ ôn luyện</h3><p>Hoàn thành ${done}/${total} ngày · ${testedDays} ngày có kết quả kiểm tra đã lưu.</p><p>${average===null?'Chưa có điểm kiểm tra để đánh giá.':`Trung bình ${average}/100 từ ${quizzes.length} lượt kiểm tra.`} ${lastMock?`Đề mô phỏng gần nhất: ${Math.round(Number(lastMock.score)/Number(lastMock.total)*100)}/100.`:'Chưa có bằng chứng đã làm đủ đề mô phỏng 40 câu.'}</p><p>Tiến độ tự đánh dấu và điểm luyện tập giúp chọn phần cần ôn, không bảo đảm kết quả thi hoặc chứng nhận năng lực.</p>`;
 }
 function renderHistory(){
   const h=DATA.history||[];

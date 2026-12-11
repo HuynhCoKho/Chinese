@@ -4,6 +4,10 @@
 
 Gồm tài khoản học viên, chọn khóa học, giáo trình từng ngày, bài tập, sổ tay từ vựng, flashcard, luyện hội thoại, kiểm tra, hồ sơ và báo cáo tiến độ. Giao diện, nội dung hiển thị và logic học tập được chuyển từ ứng dụng Apps Script hiện có.
 
+Khóa **HSK1 trong 30 ngày** bổ sung lộ trình theo danh sách 300 từ của đề cương HSK 3.0 đang áp dụng: 24 ngày học theo chủ đề, 4 ngày ôn và 2 bài luyện tổng hợp 40 câu nghe–đọc. Mỗi ngày có ngữ pháp, hội thoại, bài tập, thời lượng và lịch ôn. Đây là nội dung luyện tập, không phải đề thi hoặc chứng chỉ.
+
+Giáo trình nằm trong `data/hsk1-30.json`; danh sách tham chiếu 300 từ và nguồn công khai nằm trong `data/hsk1-reference.json`. Xem [thiết kế và cách cập nhật Sheet](docs/hsk1-30.md). Dùng `node scripts/export-hsk1.cjs` để tạo bảng TSV có thể dán vào hai tab `Courses` và `Curriculum` cùng bản JSON bàn giao trong thư mục xuất.
+
 Riêng thanh đầu trang Pages được thu gọn theo yêu cầu: ô chọn khóa học, tên người dùng và nút Đăng xuất luôn nằm trên cùng một hàng. Ô chọn khóa học tự co lại và tên dài được rút gọn khi màn hình hẹp.
 
 ## Dữ liệu dùng chung
@@ -12,12 +16,13 @@ GitHub Pages phục vụ HTML/CSS/JavaScript. Google Apps Script xử lý đăng
 
 ID Google Sheet, dữ liệu học viên và khóa ký phiên không nằm trong repository. URL deployment Apps Script trong `assets/config.js` là địa chỉ dịch vụ công khai, không phải ID Sheet hay khóa truy cập.
 
-Giao diện Pages được phát hành độc lập. Cầu nối có deployment riêng; bản Apps Script gốc tiếp tục dùng phiên bản đã phát hành của nó. Hai bản cùng phụ thuộc dịch vụ Google và Sheet để đồng bộ dữ liệu.
+Giao diện Pages và ứng dụng Apps Script gốc có deployment riêng. Khi chỉ phát hành Pages, giữ phiên bản ứng dụng gốc; khi nâng cấp đồng thời cả hai giao diện, cập nhật `Index.html` của Apps Script và chuyển cả hai deployment hiện có sang cùng phiên bản mới. Hai bản cùng phụ thuộc dịch vụ Google và Sheet để đồng bộ dữ liệu. Xem [cách tạo bản Index độc lập và kiểm tra hai khóa học](docs/deployment.md).
 
 ## Cấu trúc
 
 - `index.html`: giao diện và logic học tập gốc.
 - `assets/gas-client.js`: chuyển các lời gọi `google.script.run` qua iframe Google.
+- `assets/learning.js`: logic bài tập, flashcard và chấm điểm dùng chung cho hai giao diện.
 - `assets/config.js`: địa chỉ deployment cầu nối.
 - `apps-script/`: mã máy chủ mẫu không chứa cấu hình riêng.
 - `tests/`: kiểm tra cầu nối và khả năng giữ nguyên giao diện.

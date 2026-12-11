@@ -1,47 +1,132 @@
 const assert = require('node:assert/strict');
-const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
-
+const L = require('../assets/learning.js');
 const root = path.join(__dirname, '..');
-// Git may check text files out with CRLF on Windows and LF elsewhere.
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
-const bridgeScripts = '<script src="assets/config.js"></script>\n<script src="assets/gas-client.js"></script>\n';
+const application = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+function harness(){
+  const elements=new Map(), calls=[],selected=new Map();
+  function element(id){
+    if(!elements.has(id)){
+      const classes=new Set();
+      elements.set(id,{id,innerHTML:'',textContent:'',value:id==='flashSource'?'lesson':id==='quizSource'?'lesson':'',style:{},disabled:false,classList:{add:x=>classes.add(x),remove:x=>classes.delete(x),contains:x=>classes.has(x),toggle:(x,on)=>{if(on===undefined? !classes.has(x):on)classes.add(x);else classes.delete(x)}},addEventListener(){}});
+    }
+    return elements.get(id);
+  }
+  const body=element('body');
+  const document={body,getElementById:element,querySelectorAll:()=>[],addEventListener(){},querySelector:selector=>{const m=selector.match(/name="q(\d+)"/);return m&&selected.has(Number(m[1]))?{value:selected.get(Number(m[1]))}:null}};
+  let success,failure;
+  const run=new Proxy({withSuccessHandler(fn){success=fn;return run},withFailureHandler(fn){failure=fn;return run}},{get(target,key){if(key in target)return target[key];return (...args)=>{calls.push({method:key,args,success,failure})}}});
+  const window={ChineseLearning:L,matchMedia:()=>({matches:false}),addEventListener(){},scrollTo(){}};
+  const context=vm.createContext({window,document,google:{script:{run}},console,setTimeout:()=>1,clearTimeout(){},localStorage:{getItem(){return ''},setItem(){},removeItem(){}},encodeURIComponent,decodeURIComponent});
+  vm.runInContext(application,context);
+  return {context,element,calls,selected,eval:code=>vm.runInContext(code,context),setData:data=>{context.fixture=data;vm.runInContext('DATA=fixture;learningCourseId=DATA.courseId;TOKEN="test-session";',context)}};
+}
+function data(){return {username:'test',profile:{},courses:[{id:'hsk1',name:'HSK 1',description:'Luyện cơ bản',total:2,done:1}],courseId:'hsk1',totalDays:2,progress:[{day:1,status:'completed',title:'Một'}],vocabulary:[],reviews:[],quizzes:[],history:[],curriculum:[{day:1,title:'Một',week:'Cơ bản',objective:'Chào hỏi',vocab:[['我','wǒ','tôi'],['你','nǐ','bạn'],['他','tā','anh ấy']],content:{minutes:60,tasks:['10 phút nghe'],grammar:[{pattern:'我是…',explanation:'Giới thiệu',example:'我是学生。',pinyin:'Wǒ shì xuésheng.',meaning:'Tôi là học sinh.'}],dialogue:[{zh:'你好。',py:'Nǐ hǎo.',vi:'Xin chào.'}],exercises:[{prompt:'Giới thiệu',answer:'我是学生。',explanation:'是 nối chủ ngữ với danh từ.'}],quiz:[{kind:'listening',prompt:'Nghe và chọn',audio:'我是学生',options:['Tôi là học sinh','Bạn là bác sĩ'],answer:0,explanation:'是 là là.'},{kind:'reading',prompt:'我 nghĩa là gì?',options:['tôi','bạn'],answer:0,explanation:'我 chỉ người nói.'}]}},{day:2,title:'Hai',objective:'Số',vocab:[['一','yī','một'],['二','èr','hai']]}]}}
 
-test('the original source is preserved apart from the bridge and compact account header', () => {
-  assert.equal(html.split(bridgeScripts).length, 2, 'load the bridge exactly once');
-  const original = html.replace(bridgeScripts, '')
-    .replace(/    \/\* Pages: compact account header \*\/[\s\S]*?    \/\* End compact account header \*\/\n/, '')
-    .replace(
-      '        <div class="user-actions">\n          <div class="user-pill" id="userName">👤 Học viên</div>\n          <button class="btn ghost small" onclick="logout()">⎋ Đăng xuất</button>\n        </div>',
-      '        <div class="user-pill" id="userName">👤 Học viên</div>\n        <button class="btn ghost small" onclick="logout()">⎋ Đăng xuất</button>'
-    );
-  const hash = crypto.createHash('sha256').update(original, 'utf8').digest('hex');
-  assert.equal(hash, '0136b32db2e7d687d07d5f2a6958fcc323dc436ac71711f24245d15a67b8c535');
+test('configuration, bridge and learning library load before the application',()=>{
+  const scripts=['assets/config.js','assets/gas-client.js','assets/learning.js'].map(src=>html.indexOf('<script src="'+src+'"></script>'));
+  assert.ok(scripts[0]>=0&&scripts[0]<scripts[1]&&scripts[1]<scripts[2]&&scripts[2]<html.indexOf('<script>'));
+  new vm.Script(application,{filename:'index.html:inline-script'});
 });
-
-test('configuration and the bridge load before the unchanged application', () => {
-  const config = html.indexOf('<script src="assets/config.js"></script>');
-  const bridge = html.indexOf('<script src="assets/gas-client.js"></script>');
-  const application = html.indexOf('<script>');
-  assert.ok(config >= 0 && config < bridge && bridge < application);
-  assert.equal(html.match(/<script\b[^>]*src=/g).length, 2);
-});
-
-test('the original application JavaScript is unchanged and has valid syntax', () => {
-  const application = html.match(/<script>([\s\S]*?)<\/script>/);
-  assert.ok(application, 'the original inline application exists');
-  const hash = crypto.createHash('sha256').update(application[1], 'utf8').digest('hex');
-  assert.equal(hash, 'd582ea920ae56dce8070720a0ef8e11c587d891d7a7300322621ac8afd8510a1');
-  new vm.Script(application[1], { filename: 'index.html:inline-script' });
-});
-
-test('public configuration contains only the bridge endpoint', () => {
-  const context = { window: {} };
-  vm.runInNewContext(fs.readFileSync(path.join(root, 'assets/config.js'), 'utf8'), context);
-  assert.deepEqual(Object.keys(context.window.CHINESE_CONFIG), ['bridgeUrl']);
-  assert.equal(typeof context.window.CHINESE_CONFIG.bridgeUrl, 'string');
+test('public configuration contains only the bridge endpoint',()=>{
+  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'assets/config.js'),'utf8'),context);
+  assert.deepEqual(Object.keys(context.window.CHINESE_CONFIG),['bridgeUrl']);
+  assert.equal(typeof context.window.CHINESE_CONFIG.bridgeUrl,'string');
   assert.ok(!/docs\.google\.com\/spreadsheets|spreadsheetId|sheetId/i.test(html));
+});
+test('refresh keeps the active lesson while recommending the next incomplete day',()=>{
+  const h=harness();h.setData(data());h.eval('currentDay=1;renderAll()');
+  assert.equal(h.eval('currentDay'),1);assert.match(h.element('nextLessonText').textContent,/Bài 2/);
+  h.eval('openToday()');assert.equal(h.eval('currentDay'),2);
+});
+test('lesson renders authored tasks, grammar and dialogue with escaped content',()=>{
+  const h=harness(),d=data();d.curriculum[0].content.grammar[0].explanation='<img onerror=bad>';h.setData(d);h.eval('openLesson(1)');
+  assert.match(h.element('lessonTasks').innerHTML,/10 phút nghe/);
+  assert.match(h.element('lessonGrammar').innerHTML,/&lt;img onerror=bad&gt;/);
+  assert.match(h.element('sampleDialogue').innerHTML,/Nǐ hǎo/);
+  h.element('practiceAnswer').value='我不是学生';h.eval('checkPractice()');assert.doesNotMatch(h.element('practiceFeedback').textContent,/Chính xác/);
+  h.element('practiceAnswer').value=' 我是学生！ ';h.eval('checkPractice()');assert.match(h.element('practiceFeedback').textContent,/Chính xác/);assert.match(h.element('practiceFeedback').textContent,/chủ ngữ/);
+});
+test('flashcards default to lesson vocabulary and show an honest empty notebook',()=>{
+  const h=harness();h.setData(data());h.eval('renderFlashcard()');assert.match(h.element('flashCard').innerHTML,/我/);assert.equal(h.element('flashCounter').textContent,'1/3');
+  h.element('flashSource').value='notebook';h.eval('changeFlashSource()');assert.equal(h.element('flashCounter').textContent,'0/0');assert.doesNotMatch(h.element('flashCard').innerHTML,/你好/);
+});
+test('quiz rejects incomplete answers, saves captured course/day once and retains answers on refresh',()=>{
+  const h=harness();h.setData(data());h.eval('currentDay=1;renderQuiz()');
+  h.eval('submitQuiz()');assert.equal(h.calls.length,0);
+  h.selected.set(0,0);h.selected.set(1,1);
+  h.eval('submitQuiz();submitQuiz()');
+  assert.equal(h.calls.length,1);assert.equal(h.calls[0].method,'saveQuizResult');
+  assert.equal(h.calls[0].args[1].day,1);assert.equal(h.calls[0].args[1].courseId,'hsk1');assert.equal(h.calls[0].args[1].total,100);
+  const before=h.element('quizQuestions').innerHTML;
+  h.calls[0].success({});
+  const load=h.calls.find(c=>c.method==='getBootstrapData');assert.ok(load);load.success(data());
+  assert.equal(h.element('quizQuestions').innerHTML,before);assert.match(h.element('quizResult').innerHTML,/Kết quả/);
+});
+test('a notebook refresh preserves a visible unfinished quiz and its selected source day',()=>{
+  const h=harness();h.setData(data());h.eval('currentDay=1;renderQuiz()');h.element('quizQuestions').innerHTML='retained answers';h.eval('loadData()');h.calls[0].success(data());
+  assert.equal(h.element('quizQuestions').innerHTML,'retained answers');assert.equal(h.eval('currentDay'),1);
+});
+test('listening transcript is hidden in markup until submission and revealed in review',()=>{
+  const h=harness();h.setData(data());h.eval('renderQuiz()');assert.doesNotMatch(h.element('quizQuestions').innerHTML,/我是学生/);
+  h.selected.set(0,0);h.selected.set(1,1);h.eval('submitQuiz()');assert.match(h.element('quizResult').innerHTML,/我是学生/);assert.match(h.element('quizResult').innerHTML,/Nghe/);assert.match(h.element('quizResult').innerHTML,/Đọc/);
+});
+test('course switching clears stale lesson, quiz and flashcard state',()=>{
+  const h=harness();h.setData(data());h.eval('renderQuiz();switchCourse("other")');h.calls[0].success({});
+  assert.equal(h.eval('currentPractice'),null);assert.equal(h.eval('quizState'),null);assert.equal(h.eval('flashIndex'),0);
+});
+test('course evidence reports saved normalized quiz results without a guaranteed outcome',()=>{
+  const h=harness(),d=data();d.quizzes=[{day:1,score:70,total:100},{day:2,score:90,total:100}];h.setData(d);h.eval('renderAll()');
+  assert.match(h.element('courseReadiness').innerHTML,/80/);assert.match(h.element('courseReadiness').innerHTML,/1\/2/);assert.match(h.element('courseReadiness').innerHTML,/không bảo đảm/i);
+});
+test('changing the study day updates practice and saving progress uses the visible lesson',()=>{
+  const h=harness();h.setData(data());h.eval('openLesson(1);setStudyDay(2)');
+  assert.match(h.element('lessonTitle').textContent,/Hai/);
+  assert.match(h.element('practicePrompt').textContent,/một/);
+  h.eval('completeLesson()');assert.equal(h.calls[0].args[1].day,2);assert.equal(h.calls[0].args[1].title,'Hai');
+});
+test('exercise navigation exposes each authored prompt and resets prior feedback',()=>{
+  const h=harness(),d=data();d.curriculum[0].content.exercises.push({prompt:'Nói bạn',answer:'你',explanation:'Đại từ ngôi thứ hai.'});h.setData(d);h.eval('openLesson(1);movePractice(1)');
+  assert.equal(h.element('practicePrompt').textContent,'Nói bạn');assert.equal(h.element('practiceCounter').textContent,'2/2');assert.equal(h.element('practiceNext').disabled,true);
+  h.element('practiceAnswer').value='你';h.eval('checkPractice();movePractice(-1)');assert.equal(h.element('practiceFeedback').textContent,'');assert.equal(h.element('practiceAnswer').value,'');
+});
+test('an empty quiz cannot be submitted and a failed save keeps its grade available',()=>{
+  const h=harness(),d=data();d.curriculum=[];h.setData(d);h.eval('renderQuiz();submitQuiz()');assert.equal(h.calls.length,0);assert.equal(h.element('quizSubmit').disabled,true);
+  h.setData(data());h.eval('renderQuiz(true)');h.selected.set(0,0);h.selected.set(1,1);h.eval('submitQuiz()');h.calls[0].failure(new Error('request failed'));
+  assert.equal(h.element('quizSubmit').disabled,false);assert.match(h.element('quizResult').innerHTML,/100\/100/);
+});
+test('course goal text cannot inject markup into the dashboard',()=>{
+  const h=harness(),d=data();d.courses[0].goals=['<script>bad()</script>'];h.setData(d);h.eval('renderAll()');assert.match(h.element('courseGoals').innerHTML,/&lt;script&gt;/);assert.doesNotMatch(h.element('courseGoals').innerHTML,/<script>/);
+});
+test('changing quiz source while a result is saving preserves the pending attempt',()=>{
+  const h=harness();h.setData(data());h.eval('renderQuiz()');h.selected.set(0,0);h.selected.set(1,1);h.eval('submitQuiz()');h.element('quizSource').value='cumulative';h.eval('changeQuizSource();submitQuiz()');
+  assert.equal(h.calls.length,1);assert.equal(h.eval('quizState.saving'),true);assert.equal(h.eval('quizState.source'),'lesson');assert.equal(h.element('quizSource').value,'lesson');
+});
+test('the first bootstrap selects the recommended day and later refreshes preserve a chosen old lesson',()=>{
+  const h=harness();h.eval('TOKEN="session";loadData()');h.calls[0].success(data());assert.equal(h.eval('currentDay'),2);
+  h.eval('openLesson(1);loadData()');h.calls[1].success(data());assert.equal(h.eval('currentDay'),1);
+});
+test('cumulative quiz refreshes after saved completion while preserving its captured day and newly learned lesson',()=>{
+  const h=harness(),initial=data();initial.progress=[];h.setData(initial);
+  h.eval('openLesson(1);completeLesson()');
+  assert.equal(h.calls[0].method,'saveLessonProgress');
+  h.eval('setStudyDay(2);document.getElementById("quizSource").value="cumulative";changeQuizSource()');
+  assert.equal(h.eval('quizState.day'),2);
+  assert.doesNotMatch(h.element('quizQuestions').innerHTML,/我是学生/);
+  h.calls[0].success({ok:true});
+  const updated=data();updated.progress=[{day:1,status:'completed',title:'Một'}];
+  h.calls[1].success(updated);
+  assert.equal(h.eval('currentDay'),2);
+  assert.equal(h.eval('quizState.day'),2);
+  assert.match(h.element('quizQuestions').innerHTML,/Tôi là học sinh/);
+});
+test('a progress refresh does not replace a quiz attempt while its captured result is saving',()=>{
+  const h=harness();h.setData(data());h.eval('currentDay=1;renderQuiz()');h.selected.set(0,0);h.selected.set(1,1);h.eval('submitQuiz()');
+  const captured=h.eval('quizState');
+  h.eval('loadData()');const updated=data();updated.progress=[{day:1,status:'completed',title:'Một'}];h.calls[1].success(updated);
+  assert.equal(h.eval('quizState'),captured);assert.equal(h.eval('quizState.saving'),true);assert.equal(h.calls[0].args[1].day,1);
 });

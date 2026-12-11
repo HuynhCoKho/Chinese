@@ -29,7 +29,7 @@ const MAX_VOCAB_PER_USER = 1000;
 const SCHEMA = {
   Users:      ['userId', 'username', 'salt', 'hash', 'createdAt', 'lastLogin'],
   Courses:    ['courseId', 'name', 'description', 'active'],
-  Curriculum: ['courseId', 'day', 'week', 'title', 'objective', 'vocab', 'practice'],
+  Curriculum: ['courseId', 'day', 'week', 'title', 'objective', 'vocab', 'practice', 'content'],
   Profile:    ['key', 'value', 'userId'],
   Progress:   ['day', 'title', 'status', 'completedAt', 'courseId', 'userId'],
   Vocabulary: ['id', 'word', 'pinyin', 'meaning', 'topic', 'example', 'exampleMeaning', 'createdAt', 'userId'],
@@ -154,6 +154,15 @@ function getSheet_(name) {
 function migrate_(sh, name) {
   const headers = SCHEMA[name];
   const lastCol = sh.getLastColumn();
+  // Curriculum content is an append-only extension. Refuse unexpected columns
+  // before writing so a renamed/reordered sheet cannot silently lose its data.
+  if (name === 'Curriculum') {
+    const existing = lastCol ? sh.getRange(1, 1, 1, lastCol).getDisplayValues()[0] : [];
+    if ((lastCol !== headers.length - 1 && lastCol !== headers.length) ||
+        !existing.every((header, i) => header === headers[i])) {
+      throw new Error('Cấu trúc cột Curriculum không đúng. Vui lòng kiểm tra tiêu đề trước khi cập nhật.');
+    }
+  }
   if (lastCol >= headers.length) return;
   const missing = headers.slice(lastCol);
   sh.getRange(1, lastCol + 1, 1, missing.length).setValues([missing])
@@ -251,7 +260,7 @@ function seedIfEmpty_() {
     if (cu.getLastRow() < 2) {
       const rows = getSeedCurriculum_().map(x => [
         DEFAULT_COURSE, String(x.day), x.week, x.title, x.objective,
-        x.vocab.map(v => v.join('|')).join(';'), x.practice || ''
+        x.vocab.map(v => v.join('|')).join(';'), x.practice || '', ''
       ]);
       cu.getRange(2, 1, rows.length, SCHEMA.Curriculum.length).setValues(rows);
     }
@@ -368,6 +377,55 @@ function parsePractice_(s) {
   return { prompt: a[0], answer: a[1] || '', pinyin: a[2] || '' };
 }
 
+/** Optional structured lesson data. Invalid cells keep the legacy lesson usable. */
+function parseLessonContent_(s) {
+  if (typeof s !== 'string' || !s.trim() || s.length > 48000) return null;
+  try {
+    const data = JSON.parse(s);
+    const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
+    const text = (value, max, required) => typeof value === 'string' && value.length <= max && (!required || !!value.trim());
+    if (!record(data) || !bridgeJsonValue_(data, 0, []) ||
+        !Number.isInteger(data.minutes) || data.minutes < 1 || data.minutes > 600 ||
+        ['lesson', 'review', 'mock'].indexOf(data.kind) === -1) return null;
+
+    const list = (key, max, valid) => {
+      const values = data[key] === undefined ? [] : data[key];
+      if (!Array.isArray(values) || values.length > max || !values.every(valid)) throw new Error('LESSON_CONTENT_INVALID');
+      return values;
+    };
+    const fields = (item, keys) => record(item) && keys.every(key => text(item[key], key === 'explanation' ? 4000 : 2000, false));
+    const grammar = list('grammar', 20, item => fields(item, ['pattern', 'explanation', 'example', 'pinyin', 'meaning']) && text(item.pattern, 2000, true));
+    const dialogue = list('dialogue', 80, item => fields(item, ['zh', 'py', 'vi']) && text(item.zh, 2000, true));
+    const exercises = list('exercises', 50, item => fields(item, ['prompt', 'answer', 'pinyin', 'explanation']) &&
+      text(item.prompt, 2000, true) && text(item.answer, 2000, true) &&
+      (item.alternatives === undefined || (Array.isArray(item.alternatives) && item.alternatives.length <= 20 && item.alternatives.every(answer => text(answer, 2000, true)))));
+    const quiz = list('quiz', 100, item => fields(item, ['prompt', 'explanation']) && text(item.prompt, 2000, true) &&
+      ['listening', 'reading'].indexOf(item.kind) !== -1 &&
+      (item.audio === undefined || text(item.audio, 2000, false)) &&
+      Array.isArray(item.options) && item.options.length >= 2 && item.options.length <= 8 && item.options.every(option => text(option, 2000, true)) &&
+      Number.isInteger(item.answer) && item.answer >= 0 && item.answer < item.options.length);
+    const reviewDays = list('reviewDays', 60, day => Number.isInteger(day) && day >= 1 && day <= 366);
+    const tasks = list('tasks', 20, task => text(task, 2000, true));
+    const pick = (item, keys) => {
+      const value = {};
+      keys.forEach(key => { if (item[key] !== undefined) value[key] = item[key]; });
+      return value;
+    };
+    return {
+      minutes: data.minutes,
+      kind: data.kind,
+      grammar: grammar.map(item => pick(item, ['pattern', 'explanation', 'example', 'pinyin', 'meaning'])),
+      dialogue: dialogue.map(item => pick(item, ['zh', 'py', 'vi'])),
+      exercises: exercises.map(item => pick(item, ['prompt', 'answer', 'alternatives', 'pinyin', 'explanation'])),
+      quiz: quiz.map(item => pick(item, ['kind', 'prompt', 'audio', 'options', 'answer', 'explanation'])),
+      reviewDays: reviewDays,
+      tasks: tasks
+    };
+  } catch (_) {
+    return null;
+  }
+}
+
 function isActive_(v) {
   return ['no', 'false', '0', 'không', 'khong', 'off'].indexOf(String(v || '').trim().toLowerCase()) === -1;
 }
@@ -381,7 +439,8 @@ function getCurriculumFor_(courseId, all) {
       title: r.title,
       objective: r.objective,
       vocab: parseVocab_(r.vocab),
-      practice: parsePractice_(r.practice)
+      practice: parsePractice_(r.practice),
+      content: parseLessonContent_(r.content)
     }))
     .sort((a, b) => a.day - b.day);
 }
@@ -542,7 +601,7 @@ function saveQuizResult(token, p) {
       day: String(Number(p.day) || ''),
       score: String(score),
       total: '100',
-      details: 'Đúng ' + safe_(p.details, 20) + ' câu',
+      details: 'Đúng ' + safe_(p.details, 300) + ' câu',
       courseId: safe_(p.courseId, 60) || DEFAULT_COURSE,
       userId: userId
     });

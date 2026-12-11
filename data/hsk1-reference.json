@@ -1,0 +1,1807 @@
+{
+  "standard": "HSK 3.0; PDF công bố 2025-11, thực hiện 2026-07",
+  "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf",
+  "sourcePage": "Trang in 77–84; HSK 一级词汇大纲; serial 1–300",
+  "vocabulary": [
+    {
+      "index": 1,
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "meaningVi": "yêu; thích"
+    },
+    {
+      "index": 2,
+      "hanzi": "八",
+      "pinyin": "bā",
+      "meaningVi": "tám"
+    },
+    {
+      "index": 3,
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "meaningVi": "bố"
+    },
+    {
+      "index": 4,
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "meaningVi": "trợ từ đề nghị hoặc phỏng đoán"
+    },
+    {
+      "index": 5,
+      "hanzi": "白天",
+      "pinyin": "báitiān",
+      "meaningVi": "ban ngày"
+    },
+    {
+      "index": 6,
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "meaningVi": "trăm"
+    },
+    {
+      "index": 7,
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "meaningVi": "nửa"
+    },
+    {
+      "index": 8,
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "meaningVi": "bánh bao"
+    },
+    {
+      "index": 9,
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "meaningVi": "cốc"
+    },
+    {
+      "index": 10,
+      "hanzi": "本",
+      "pinyin": "běn",
+      "meaningVi": "quyển (lượng từ sách)"
+    },
+    {
+      "index": 11,
+      "hanzi": "边",
+      "pinyin": "biān",
+      "meaningVi": "bên; phía"
+    },
+    {
+      "index": 12,
+      "hanzi": "病",
+      "pinyin": "bìng",
+      "meaningVi": "bệnh; bị bệnh"
+    },
+    {
+      "index": 13,
+      "hanzi": "不",
+      "pinyin": "bù",
+      "meaningVi": "không"
+    },
+    {
+      "index": 14,
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "meaningVi": "không có gì"
+    },
+    {
+      "index": 15,
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "meaningVi": "đừng; không muốn"
+    },
+    {
+      "index": 16,
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "meaningVi": "món ăn; rau"
+    },
+    {
+      "index": 17,
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "meaningVi": "trà"
+    },
+    {
+      "index": 18,
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "meaningVi": "hát"
+    },
+    {
+      "index": 19,
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "meaningVi": "siêu thị"
+    },
+    {
+      "index": 20,
+      "hanzi": "车",
+      "pinyin": "chē",
+      "meaningVi": "xe"
+    },
+    {
+      "index": 21,
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaningVi": "ăn"
+    },
+    {
+      "index": 22,
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "meaningVi": "taxi"
+    },
+    {
+      "index": 23,
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "meaningVi": "mặc"
+    },
+    {
+      "index": 24,
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "meaningVi": "gọi điện thoại"
+    },
+    {
+      "index": 25,
+      "hanzi": "大",
+      "pinyin": "dà",
+      "meaningVi": "to; lớn"
+    },
+    {
+      "index": 26,
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "meaningVi": "mọi người"
+    },
+    {
+      "index": 27,
+      "hanzi": "大学",
+      "pinyin": "dàxué",
+      "meaningVi": "đại học"
+    },
+    {
+      "index": 28,
+      "hanzi": "大学生",
+      "pinyin": "dàxuéshēng",
+      "meaningVi": "sinh viên đại học"
+    },
+    {
+      "index": 29,
+      "hanzi": "到",
+      "pinyin": "dào",
+      "meaningVi": "đến; tới"
+    },
+    {
+      "index": 30,
+      "hanzi": "的",
+      "pinyin": "de",
+      "meaningVi": "của; trợ từ định ngữ"
+    },
+    {
+      "index": 31,
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "meaningVi": "em trai"
+    },
+    {
+      "index": 32,
+      "hanzi": "第",
+      "pinyin": "dì",
+      "meaningVi": "thứ (tiền tố số thứ tự)"
+    },
+    {
+      "index": 33,
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "meaningVi": "giờ (đồng hồ)"
+    },
+    {
+      "index": 34,
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "meaningVi": "điện thoại"
+    },
+    {
+      "index": 35,
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "meaningVi": "máy tính"
+    },
+    {
+      "index": 36,
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "meaningVi": "tivi"
+    },
+    {
+      "index": 37,
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "meaningVi": "phim"
+    },
+    {
+      "index": 38,
+      "hanzi": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "meaningVi": "rạp chiếu phim"
+    },
+    {
+      "index": 39,
+      "hanzi": "店",
+      "pinyin": "diàn",
+      "meaningVi": "cửa hàng"
+    },
+    {
+      "index": 40,
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "meaningVi": "đồ vật"
+    },
+    {
+      "index": 41,
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "meaningVi": "đều; tất cả"
+    },
+    {
+      "index": 42,
+      "hanzi": "读",
+      "pinyin": "dú",
+      "meaningVi": "đọc"
+    },
+    {
+      "index": 43,
+      "hanzi": "读书",
+      "pinyin": "dúshū",
+      "meaningVi": "đọc sách; đi học"
+    },
+    {
+      "index": 44,
+      "hanzi": "对",
+      "pinyin": "duì",
+      "meaningVi": "đúng; đối với"
+    },
+    {
+      "index": 45,
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "meaningVi": "xin lỗi"
+    },
+    {
+      "index": 46,
+      "hanzi": "多",
+      "pinyin": "duō",
+      "meaningVi": "nhiều"
+    },
+    {
+      "index": 47,
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "meaningVi": "bao nhiêu"
+    },
+    {
+      "index": 48,
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "meaningVi": "con trai"
+    },
+    {
+      "index": 49,
+      "hanzi": "二",
+      "pinyin": "èr",
+      "meaningVi": "hai"
+    },
+    {
+      "index": 50,
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "meaningVi": "cơm; bữa ăn"
+    },
+    {
+      "index": 51,
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "meaningVi": "nhà hàng"
+    },
+    {
+      "index": 52,
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "meaningVi": "căn phòng"
+    },
+    {
+      "index": 53,
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "meaningVi": "máy bay"
+    },
+    {
+      "index": 54,
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "meaningVi": "vô cùng; rất"
+    },
+    {
+      "index": 55,
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "meaningVi": "phút; phân (tiền)"
+    },
+    {
+      "index": 56,
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "meaningVi": "phút (thời lượng)"
+    },
+    {
+      "index": 57,
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "meaningVi": "vui; vui mừng"
+    },
+    {
+      "index": 58,
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "meaningVi": "anh trai"
+    },
+    {
+      "index": 59,
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "meaningVi": "bài hát"
+    },
+    {
+      "index": 60,
+      "hanzi": "个",
+      "pinyin": "gè",
+      "meaningVi": "cái; người (lượng từ)"
+    },
+    {
+      "index": 61,
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "meaningVi": "cho"
+    },
+    {
+      "index": 62,
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "meaningVi": "công việc; làm việc"
+    },
+    {
+      "index": 63,
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "meaningVi": "công ty"
+    },
+    {
+      "index": 64,
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "meaningVi": "chó"
+    },
+    {
+      "index": 65,
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "meaningVi": "đắt"
+    },
+    {
+      "index": 66,
+      "hanzi": "国",
+      "pinyin": "guó",
+      "meaningVi": "nước; quốc gia"
+    },
+    {
+      "index": 67,
+      "hanzi": "还",
+      "pinyin": "hái",
+      "meaningVi": "còn; cũng"
+    },
+    {
+      "index": 68,
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "meaningVi": "trẻ em; con"
+    },
+    {
+      "index": 69,
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "meaningVi": "tiếng Hán"
+    },
+    {
+      "index": 70,
+      "hanzi": "汉字",
+      "pinyin": "Hànzì",
+      "meaningVi": "chữ Hán"
+    },
+    {
+      "index": 71,
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "meaningVi": "tốt; khỏe"
+    },
+    {
+      "index": 72,
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "meaningVi": "ngon (đồ ăn)"
+    },
+    {
+      "index": 73,
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "meaningVi": "đẹp; hay (để xem)"
+    },
+    {
+      "index": 74,
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "meaningVi": "hay (để nghe)"
+    },
+    {
+      "index": 75,
+      "hanzi": "好玩儿",
+      "pinyin": "hǎowánr",
+      "meaningVi": "vui; thú vị"
+    },
+    {
+      "index": 76,
+      "hanzi": "号",
+      "pinyin": "hào",
+      "meaningVi": "số; ngày (khẩu ngữ)"
+    },
+    {
+      "index": 77,
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "meaningVi": "uống"
+    },
+    {
+      "index": 78,
+      "hanzi": "和",
+      "pinyin": "hé",
+      "meaningVi": "và; cùng với"
+    },
+    {
+      "index": 79,
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "meaningVi": "rất (cũng nối tính từ)"
+    },
+    {
+      "index": 80,
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "meaningVi": "sau"
+    },
+    {
+      "index": 81,
+      "hanzi": "回",
+      "pinyin": "huí",
+      "meaningVi": "về; quay lại"
+    },
+    {
+      "index": 82,
+      "hanzi": "会",
+      "pinyin": "huì",
+      "meaningVi": "biết; có thể (kỹ năng)"
+    },
+    {
+      "index": 83,
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "meaningVi": "tàu hỏa"
+    },
+    {
+      "index": 84,
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "meaningVi": "trứng gà"
+    },
+    {
+      "index": 85,
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "meaningVi": "mấy"
+    },
+    {
+      "index": 86,
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "meaningVi": "nhà; gia đình"
+    },
+    {
+      "index": 87,
+      "hanzi": "家人",
+      "pinyin": "jiārén",
+      "meaningVi": "người nhà"
+    },
+    {
+      "index": 88,
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "meaningVi": "gặp"
+    },
+    {
+      "index": 89,
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "meaningVi": "chiếc; bộ (lượng từ)"
+    },
+    {
+      "index": 90,
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "meaningVi": "sủi cảo"
+    },
+    {
+      "index": 91,
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "meaningVi": "gọi; tên là"
+    },
+    {
+      "index": 92,
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "meaningVi": "chị gái"
+    },
+    {
+      "index": 93,
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "meaningVi": "năm nay"
+    },
+    {
+      "index": 94,
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "meaningVi": "hôm nay"
+    },
+    {
+      "index": 95,
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "meaningVi": "chín"
+    },
+    {
+      "index": 96,
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "meaningVi": "cảm thấy; cho rằng"
+    },
+    {
+      "index": 97,
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaningVi": "mở; lái"
+    },
+    {
+      "index": 98,
+      "hanzi": "开车",
+      "pinyin": "kāichē",
+      "meaningVi": "lái xe"
+    },
+    {
+      "index": 99,
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "meaningVi": "xem; nhìn"
+    },
+    {
+      "index": 100,
+      "hanzi": "看病",
+      "pinyin": "kànbìng",
+      "meaningVi": "khám bệnh"
+    },
+    {
+      "index": 101,
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "meaningVi": "nhìn thấy"
+    },
+    {
+      "index": 102,
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "meaningVi": "có thể; được phép"
+    },
+    {
+      "index": 103,
+      "hanzi": "课",
+      "pinyin": "kè",
+      "meaningVi": "bài học; tiết học"
+    },
+    {
+      "index": 104,
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "meaningVi": "người (đếm thành viên gia đình)"
+    },
+    {
+      "index": 105,
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "meaningVi": "đồng; tệ (khẩu ngữ)"
+    },
+    {
+      "index": 106,
+      "hanzi": "来",
+      "pinyin": "lái",
+      "meaningVi": "đến; tới"
+    },
+    {
+      "index": 107,
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "meaningVi": "giáo viên"
+    },
+    {
+      "index": 108,
+      "hanzi": "了",
+      "pinyin": "le",
+      "meaningVi": "trợ từ hoàn thành hoặc thay đổi"
+    },
+    {
+      "index": 109,
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "meaningVi": "lạnh"
+    },
+    {
+      "index": 110,
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "meaningVi": "trong"
+    },
+    {
+      "index": 111,
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "meaningVi": "hai (trước lượng từ)"
+    },
+    {
+      "index": 112,
+      "hanzi": "零",
+      "pinyin": "líng",
+      "meaningVi": "không (số 0)"
+    },
+    {
+      "index": 113,
+      "hanzi": "六",
+      "pinyin": "liù",
+      "meaningVi": "sáu"
+    },
+    {
+      "index": 114,
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "meaningVi": "mẹ"
+    },
+    {
+      "index": 115,
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "meaningVi": "trợ từ hỏi có/không"
+    },
+    {
+      "index": 116,
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "meaningVi": "mua"
+    },
+    {
+      "index": 117,
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "meaningVi": "bán"
+    },
+    {
+      "index": 118,
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "meaningVi": "bận"
+    },
+    {
+      "index": 119,
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "meaningVi": "mèo"
+    },
+    {
+      "index": 120,
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "meaningVi": "không sao"
+    },
+    {
+      "index": 121,
+      "hanzi": "没事",
+      "pinyin": "méishì",
+      "meaningVi": "không có việc gì; không sao"
+    },
+    {
+      "index": 122,
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "meaningVi": "không có; chưa"
+    },
+    {
+      "index": 123,
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "meaningVi": "em gái"
+    },
+    {
+      "index": 124,
+      "hanzi": "们",
+      "pinyin": "men",
+      "meaningVi": "hậu tố số nhiều"
+    },
+    {
+      "index": 125,
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "meaningVi": "cơm (đã nấu)"
+    },
+    {
+      "index": 126,
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "meaningVi": "bánh mì"
+    },
+    {
+      "index": 127,
+      "hanzi": "面条儿",
+      "pinyin": "miàntiáor",
+      "meaningVi": "mì sợi"
+    },
+    {
+      "index": 128,
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "meaningVi": "tên"
+    },
+    {
+      "index": 129,
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "meaningVi": "năm sau"
+    },
+    {
+      "index": 130,
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "meaningVi": "ngày mai"
+    },
+    {
+      "index": 131,
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "meaningVi": "nào"
+    },
+    {
+      "index": 132,
+      "hanzi": "哪个",
+      "pinyin": "nǎge",
+      "meaningVi": "cái nào"
+    },
+    {
+      "index": 133,
+      "hanzi": "哪里",
+      "pinyin": "nǎlǐ",
+      "meaningVi": "ở đâu"
+    },
+    {
+      "index": 134,
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "meaningVi": "ở đâu"
+    },
+    {
+      "index": 135,
+      "hanzi": "哪些",
+      "pinyin": "nǎxiē",
+      "meaningVi": "những cái nào"
+    },
+    {
+      "index": 136,
+      "hanzi": "那",
+      "pinyin": "nà",
+      "meaningVi": "kia; đó"
+    },
+    {
+      "index": 137,
+      "hanzi": "那边",
+      "pinyin": "nàbiān",
+      "meaningVi": "phía kia"
+    },
+    {
+      "index": 138,
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "meaningVi": "cái kia"
+    },
+    {
+      "index": 139,
+      "hanzi": "那里",
+      "pinyin": "nàlǐ",
+      "meaningVi": "ở đó"
+    },
+    {
+      "index": 140,
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "meaningVi": "ở đó"
+    },
+    {
+      "index": 141,
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "meaningVi": "những cái kia"
+    },
+    {
+      "index": 142,
+      "hanzi": "男",
+      "pinyin": "nán",
+      "meaningVi": "nam"
+    },
+    {
+      "index": 143,
+      "hanzi": "男朋友",
+      "pinyin": "nánpéngyou",
+      "meaningVi": "bạn trai"
+    },
+    {
+      "index": 144,
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "meaningVi": "trợ từ hỏi lại hoặc tiếp diễn"
+    },
+    {
+      "index": 145,
+      "hanzi": "能",
+      "pinyin": "néng",
+      "meaningVi": "có thể (điều kiện, năng lực)"
+    },
+    {
+      "index": 146,
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "meaningVi": "bạn"
+    },
+    {
+      "index": 147,
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaningVi": "xin chào"
+    },
+    {
+      "index": 148,
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "meaningVi": "các bạn"
+    },
+    {
+      "index": 149,
+      "hanzi": "年",
+      "pinyin": "nián",
+      "meaningVi": "năm"
+    },
+    {
+      "index": 150,
+      "hanzi": "您",
+      "pinyin": "nín",
+      "meaningVi": "ngài; ông/bà (kính ngữ)"
+    },
+    {
+      "index": 151,
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "meaningVi": "sữa"
+    },
+    {
+      "index": 152,
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "meaningVi": "nữ"
+    },
+    {
+      "index": 153,
+      "hanzi": "女儿",
+      "pinyin": "nǚ’ér",
+      "meaningVi": "con gái"
+    },
+    {
+      "index": 154,
+      "hanzi": "女朋友",
+      "pinyin": "nǚpéngyou",
+      "meaningVi": "bạn gái"
+    },
+    {
+      "index": 155,
+      "hanzi": "女士",
+      "pinyin": "nǚshì",
+      "meaningVi": "quý cô; bà"
+    },
+    {
+      "index": 156,
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "meaningVi": "bạn"
+    },
+    {
+      "index": 157,
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "meaningVi": "rẻ"
+    },
+    {
+      "index": 158,
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "meaningVi": "đẹp"
+    },
+    {
+      "index": 159,
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "meaningVi": "táo"
+    },
+    {
+      "index": 160,
+      "hanzi": "七",
+      "pinyin": "qī",
+      "meaningVi": "bảy"
+    },
+    {
+      "index": 161,
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "meaningVi": "thức dậy"
+    },
+    {
+      "index": 162,
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "meaningVi": "nghìn"
+    },
+    {
+      "index": 163,
+      "hanzi": "前",
+      "pinyin": "qián",
+      "meaningVi": "trước"
+    },
+    {
+      "index": 164,
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "meaningVi": "tiền"
+    },
+    {
+      "index": 165,
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "meaningVi": "mời; xin"
+    },
+    {
+      "index": 166,
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "meaningVi": "xin hỏi"
+    },
+    {
+      "index": 167,
+      "hanzi": "去",
+      "pinyin": "qù",
+      "meaningVi": "đi"
+    },
+    {
+      "index": 168,
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "meaningVi": "năm ngoái"
+    },
+    {
+      "index": 169,
+      "hanzi": "热",
+      "pinyin": "rè",
+      "meaningVi": "nóng"
+    },
+    {
+      "index": 170,
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaningVi": "người"
+    },
+    {
+      "index": 171,
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "meaningVi": "quen biết"
+    },
+    {
+      "index": 172,
+      "hanzi": "日",
+      "pinyin": "rì",
+      "meaningVi": "ngày"
+    },
+    {
+      "index": 173,
+      "hanzi": "三",
+      "pinyin": "sān",
+      "meaningVi": "ba"
+    },
+    {
+      "index": 174,
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "meaningVi": "cửa hàng"
+    },
+    {
+      "index": 175,
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaningVi": "trên; lên"
+    },
+    {
+      "index": 176,
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "meaningVi": "đi làm"
+    },
+    {
+      "index": 177,
+      "hanzi": "上课",
+      "pinyin": "shàngkè",
+      "meaningVi": "vào học; lên lớp"
+    },
+    {
+      "index": 178,
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "meaningVi": "buổi sáng"
+    },
+    {
+      "index": 179,
+      "hanzi": "上学",
+      "pinyin": "shàngxué",
+      "meaningVi": "đi học"
+    },
+    {
+      "index": 180,
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "meaningVi": "ít"
+    },
+    {
+      "index": 181,
+      "hanzi": "谁",
+      "pinyin": "shéi/shuí",
+      "meaningVi": "ai"
+    },
+    {
+      "index": 182,
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "meaningVi": "cái gì"
+    },
+    {
+      "index": 183,
+      "hanzi": "生病",
+      "pinyin": "shēngbìng",
+      "meaningVi": "bị ốm"
+    },
+    {
+      "index": 184,
+      "hanzi": "十",
+      "pinyin": "shí",
+      "meaningVi": "mười"
+    },
+    {
+      "index": 185,
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "meaningVi": "lúc; khi"
+    },
+    {
+      "index": 186,
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "meaningVi": "thời gian"
+    },
+    {
+      "index": 187,
+      "hanzi": "事",
+      "pinyin": "shì",
+      "meaningVi": "việc; chuyện"
+    },
+    {
+      "index": 188,
+      "hanzi": "是",
+      "pinyin": "shì",
+      "meaningVi": "là"
+    },
+    {
+      "index": 189,
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "meaningVi": "điện thoại di động"
+    },
+    {
+      "index": 190,
+      "hanzi": "书",
+      "pinyin": "shū",
+      "meaningVi": "sách"
+    },
+    {
+      "index": 191,
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "meaningVi": "hiệu sách"
+    },
+    {
+      "index": 192,
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaningVi": "nước"
+    },
+    {
+      "index": 193,
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "meaningVi": "trái cây"
+    },
+    {
+      "index": 194,
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "meaningVi": "ngủ"
+    },
+    {
+      "index": 195,
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "meaningVi": "ngủ"
+    },
+    {
+      "index": 196,
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "meaningVi": "nói"
+    },
+    {
+      "index": 197,
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "meaningVi": "nói chuyện"
+    },
+    {
+      "index": 198,
+      "hanzi": "四",
+      "pinyin": "sì",
+      "meaningVi": "bốn"
+    },
+    {
+      "index": 199,
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "meaningVi": "tuổi"
+    },
+    {
+      "index": 200,
+      "hanzi": "他",
+      "pinyin": "tā",
+      "meaningVi": "anh ấy"
+    },
+    {
+      "index": 201,
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "meaningVi": "họ (nam hoặc hỗn hợp)"
+    },
+    {
+      "index": 202,
+      "hanzi": "它",
+      "pinyin": "tā",
+      "meaningVi": "nó (vật, con vật)"
+    },
+    {
+      "index": 203,
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "meaningVi": "chúng nó"
+    },
+    {
+      "index": 204,
+      "hanzi": "她",
+      "pinyin": "tā",
+      "meaningVi": "cô ấy"
+    },
+    {
+      "index": 205,
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "meaningVi": "họ (nữ)"
+    },
+    {
+      "index": 206,
+      "hanzi": "太",
+      "pinyin": "tài",
+      "meaningVi": "quá; rất"
+    },
+    {
+      "index": 207,
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "meaningVi": "ngày; trời"
+    },
+    {
+      "index": 208,
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "meaningVi": "thời tiết"
+    },
+    {
+      "index": 209,
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "meaningVi": "nghe"
+    },
+    {
+      "index": 210,
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "meaningVi": "nghe thấy"
+    },
+    {
+      "index": 211,
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "meaningVi": "bạn học"
+    },
+    {
+      "index": 212,
+      "hanzi": "外",
+      "pinyin": "wài",
+      "meaningVi": "ngoài"
+    },
+    {
+      "index": 213,
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "meaningVi": "bên ngoài"
+    },
+    {
+      "index": 214,
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "meaningVi": "chơi"
+    },
+    {
+      "index": 215,
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "meaningVi": "muộn; trễ"
+    },
+    {
+      "index": 216,
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "meaningVi": "bữa tối"
+    },
+    {
+      "index": 217,
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "meaningVi": "buổi tối"
+    },
+    {
+      "index": 218,
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "meaningVi": "a lô"
+    },
+    {
+      "index": 219,
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "meaningVi": "hỏi"
+    },
+    {
+      "index": 220,
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "meaningVi": "câu hỏi; vấn đề"
+    },
+    {
+      "index": 221,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaningVi": "tôi"
+    },
+    {
+      "index": 222,
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "meaningVi": "chúng tôi; chúng ta"
+    },
+    {
+      "index": 223,
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "meaningVi": "năm"
+    },
+    {
+      "index": 224,
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "meaningVi": "bữa trưa"
+    },
+    {
+      "index": 225,
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "meaningVi": "thích"
+    },
+    {
+      "index": 226,
+      "hanzi": "下",
+      "pinyin": "xià",
+      "meaningVi": "dưới; xuống"
+    },
+    {
+      "index": 227,
+      "hanzi": "下班",
+      "pinyin": "xiàbān",
+      "meaningVi": "tan làm"
+    },
+    {
+      "index": 228,
+      "hanzi": "下课",
+      "pinyin": "xiàkè",
+      "meaningVi": "tan học; hết tiết"
+    },
+    {
+      "index": 229,
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "meaningVi": "buổi chiều"
+    },
+    {
+      "index": 230,
+      "hanzi": "下雨",
+      "pinyin": "xià yǔ",
+      "meaningVi": "mưa (động từ)"
+    },
+    {
+      "index": 231,
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "meaningVi": "ông; ngài"
+    },
+    {
+      "index": 232,
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "meaningVi": "bây giờ"
+    },
+    {
+      "index": 233,
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "meaningVi": "muốn; nghĩ"
+    },
+    {
+      "index": 234,
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "meaningVi": "nhỏ"
+    },
+    {
+      "index": 235,
+      "hanzi": "小朋友",
+      "pinyin": "xiǎopéngyǒu",
+      "meaningVi": "bạn nhỏ; trẻ nhỏ"
+    },
+    {
+      "index": 236,
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "meaningVi": "giờ; tiếng (thời lượng)"
+    },
+    {
+      "index": 237,
+      "hanzi": "小学",
+      "pinyin": "xiǎoxué",
+      "meaningVi": "trường tiểu học"
+    },
+    {
+      "index": 238,
+      "hanzi": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "meaningVi": "học sinh tiểu học"
+    },
+    {
+      "index": 239,
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "meaningVi": "một ít; vài (lượng từ)"
+    },
+    {
+      "index": 240,
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "meaningVi": "viết"
+    },
+    {
+      "index": 241,
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "meaningVi": "cảm ơn"
+    },
+    {
+      "index": 242,
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "meaningVi": "mới"
+    },
+    {
+      "index": 243,
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "meaningVi": "tuần; thứ"
+    },
+    {
+      "index": 244,
+      "hanzi": "星期日",
+      "pinyin": "xīngqīrì",
+      "meaningVi": "Chủ nhật"
+    },
+    {
+      "index": 245,
+      "hanzi": "星期天",
+      "pinyin": "xīngqītiān",
+      "meaningVi": "Chủ nhật"
+    },
+    {
+      "index": 246,
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "meaningVi": "nghỉ ngơi"
+    },
+    {
+      "index": 247,
+      "hanzi": "学",
+      "pinyin": "xué",
+      "meaningVi": "học"
+    },
+    {
+      "index": 248,
+      "hanzi": "学生",
+      "pinyin": "xuéshēng",
+      "meaningVi": "học sinh; sinh viên"
+    },
+    {
+      "index": 249,
+      "hanzi": "学习",
+      "pinyin": "xuéxí",
+      "meaningVi": "học tập"
+    },
+    {
+      "index": 250,
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "meaningVi": "trường học"
+    },
+    {
+      "index": 251,
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "meaningVi": "tuyết"
+    },
+    {
+      "index": 252,
+      "hanzi": "要",
+      "pinyin": "yào",
+      "meaningVi": "muốn; cần"
+    },
+    {
+      "index": 253,
+      "hanzi": "也",
+      "pinyin": "yě",
+      "meaningVi": "cũng"
+    },
+    {
+      "index": 254,
+      "hanzi": "一",
+      "pinyin": "yī",
+      "meaningVi": "một"
+    },
+    {
+      "index": 255,
+      "hanzi": "一半",
+      "pinyin": "yíbàn",
+      "meaningVi": "một nửa"
+    },
+    {
+      "index": 256,
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "meaningVi": "một chút"
+    },
+    {
+      "index": 257,
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "meaningVi": "một lát; một lần ngắn"
+    },
+    {
+      "index": 258,
+      "hanzi": "一些",
+      "pinyin": "yìxiē",
+      "meaningVi": "một số; một ít"
+    },
+    {
+      "index": 259,
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "meaningVi": "quần áo"
+    },
+    {
+      "index": 260,
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "meaningVi": "bác sĩ"
+    },
+    {
+      "index": 261,
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "meaningVi": "bệnh viện"
+    },
+    {
+      "index": 262,
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "meaningVi": "ghế"
+    },
+    {
+      "index": 263,
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "meaningVi": "có"
+    },
+    {
+      "index": 264,
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "meaningVi": "có người/cái"
+    },
+    {
+      "index": 265,
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "meaningVi": "hơi (thường điều không mong muốn)"
+    },
+    {
+      "index": 266,
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "meaningVi": "một số; có người/cái"
+    },
+    {
+      "index": 267,
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "meaningVi": "mưa (danh từ)"
+    },
+    {
+      "index": 268,
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "meaningVi": "đồng; nhân dân tệ"
+    },
+    {
+      "index": 269,
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "meaningVi": "tháng"
+    },
+    {
+      "index": 270,
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaningVi": "lại; nữa (hướng tới tương lai)"
+    },
+    {
+      "index": 271,
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "meaningVi": "tạm biệt"
+    },
+    {
+      "index": 272,
+      "hanzi": "在",
+      "pinyin": "zài",
+      "meaningVi": "ở; tại; đang"
+    },
+    {
+      "index": 273,
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "meaningVi": "sớm"
+    },
+    {
+      "index": 274,
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn",
+      "meaningVi": "bữa sáng"
+    },
+    {
+      "index": 275,
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "meaningVi": "sáng sớm"
+    },
+    {
+      "index": 276,
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "meaningVi": "thế nào; bằng cách nào"
+    },
+    {
+      "index": 277,
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "meaningVi": "thế nào; ra sao"
+    },
+    {
+      "index": 278,
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "meaningVi": "tìm"
+    },
+    {
+      "index": 279,
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "meaningVi": "này"
+    },
+    {
+      "index": 280,
+      "hanzi": "这边",
+      "pinyin": "zhèbiān",
+      "meaningVi": "phía này"
+    },
+    {
+      "index": 281,
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "meaningVi": "cái này"
+    },
+    {
+      "index": 282,
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "meaningVi": "ở đây"
+    },
+    {
+      "index": 283,
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "meaningVi": "ở đây"
+    },
+    {
+      "index": 284,
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "meaningVi": "những cái này"
+    },
+    {
+      "index": 285,
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "meaningVi": "thật; thực sự"
+    },
+    {
+      "index": 286,
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "meaningVi": "đang"
+    },
+    {
+      "index": 287,
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "meaningVi": "con (lượng từ)"
+    },
+    {
+      "index": 288,
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "meaningVi": "biết"
+    },
+    {
+      "index": 289,
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "meaningVi": "Trung Quốc"
+    },
+    {
+      "index": 290,
+      "hanzi": "中文",
+      "pinyin": "Zhōngwén",
+      "meaningVi": "tiếng Trung"
+    },
+    {
+      "index": 291,
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "meaningVi": "buổi trưa"
+    },
+    {
+      "index": 292,
+      "hanzi": "中学",
+      "pinyin": "zhōngxué",
+      "meaningVi": "trường trung học"
+    },
+    {
+      "index": 293,
+      "hanzi": "中学生",
+      "pinyin": "zhōngxuéshēng",
+      "meaningVi": "học sinh trung học"
+    },
+    {
+      "index": 294,
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "meaningVi": "ở; cư trú"
+    },
+    {
+      "index": 295,
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "meaningVi": "bàn"
+    },
+    {
+      "index": 296,
+      "hanzi": "字",
+      "pinyin": "zì",
+      "meaningVi": "chữ"
+    },
+    {
+      "index": 297,
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "meaningVi": "hôm qua"
+    },
+    {
+      "index": 298,
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "meaningVi": "ngồi; đi (phương tiện)"
+    },
+    {
+      "index": 299,
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "meaningVi": "làm"
+    },
+    {
+      "index": 300,
+      "hanzi": "做饭",
+      "pinyin": "zuò fàn",
+      "meaningVi": "nấu ăn"
+    }
+  ]
+}
