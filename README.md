@@ -16,6 +16,8 @@ Khóa **HSK3 trong 90 ngày** nối tiếp HSK2, bổ sung đủ 500 mục từ 
 
 Danh sách chọn khóa và thẻ khóa học cùng xếp **Nền tảng → HSK1 → HSK2 → HSK3…**, theo số cấp HSK. Thanh đầu trang giữ ô chọn khóa học, tên người dùng và nút Đăng xuất trên cùng một hàng; ô chọn tự co lại và tên dài được rút gọn khi màn hình hẹp.
 
+Khóa **HSK4** gồm **120 ngày học tiếp sau HSK3**, bổ sung đủ 1.000 mục từ cấp 4 theo đề cương HSK 3.0, nâng danh mục tích lũy lên 2.000 mục từ. Gồm 80 bài học mới trong 16 tuần, các buổi ôn xen kẽ và tám ngày cuối tổng ôn, chữa lỗi, làm ba đề 70 câu/80 phút. Mỗi đề có 32 câu nghe, 32 câu đọc, năm câu viết có gợi ý và một đoạn văn tối thiểu 80 chữ Hán. Ứng dụng chấm 69 câu có đáp án; đoạn văn được đối chiếu bài mẫu và tiêu chí riêng, không cộng/trừ điểm tự động. Xem [lộ trình, đầu vào và giới hạn HSK4](docs/hsk4-120.md); chạy `npm run export:hsk4` để xuất giáo trình và lịch học. Giao diện Pages và Apps Script cần cùng bản cập nhật hỗ trợ HSK4.
+
 ## Dữ liệu dùng chung
 
 GitHub Pages phục vụ HTML/CSS/JavaScript. Google Apps Script xử lý đăng nhập và đọc/ghi Google Sheet riêng tư. Hai giao diện dùng cùng tài khoản và dữ liệu học tập; phiên đăng nhập lưu riêng theo từng website.

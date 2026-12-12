@@ -25,6 +25,16 @@ HSK3 dùng schema tám cột hiện tại, không cần thay cấu hình hoặc 
 
 ## Backend Google
 
+### Thêm nội dung HSK4
+
+Khóa `hsk4-120` có 120 bài; nguồn `data/hsk4-120.json` và danh sách 1.000 mục từ cấp 4 `data/hsk4-reference.json`. Chạy `npm run export:hsk4`; bộ xuất từ chối ghi đè tệp đã có, có thể truyền thư mục xuất mới.
+
+Sao lưu và đọc lại đúng hai tab `Courses`, `Curriculum` trước khi nối dữ liệu. Chỉ nối các cặp `hsk4-120`/ngày còn thiếu theo lô, rồi đọc lại toàn bộ 120 bài để so từng ô với TSV. Xác nhận đủ ngày 1–120, JSON nguyên vẹn và mọi hàng cũ khớp bản sao lưu trước khi bật một hàng khóa **HSK4** ở `Courses`. Không đọc hoặc thay tài khoản, tiến độ của học viên để nhập giáo trình.
+
+Schema backend được giữ nguyên. Hai giao diện cần bản `assets/learning.js` mới: HSK4 có đồng hồ 80 phút và 70 câu, trong đó 69 câu chấm tự động và một đoạn văn mở tự đánh giá. Năm câu viết có hướng dẫn dùng mô tả tình huống thay tranh của đề thật; phần viết đoạn có bài mẫu và tiêu chí, cần người học/giáo viên nhận xét. Báo cáo nhận diện kết quả đề theo 69 câu tự chấm, không quy đổi thành điểm chứng chỉ. Nội dung bài viết mở chỉ còn trong lượt làm hiện tại; backend lưu kết quả tổng hợp, không lưu nguyên văn bài viết.
+
+Tạo `Index.html` độc lập theo quy trình phía dưới, cập nhật cả hai deployment hiện có cùng phiên bản mới và phát hành Pages. Kiểm tra bài đầu/giữa/cuối, ba đề ở ngày 114/117/120, trường nhập đoạn văn, đồng hồ và kết quả lưu bằng tài khoản kiểm thử đã có. Muốn hoàn tác nội dung, tắt riêng trạng thái `active` của `hsk4-120` và giữ dữ liệu tiến độ; hoàn tác giao diện bằng phiên bản đã sao lưu.
+
 `apps-script/Code.gs` là bản nguồn mẫu đã bỏ ID riêng. Khi cài mới, đặt Script Property tên `SHEET_ID` trong giao diện quản trị Google Apps Script; không viết giá trị đó vào file hoặc GitHub Actions.
 
 Dự án đang vận hành có cấu hình máy chủ riêng. Thêm `Bridge.html`, nhánh xử lý `bridge=1` trong `doGet(e)` và ba hàm `bridgeCall`, `bridgeJsonValue_`, `bridgeError_` từ bản nguồn mẫu để phục vụ cầu nối. Luôn giữ cấu hình máy chủ riêng khi áp dụng thay đổi mã nguồn; không thay toàn bộ dự án bằng bản mẫu công khai. Cầu nối Pages dùng deployment web app riêng, chạy với chủ sở hữu và dùng cơ chế tài khoản sẵn có của ứng dụng. Khi chỉ phát hành Pages, giữ `Index.html` và phiên bản deployment ứng dụng gốc.

@@ -194,3 +194,26 @@ test('HSK3 guided writing uses text inputs and the 78-minute label and deadline'
   expired.tick(4679000);assert.equal(expired.calls.length,0);assert.equal(expired.element('quizTimer').textContent,'Còn lại 00:01');
   expired.tick(2000);assert.equal(expired.calls.length,1);assert.match(expired.element('quizResult').innerHTML,/Hết thời gian/);
 });
+
+test('HSK4 submits open writing separately from automatic marks and recognizes its saved mock',()=>{
+  const h=harness(),d=data();d.courseId='hsk4-120';d.courses=[{id:d.courseId,name:'HSK4'}];
+  d.curriculum=[{day:114,title:'Đề HSK4',vocab:[],content:{kind:'mock',quiz:[{kind:'reading',prompt:'原因是什么？',options:['堵车','生病'],answer:0,explanation:'交通原因。'}],exercises:[{prompt:'Sắp xếp từ thành câu: 我 / 已经 / 完成 / 作业 / 了',answer:'我已经完成作业了。',pinyin:'',explanation:'已经 đứng trước động từ.'},{prompt:'Tự đánh giá đoạn văn: kể một trải nghiệm.',answer:'这是一个写作示例。',pinyin:'',explanation:'Kiểm tra nội dung, ngữ pháp và mạch kể.'}]}}];
+  h.setData(d);h.eval('currentDay=114;renderQuiz()');
+  assert.equal(h.element('quizStart').textContent,'Bắt đầu đề · 80 phút');
+  assert.match(h.element('quizScope').textContent,/3 câu \(0 nghe, 1 đọc, 2 viết\)/);
+  assert.match(h.element('quizQuestions').innerHTML,/<textarea[^>]*id="quizAnswer2"/);
+  assert.doesNotMatch(h.element('quizQuestions').innerHTML,/这是一个写作示例/);
+  h.eval('startQuiz()');h.selected.set(0,0);h.element('quizAnswer1').value='我已经完成作业了。';
+  h.element('quizAnswer2').value='我昨天帮助了一个同学。<img onerror=bad>';
+  h.eval('submitQuiz()');
+  assert.equal(h.calls.length,1);assert.equal(h.calls[0].args[1].score,100);
+  assert.match(h.calls[0].args[1].details,/2\/2;.*viết 1\/1; tự đánh giá đoạn 1\/1; số câu 3/);
+  assert.match(h.element('quizResult').innerHTML,/Câu 3: Tự đánh giá theo tiêu chí/);
+  assert.match(h.element('quizResult').innerHTML,/&lt;img onerror=bad&gt;/);
+  assert.doesNotMatch(h.element('quizResult').innerHTML,/<img/);
+  h.calls[0].success({});d.quizzes=[{day:114,score:100,total:100,details:h.calls[0].args[1].details}];h.setData(d);h.eval('renderReport()');
+  assert.match(h.element('courseReadiness').innerHTML,/Đề mô phỏng gần nhất: 100\/100/);
+  h.eval('openLesson(114);movePractice(1)');h.element('practiceAnswer').value='这是一个写作示例。';h.eval('checkPractice()');
+  assert.match(h.element('practiceFeedback').textContent,/cần tự đối chiếu/);
+  assert.doesNotMatch(h.element('practiceFeedback').textContent,/Chính xác/);
+});

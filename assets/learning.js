@@ -17,9 +17,10 @@
     return list(courses).map((course,index)=>({course,index,rank:rank(course)}))
       .sort((a,b)=>(a.rank-b.rank)||a.index-b.index).map(item=>item.course);
   }
-  const writingFormat=exercise=>/chọn bộ phận chữ/u.test(text(exercise&&exercise.prompt))?'components':/điền đúng một chữ Hán/u.test(text(exercise&&exercise.prompt))?'hanzi':/Viết câu theo gợi ý/iu.test(text(exercise&&exercise.prompt))?'sentence':'';
+  const writingFormat=exercise=>/Tự đánh giá đoạn văn:/iu.test(text(exercise&&exercise.prompt))?'paragraph':/chọn bộ phận chữ/u.test(text(exercise&&exercise.prompt))?'components':/điền đúng một chữ Hán/u.test(text(exercise&&exercise.prompt))?'hanzi':/Viết câu theo gợi ý|Sắp xếp từ thành câu:/iu.test(text(exercise&&exercise.prompt))?'sentence':'';
   function normalizeAnswer(value){return text(value).normalize('NFKC').replace(/[\p{P}\p{Z}\s]/gu,'').toLowerCase()}
   function acceptsAnswer(value,exercise){
+    if(writingFormat(exercise)==='paragraph')return false;
     const answer=normalizeAnswer(value);
     return !!answer&&[exercise&&exercise.answer,...list(exercise&&exercise.alternatives)].some(x=>normalizeAnswer(x)===answer);
   }
@@ -92,6 +93,7 @@
   function writingQuestion(exercise,index){
     const format=writingFormat(exercise);
     if(!format||!text(exercise.answer))return null;
+    if(format==='paragraph')return {kind:'writing',input:'paragraph',ungraded:true,prompt:text(exercise.prompt),answer:text(exercise.answer),options:[],explanation:text(exercise.explanation)};
     if(format==='sentence')return {kind:'writing',input:'sentence',prompt:text(exercise.prompt),answer:text(exercise.answer),alternatives:list(exercise.alternatives).map(text).filter(Boolean),options:[],explanation:text(exercise.explanation)};
     if(format==='hanzi'){
       if(!/^\p{Script=Han}$/u.test(text(exercise.answer)))return null;
@@ -112,7 +114,7 @@
     }else if(source==='cumulative')lessons=scopedLessons(options);
     else lessons=curriculum.filter(c=>Number(c.day)===day);
     let questions=source==='cumulative'?cumulativeQuestions(lessons):lessons.flatMap(c=>list(c.content&&c.content.quiz)).map(cleanQuestion).filter(Boolean);
-    const mockMinutes={'hsk2-60':55,'hsk3-90':78}[text(options.courseId)];
+    const mockMinutes={'hsk2-60':55,'hsk3-90':78,'hsk4-120':80}[text(options.courseId)];
     const timedMock=!!mockMinutes&&source!=='cumulative'&&lessons.length===1&&lessons[0].content&&lessons[0].content.kind==='mock';
     if(timedMock)questions=questions.concat(list(lessons[0].content.exercises).map(writingQuestion).filter(Boolean));
     if(source!=='mock'&&!questions.length)questions=vocabQuiz(wordsFor({...options,source:source==='lesson'?'lesson':'learned'}));
@@ -121,8 +123,15 @@
   function gradeQuiz(questions,answers){
     const qs=list(questions),as=list(answers);
     const sections={listening:{correct:0,total:0},reading:{correct:0,total:0}};
-    let correct=0,answered=0;const results=[];
+    let correct=0,answered=0,total=0;const results=[],selfReview={answered:0,total:0};
     qs.forEach((q,i)=>{
+      if(q.input==='paragraph'&&q.ungraded){
+        selfReview.total++;
+        const a=as[i],valid=typeof a==='string'&&text(a).length<=2000&&/\p{Script=Han}/u.test(a);
+        if(valid){answered++;selfReview.answered++}
+        results.push(null);return;
+      }
+      total++;
       const kind=q.kind==='writing'?'writing':q.kind==='listening'?'listening':'reading';
       const section=sections[kind]||(sections[kind]={correct:0,total:0});section.total++;
       const a=as[i];
@@ -131,7 +140,7 @@
       results.push(right);
       if(valid)answered++;if(right){correct++;section.correct++}
     });
-    return {complete:qs.length>0&&answered===qs.length,answered,correct,total:qs.length,score:qs.length?Math.round(correct/qs.length*100):0,sections,results};
+    return {complete:qs.length>0&&answered===qs.length,answered,correct,total,score:total?Math.round(correct/total*100):0,sections,results,...(selfReview.total?{questionCount:qs.length,selfReview}:{})};
   }
   return {sortCourses,normalizeAnswer,acceptsAnswer,exercisesFor,scopedLessons,wordsFor,buildQuiz,gradeQuiz};
 });
