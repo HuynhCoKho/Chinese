@@ -35,6 +35,16 @@ Schema backend được giữ nguyên. Hai giao diện cần bản `assets/learn
 
 Tạo `Index.html` độc lập theo quy trình phía dưới, cập nhật cả hai deployment hiện có cùng phiên bản mới và phát hành Pages. Kiểm tra bài đầu/giữa/cuối, ba đề ở ngày 114/117/120, trường nhập đoạn văn, đồng hồ và kết quả lưu bằng tài khoản kiểm thử đã có. Muốn hoàn tác nội dung, tắt riêng trạng thái `active` của `hsk4-120` và giữ dữ liệu tiến độ; hoàn tác giao diện bằng phiên bản đã sao lưu.
 
+### Thêm nội dung HSK5
+
+Khóa `hsk5-150` có 150 ngày; nguồn biên soạn `scripts/build-hsk5.cjs`, danh sách đối chiếu `data/hsk5-reference.json`, ngân hàng ba đề `data/hsk5-mocks.json`. Chạy `npm run build:hsk5` để tạo `data/hsk5-150.json`, rồi `npm run export:hsk5 -- <thư-mục-xuất-mới>`. Bộ xuất tạo đúng năm tệp và từ chối ghi đè bản đã có.
+
+Đọc bản mới nhất và sao lưu đúng hai tab `Courses`, `Curriculum`. Đối chiếu metadata khóa và từng cặp mã/ngày trước khi chỉ nối dữ liệu thiếu. Đọc lại đủ 150 bài, so sánh từng ô với TSV, ngày 1–150 duy nhất và JSON nguyên vẹn; kiểm tra mọi hàng khóa/giáo trình cũ khớp backup. Chỉ sau đó bật đúng một hàng HSK5 trong `Courses`. Giữ schema tám cột, cấu hình riêng và dữ liệu học viên.
+
+Giao diện hỗ trợ đề 105 phút, 35 nghe + 35 đọc + hai bài viết mở ở ngày 143/146/150. Điểm tự động tính trên 70 câu, hai đoạn văn chỉ tự đánh giá theo rubric; nguyên văn bài viết không gửi vào bản ghi điểm. Backend cần nhận bài có tiền tố `Tự đánh giá đoạn văn:` với `answer` rỗng, vẫn yêu cầu đáp án cho bài tự chấm; kiểm tra parser hiện tại trước phát hành. Tái tạo Index độc lập theo quy trình bên dưới và chuyển cả hai deployment hiện có sang cùng phiên bản, rồi phát hành Pages. Kiểm tra khóa xuất hiện, bài đầu/giữa/cuối, đủ 72 câu, hai ô viết, đồng hồ, hết giờ/nộp một lần và kết quả được lưu bằng tài khoản kiểm thử đã có. Mô phỏng cục bộ không thay kiểm tra các bản đang phục vụ.
+
+Hoàn tác dữ liệu: tắt riêng `active` của `hsk5-150`, giữ tiến độ; hoàn tác giao diện bằng phiên bản đã sao lưu và chuyển cả hai deployment về phiên bản trước. Xem [lộ trình HSK5](hsk5-150.md) để biết đầu vào và giới hạn bài luyện.
+
 `apps-script/Code.gs` là bản nguồn mẫu đã bỏ ID riêng. Khi cài mới, đặt Script Property tên `SHEET_ID` trong giao diện quản trị Google Apps Script; không viết giá trị đó vào file hoặc GitHub Actions.
 
 Dự án đang vận hành có cấu hình máy chủ riêng. Thêm `Bridge.html`, nhánh xử lý `bridge=1` trong `doGet(e)` và ba hàm `bridgeCall`, `bridgeJsonValue_`, `bridgeError_` từ bản nguồn mẫu để phục vụ cầu nối. Luôn giữ cấu hình máy chủ riêng khi áp dụng thay đổi mã nguồn; không thay toàn bộ dự án bằng bản mẫu công khai. Cầu nối Pages dùng deployment web app riêng, chạy với chủ sở hữu và dùng cơ chế tài khoản sẵn có của ứng dụng. Khi chỉ phát hành Pages, giữ `Index.html` và phiên bản deployment ứng dụng gốc.

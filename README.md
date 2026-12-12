@@ -18,6 +18,8 @@ Danh sách chọn khóa và thẻ khóa học cùng xếp **Nền tảng → HSK
 
 Khóa **HSK4** gồm **120 ngày học tiếp sau HSK3**, bổ sung đủ 1.000 mục từ cấp 4 theo đề cương HSK 3.0, nâng danh mục tích lũy lên 2.000 mục từ. Gồm 80 bài học mới trong 16 tuần, các buổi ôn xen kẽ và tám ngày cuối tổng ôn, chữa lỗi, làm ba đề 70 câu/80 phút. Mỗi đề có 32 câu nghe, 32 câu đọc, năm câu viết có gợi ý và một đoạn văn tối thiểu 80 chữ Hán. Ứng dụng chấm 69 câu có đáp án; đoạn văn được đối chiếu bài mẫu và tiêu chí riêng, không cộng/trừ điểm tự động. Xem [lộ trình, đầu vào và giới hạn HSK4](docs/hsk4-120.md); chạy `npm run export:hsk4` để xuất giáo trình và lịch học. Giao diện Pages và Apps Script cần cùng bản cập nhật hỗ trợ HSK4.
 
+Khóa **HSK5** gồm **150 ngày học tiếp sau HSK4**, bổ sung 1.600 mục từ cấp 5 theo đề cương HSK 3.0, nâng danh mục tích lũy lên 3.600 mục từ. Hai mươi tuần gồm 100 bài mới (16 mục từ/bài), 40 buổi ôn và 10 ngày tổng ôn/chữa đề. Ba đề ở ngày 143/146/150 có 35 câu nghe, 35 câu đọc và hai bài viết mở, đồng hồ 105 phút. Điểm tự động tính trên 70 câu nghe–đọc; hai đoạn văn tự đánh giá theo tiêu chí, không chấm tự động. Q71 dùng mô tả tình huống thay bốn tranh của đề thật; âm thanh dùng giọng trình duyệt. Xem [lộ trình và giới hạn HSK5](docs/hsk5-150.md); chạy `npm run build:hsk5` rồi `npm run export:hsk5` để tái tạo và xuất giáo trình. Cần đồng bộ cả Pages và Index Apps Script.
+
 ## Dữ liệu dùng chung
 
 GitHub Pages phục vụ HTML/CSS/JavaScript. Google Apps Script xử lý đăng nhập và đọc/ghi Google Sheet riêng tư. Hai giao diện dùng cùng tài khoản và dữ liệu học tập; phiên đăng nhập lưu riêng theo từng website.

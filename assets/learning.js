@@ -26,7 +26,7 @@
   }
   function exercisesFor(lesson){
     if(!lesson)return [];
-    const authored=list(lesson.content&&lesson.content.exercises).filter(x=>x&&text(x.prompt)&&text(x.answer));
+    const authored=list(lesson.content&&lesson.content.exercises).filter(x=>x&&text(x.prompt)&&(text(x.answer)||writingFormat(x)==='paragraph'));
     // These writing formats store multiple-choice distractors in alternatives.
     if(authored.length)return authored.map(x=>['components','hanzi'].includes(writingFormat(x))?{...x,alternatives:[]}:x);
     if(lesson.practice&&text(lesson.practice.prompt))return [lesson.practice];
@@ -92,8 +92,9 @@
   }
   function writingQuestion(exercise,index){
     const format=writingFormat(exercise);
-    if(!format||!text(exercise.answer))return null;
+    if(!format||!text(exercise.prompt))return null;
     if(format==='paragraph')return {kind:'writing',input:'paragraph',ungraded:true,prompt:text(exercise.prompt),answer:text(exercise.answer),options:[],explanation:text(exercise.explanation)};
+    if(!text(exercise.answer))return null;
     if(format==='sentence')return {kind:'writing',input:'sentence',prompt:text(exercise.prompt),answer:text(exercise.answer),alternatives:list(exercise.alternatives).map(text).filter(Boolean),options:[],explanation:text(exercise.explanation)};
     if(format==='hanzi'){
       if(!/^\p{Script=Han}$/u.test(text(exercise.answer)))return null;
@@ -114,7 +115,7 @@
     }else if(source==='cumulative')lessons=scopedLessons(options);
     else lessons=curriculum.filter(c=>Number(c.day)===day);
     let questions=source==='cumulative'?cumulativeQuestions(lessons):lessons.flatMap(c=>list(c.content&&c.content.quiz)).map(cleanQuestion).filter(Boolean);
-    const mockMinutes={'hsk2-60':55,'hsk3-90':78,'hsk4-120':80}[text(options.courseId)];
+    const mockMinutes={'hsk2-60':55,'hsk3-90':78,'hsk4-120':80,'hsk5-150':105}[text(options.courseId)];
     const timedMock=!!mockMinutes&&source!=='cumulative'&&lessons.length===1&&lessons[0].content&&lessons[0].content.kind==='mock';
     if(timedMock)questions=questions.concat(list(lessons[0].content.exercises).map(writingQuestion).filter(Boolean));
     if(source!=='mock'&&!questions.length)questions=vocabQuiz(wordsFor({...options,source:source==='lesson'?'lesson':'learned'}));

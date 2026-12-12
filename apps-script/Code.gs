@@ -398,7 +398,8 @@ function parseLessonContent_(s) {
     const grammar = list('grammar', 20, item => fields(item, ['pattern', 'explanation', 'example', 'pinyin', 'meaning']) && text(item.pattern, 2000, true));
     const dialogue = list('dialogue', 80, item => fields(item, ['zh', 'py', 'vi']) && text(item.zh, 2000, true));
     const exercises = list('exercises', 50, item => fields(item, ['prompt', 'answer', 'pinyin', 'explanation']) &&
-      text(item.prompt, 2000, true) && text(item.answer, 2000, true) &&
+      text(item.prompt, 2000, true) &&
+      (text(item.answer, 2000, true) || /^Tự đánh giá đoạn văn:/.test(item.prompt)) &&
       (item.alternatives === undefined || (Array.isArray(item.alternatives) && item.alternatives.length <= 20 && item.alternatives.every(answer => text(answer, 2000, true)))));
     const quiz = list('quiz', 100, item => fields(item, ['prompt', 'explanation']) && text(item.prompt, 2000, true) &&
       ['listening', 'reading'].indexOf(item.kind) !== -1 &&

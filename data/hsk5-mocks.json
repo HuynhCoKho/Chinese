@@ -1,0 +1,2610 @@
+{
+  "provenance": {
+    "content": "Nội dung do ứng dụng biên soạn, không phải đề thi chính thức.",
+    "formatReference": "https://www.chinesetest.cn/HSK/5",
+    "adaptationNote": "Bộ đề do ứng dụng biên soạn để luyện nghe hiểu, đọc hiểu và viết. Tham chiếu số lượng 35 nghe, 35 đọc, 2 viết và thời gian của HSK5; chưa tái tạo đầy đủ dạng câu và độ khó của từng phần thi chính thức. Phần đọc hiện là câu hỏi hiểu đoạn văn, không thay thế các dạng điền từ/điền câu của đề thi. Q71 dùng tình huống chữ thay tranh. Nội dung nghe phát bằng TTS trong ứng dụng, không phải bản thu đề thi."
+  },
+  "forms": [
+    {
+      "number": 1,
+      "listening": [
+        {
+          "audio": "甲：周五讲座在哪里举行？乙：地点仍在图书馆报告厅，开始时间改到下午三点。报名的人不用重新登记，请提前十分钟签到。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "下午两点在社区礼堂听讲座。",
+            "已报名者必须当天重新登记。",
+            "下午两点五十分到图书馆报告厅签到。",
+            "下午三点才开始办理重新报名。"
+          ],
+          "answer": 2,
+          "explanation": "Buổi nói chuyện bắt đầu 15:00, cần có mặt trước 10 phút, tức 14:50 tại phòng báo cáo thư viện."
+        },
+        {
+          "audio": "甲：我怎么没赶上原来那班火车？乙：车站说设备检查让列车晚一个小时。我已经买了十点的票，也给同事发了消息。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "不买新票，继续等原来的班次。",
+            "改乘九点列车，不通知同事。",
+            "取消行程，让同事继续等候。",
+            "改乘十点的列车并通知同事。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 改乘十点的列车并通知同事。"
+        },
+        {
+          "audio": "甲：这本书可以续借吗？乙：它已经有人预约，今天要还。你可以登记候借，也可以先借一本相关的书。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "先还书并登记候借。",
+            "因为有人预约，可以无限期续借。",
+            "先把书留下，不必办理手续。",
+            "只能购买新书，不能登记候借。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 先还书并登记候借。"
+        },
+        {
+          "audio": "甲：周三开会行吗？乙：我那天要出差，周四上午才回来。我们先把资料发到群里，周四下午再讨论吧。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "等出差结束后才开始准备材料。",
+            "先发材料并把会议改到周四下午。",
+            "周三照常开会，不必共享资料。",
+            "周四上午开会，资料会后再发。"
+          ],
+          "answer": 1,
+          "explanation": "Căn cứ nội dung nghe: 先发材料并把会议改到周四下午。"
+        },
+        {
+          "audio": "甲：这组实验结果怎么还没交？乙：昨天室温变化很大，三次结果差别也大。我先检查设备，再在相同条件下重新测量。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "不检查设备，直接采用第一次结果。",
+            "改变条件直到结果符合预测。",
+            "检查设备后在相同条件下重测。",
+            "删掉差异大的结果就立即交表。"
+          ],
+          "answer": 2,
+          "explanation": "Căn cứ nội dung nghe: 检查设备后在相同条件下重测。"
+        },
+        {
+          "audio": "甲：今天还去山顶吗？乙：领队收到强风提醒，建议走低处的公共路线。我们出发前还要再确认天气。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "不看预警仍按原计划登顶。",
+            "只要走公共路线就不用核实天气。",
+            "领队要求所有人今天一定上山顶。",
+            "核实天气后走低处的公共路线。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 核实天气后走低处的公共路线。"
+        },
+        {
+          "audio": "甲：厨房的水龙头怎么了？乙：一直漏水。我把位置和照片发给房东，这样维修师傅能带合适的工具来。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "把漏水位置和照片发给房东。",
+            "等房东自己发现，不说明位置。",
+            "只说明漏水，不提供任何照片。",
+            "未经联系就拆掉全部水管。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 把漏水位置和照片发给房东。"
+        },
+        {
+          "audio": "甲：你为什么还没拿药？乙：处方上的用量不清楚，药师正在联系医生确认。我等核对好再取。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "不等核实就让药师取消医生处方。",
+            "等医生确认用量后再取药。",
+            "自行猜测用量后先取药。",
+            "因信息不清而要求直接加倍剂量。"
+          ],
+          "answer": 1,
+          "explanation": "Căn cứ nội dung nghe: 等医生确认用量后再取药。"
+        },
+        {
+          "audio": "甲：周六的河边清理活动还照常吗？乙：预报有大雨，我们改到周日，再通知已经报名的人。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "活动永久取消，不再通知参加者。",
+            "改到下月但要求所有人重新报名。",
+            "改到周日并通知参加者。",
+            "周六仍按原计划进行河边活动。"
+          ],
+          "answer": 2,
+          "explanation": "Căn cứ nội dung nghe: 改到周日并通知参加者。"
+        },
+        {
+          "audio": "甲：咱们直接把不符合预测的数据删掉吧。乙：别删，先保留原始记录，检查问卷，再重新分析。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "删掉不符合预测的原始记录。",
+            "只保留与预期一致的问卷。",
+            "未经核查直接宣布调查全部无效。",
+            "保留数据并检查问卷和分析方法。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 保留数据并检查问卷和分析方法。"
+        },
+        {
+          "audio": "甲：我怎么找不到项目文件？乙：接手的同事也不知道。我把文件位置、目前进度和待办事项整理成清单给他。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "整理文件位置和待办事项进行交接。",
+            "仅口头说文件很容易找到。",
+            "等接手同事自己逐一查找文件。",
+            "只交接已完成任务，隐藏待办事项。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 整理文件位置和待办事项进行交接。"
+        },
+        {
+          "audio": "甲：公园里为什么要把椅子搬到树下？乙：中午太晒，居民都不愿坐。我们先试着移动两张，再观察大家怎么使用。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "只重新给长椅刷漆而不调整位置。",
+            "先把部分长椅移到树荫下试用。",
+            "立即把全部椅子搬走不再设置。",
+            "不观察使用情况就增加阳光下的座椅。"
+          ],
+          "answer": 1,
+          "explanation": "Căn cứ nội dung nghe: 先把部分长椅移到树荫下试用。"
+        },
+        {
+          "audio": "甲：这两份调查数字能直接比较吗？乙：时间和受访者范围都不一样。先核对样本和统计方式，再解释差异。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "只比较数字大小，不看受访者范围。",
+            "认为调查时间不同就必然代表增长。",
+            "先核对调查时间、样本和统计口径。",
+            "不用核对就把两个数字直接相减。"
+          ],
+          "answer": 2,
+          "explanation": "Căn cứ nội dung nghe: 先核对调查时间、样本和统计口径。"
+        },
+        {
+          "audio": "甲：现在就答应客户明天修好，可以吗？乙：维修部门还没确认时间。我先登记工单，再告诉客户我们正在核实。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "立即保证明天一定修好。",
+            "不登记工单，等客户再次来电。",
+            "把尚未确认的时间说成已确认。",
+            "登记工单并说明时间仍在核实。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 登记工单并说明时间仍在核实。"
+        },
+        {
+          "audio": "甲：外部资料还没回，整个项目就停下吗？乙：不用，先完成不依赖外部回复的部分。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "先完成能够独立推进的工作。",
+            "等待期间停止所有能独立完成的任务。",
+            "没有外部资料就取消全部项目。",
+            "把未收到的资料当作已经确认使用。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 先完成能够独立推进的工作。"
+        },
+        {
+          "audio": "甲：你还打算今天跑十公里吗？乙：膝盖一直疼，今天先休息，再咨询专业人员。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "只问朋友猜测，不考虑专业意见。",
+            "休息并咨询专业人员。",
+            "膝盖疼也按原计划跑完十公里。",
+            "完全不休息，立即加倍训练。"
+          ],
+          "answer": 1,
+          "explanation": "Căn cứ nội dung nghe: 休息并咨询专业人员。"
+        },
+        {
+          "audio": "甲：读书会只剩五分钟，你还要讲全部情节吗？乙：我留下一个主要观点和两个例子，删掉次要内容。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "删掉主要观点，只留次要情节。",
+            "取消所有例子，改谈与书无关的话题。",
+            "精简情节并保留观点和例子。",
+            "在五分钟内逐一讲完全部情节。"
+          ],
+          "answer": 2,
+          "explanation": "Căn cứ nội dung nghe: 精简情节并保留观点和例子。"
+        },
+        {
+          "audio": "甲：东门怎么关了？乙：博物馆正在维修东门附近的展厅，今天请从南门入场。语音导览仍然可以使用。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "继续从关闭的东门强行进入。",
+            "博物馆所有展区都已经永久关闭。",
+            "因东门维修就不能使用语音导览。",
+            "维修期间改从南门进入。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 维修期间改从南门进入。"
+        },
+        {
+          "audio": "甲：新培训还要带电脑吗？乙：通知说这次增加实际操作，请参加者自带笔记本电脑。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "带笔记本电脑参加操作练习。",
+            "这次只听理论，不安排实际操作。",
+            "电脑统一发放，参加者不必自带。",
+            "培训取消所有需要使用电脑的环节。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 带笔记本电脑参加操作练习。"
+        },
+        {
+          "audio": "甲：这件外套打折了，还能换尺码吗？乙：可以，质量没问题也能按规定换，不过要保留吊牌和小票。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "质量无问题就不必遵守退换规定。",
+            "保留吊牌和小票后按规定换尺码。",
+            "打折商品一律不能更换尺码。",
+            "剪掉吊牌、丢掉小票后直接换尺码。"
+          ],
+          "answer": 1,
+          "explanation": "Căn cứ nội dung nghe: 保留吊牌和小票后按规定换尺码。"
+        },
+        {
+          "audio": "甲：周末口语班还能报名吗？乙：周日班已经满了，周六晚上还有位置。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "周六班也已经全部报满。",
+            "只能报名周日早上而不是晚上。",
+            "报名周六晚上的口语班。",
+            "周日班仍有名额，可以立即报名。"
+          ],
+          "answer": 2,
+          "explanation": "Căn cứ nội dung nghe: 报名周六晚上的口语班。"
+        },
+        {
+          "audio": "甲：露天电影取消了吗？乙：没有，天气有大风，放映移到社区礼堂，时间不变。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "露天电影已经取消，不再放映。",
+            "换到礼堂后放映时间也推迟两小时。",
+            "仍在露天播放，不受大风影响。",
+            "到社区礼堂按原时间看电影。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 到社区礼堂按原时间看电影。"
+        },
+        {
+          "audio": "甲：课程报告为什么延期？乙：还差两份问卷没有整理，老师同意明天交。我先把已完成的部分发过去。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "先提交已完成部分，明天补交。",
+            "老师拒绝延期，必须今天交全部。",
+            "先不提交任何已完成的部分。",
+            "因为延期就不必整理剩下的问卷。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 先提交已完成部分，明天补交。"
+        },
+        {
+          "audio": "甲：今晚怎么给孩子点菜？乙：这道菜默认放辣椒。我先问厨房能不能单独做成不辣的。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "先点好菜后再决定是否询问口味。",
+            "点菜前确认能否单独制作不辣的菜。",
+            "不问配料，直接给孩子点默认做法。",
+            "厨房已经保证所有菜都不放辣椒。"
+          ],
+          "answer": 1,
+          "explanation": "Căn cứ nội dung nghe: 点菜前确认能否单独制作不辣的菜。"
+        },
+        {
+          "audio": "甲：网页上的文章可以直接引用吗？乙：没有作者和日期。最好找原始研究资料，再按格式记录来源。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "只根据网页排名就确认研究结论。",
+            "引用前删除全部来源记录。",
+            "核实原始出处后再引用。",
+            "没有作者和日期的页面也可不核实引用。"
+          ],
+          "answer": 2,
+          "explanation": "Căn cứ nội dung nghe: 核实原始出处后再引用。"
+        },
+        {
+          "audio": "甲：包裹箱子凹了，要马上签收吗？乙：先拍照，快递员还在，一起核对里面的物品再签。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "先签收，再让快递员离开后检查。",
+            "外箱凹了就不必记录物品情况。",
+            "只看箱子颜色，不留破损证据。",
+            "拍照并当面检查包裹。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 拍照并当面检查包裹。"
+        },
+        {
+          "audio": "甲：我准备从北门进景区。乙：你预约的展馆离东门近，先从东门进，时间会更合适。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "从东门进入后先去预约展馆。",
+            "从北门进入会更靠近预约展馆。",
+            "先随意逛完其他地方再管预约时间。",
+            "预约展馆位于南门所以必须绕路。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 从东门进入后先去预约展馆。"
+        },
+        {
+          "audio": "甲：楼道的灯又坏了，物业知道吗？乙：我先登记楼栋和灯的位置，再通知他们。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "只记录灯的颜色，不说明楼栋位置。",
+            "登记具体位置并联系物业。",
+            "不记地点，只告诉物业有灯坏了。",
+            "等所有楼道灯都坏了才联系物业。"
+          ],
+          "answer": 1,
+          "explanation": "Căn cứ nội dung nghe: 登记具体位置并联系物业。"
+        },
+        {
+          "audio": "甲：你还打算把所有办公室的灯一次换掉吗？乙：预算不够，先改造使用时间最长的楼层，再比较前后的用电量。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "改造后完全不记录实际耗电。",
+            "优先改造没人使用的楼层以省时间。",
+            "先改造高频使用的楼层并记录耗电。",
+            "一次换掉所有楼层，不考虑预算。"
+          ],
+          "answer": 2,
+          "explanation": "Căn cứ nội dung nghe: 先改造高频使用的楼层并记录耗电。"
+        },
+        {
+          "audio": "甲：同事刚收到账户验证码，要发给来电的人吗？乙：不要。我会挂断电话，再拨机构的官方客服电话核实。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "把验证码告诉来电人以便处理账户。",
+            "拨打对方临时提供的号码就算核实。",
+            "挂断电话后把验证码发给陌生同事。",
+            "不提供验证码，通过官方电话核实。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 不提供验证码，通过官方电话核实。"
+        },
+        {
+          "audio": "甲：小组讨论又有分歧了。乙：先把共同目标和已有资料列出来，再比较各个方案。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "先明确共同目标和可核实资料。",
+            "立即投票，不必了解共同目标。",
+            "只凭个人经验否定所有其他方案。",
+            "因为有分歧就停止收集实际资料。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 先明确共同目标和可核实资料。"
+        },
+        {
+          "audio": "甲：这些旧书都处理掉吗？乙：先查借阅记录，有学生还在用的参考书应该保留。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "还被课程使用的书也必须立刻淘汰。",
+            "核对借阅记录后再决定处理书籍。",
+            "旧书一律丢掉，不看使用记录。",
+            "只根据书的出版年代决定去留。"
+          ],
+          "answer": 1,
+          "explanation": "Căn cứ nội dung nghe: 核对借阅记录后再决定处理书籍。"
+        },
+        {
+          "audio": "甲：我每天背单词，为什么读文章还是很慢？乙：试着把词放进句子和短文里复习，注意上下文和搭配。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "完全放弃复习词汇和常见搭配。",
+            "只练发音就能自动理解所有长文。",
+            "在句子和短文中复习词汇。",
+            "继续只背孤立的词，不读例句。"
+          ],
+          "answer": 2,
+          "explanation": "Căn cứ nội dung nghe: 在句子和短文中复习词汇。"
+        },
+        {
+          "audio": "甲：自习室占座的问题怎么解决？乙：先记录最常发生的时段，再公布使用规则，看看情况有没有改善。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "不观察问题就立即关闭自习室。",
+            "只增加座位，永远不公布使用规则。",
+            "公布规则后不再关心实施效果。",
+            "记录问题时段并按情况调整规则。"
+          ],
+          "answer": 3,
+          "explanation": "Căn cứ nội dung nghe: 记录问题时段并按情况调整规则。"
+        },
+        {
+          "audio": "甲：晚间公交要不要加班次？乙：先记下不同站点的候车时间，再根据数据决定。",
+          "prompt": "Theo nội dung nghe, phương án nào phù hợp?",
+          "options": [
+            "先收集候车时间再调整班次。",
+            "不调查候车情况就固定增加所有班次。",
+            "只记录公交颜色而不记录时间。",
+            "根据一个人的一次等待取消夜间公交。"
+          ],
+          "answer": 0,
+          "explanation": "Căn cứ nội dung nghe: 先收集候车时间再调整班次。"
+        }
+      ],
+      "reading": [
+        {
+          "passage": "山村小学把附近的河流作为观察对象，学生每周在同一地点记录水面、岸边植物和天气。老师没有急着解释所有变化，而是让他们先积累记录，再提出可以检验的问题。",
+          "prompt": "老师采用了怎样的学习安排？",
+          "options": [
+            "先确定结论，再只记录符合的现象。",
+            "每次随意换地点而不记录条件。",
+            "只要求背出河流名称，不必观察。",
+            "先持续观察，再形成可检验的问题。"
+          ],
+          "answer": 3,
+          "explanation": "Ghi chép liên tục cùng điểm và điều kiện tạo cơ sở đặt câu hỏi kiểm chứng, không áp kết luận trước。"
+        },
+        {
+          "passage": "一位陶艺师把烧制失败的过程写成笔记，记录泥土配比、温度和时间。多年后，新学徒从这些笔记中学到的，不只是怎样避免错误，还包括面对不确定结果时如何有步骤地尝试。",
+          "prompt": "这些笔记对学徒有什么价值？",
+          "options": [
+            "展示分析失败和逐步尝试的方法。",
+            "保证以后所有作品都不会失败。",
+            "证明温度和时间不影响烧制。",
+            "要求每个作品完全复制同一外形。"
+          ],
+          "answer": 0,
+          "explanation": "Nhật ký thất bại cho thấy điều kiện và cách thử có hệ thống, không bảo đảm thành công tuyệt đối。"
+        },
+        {
+          "passage": "一家小出版社让读者试读新书，收到不少喜欢封面的意见。但编辑仍专门询问哪些段落难懂、哪些例子有帮助，因为外观的吸引力不能代替对内容理解程度的检查。",
+          "prompt": "编辑为什么继续提问？",
+          "options": [
+            "认为读者的任何意见都没有意义。",
+            "需要了解读者是否真正理解内容。",
+            "已经认定所有读者都不喜欢封面。",
+            "只想决定印刷时使用哪种颜色。"
+          ],
+          "answer": 1,
+          "explanation": "Khen bìa chưa chứng minh văn bản dễ hiểu, nên phải hỏi chỗ khó và ví dụ hữu ích。"
+        },
+        {
+          "passage": "社区菜园曾按每户同样面积分地，但有些家庭无暇照料，部分土地长时间闲置。居民后来商议建立共同管理区，让有时间的人参与照料，收获也按事先约定分配。",
+          "prompt": "改变管理方式针对什么问题？",
+          "options": [
+            "土地面积突然减少了一半。",
+            "收获分配从来不需要商议。",
+            "部分家庭无暇照料造成土地闲置。",
+            "所有居民都希望放弃种植。"
+          ],
+          "answer": 2,
+          "explanation": "Khu quản lý chung tận dụng thời gian người có thể chăm để giảm đất bỏ trống。"
+        },
+        {
+          "passage": "学生写地方文化报告时，采访了几位居民，却发现他们对同一习俗的来历说法不同。她把不同讲述并列，查找资料核对，并说明哪些部分仍不能确定，没有强行选一个最动听的版本。",
+          "prompt": "学生处理资料的特点是什么？",
+          "options": [
+            "只采用最动听的说法作为定论。",
+            "认为所有口述资料必须删除。",
+            "把自己的猜测写成受访者原话。",
+            "保留差异并核实，说明不确定部分。"
+          ],
+          "answer": 3,
+          "explanation": "Bài nghiên cứu giữ các lời kể, đối chiếu nguồn và ghi giới hạn biết được thay vì ép thành một chuyện chắc chắn。"
+        },
+        {
+          "passage": "一家运动用品店原先只按年龄推荐鞋子，后来开始询问顾客的活动类型、频率和试穿感受。店员发现，年龄相同的人也可能有很不同的需要，简单分类不足以决定合适产品。",
+          "prompt": "店员改变推荐方式的原因是什么？",
+          "options": [
+            "同年龄顾客的使用需要仍有差异。",
+            "年龄与任何购买选择都绝对无关。",
+            "所有运动鞋都只能穿一次。",
+            "顾客试穿会使产品无法出售。"
+          ],
+          "answer": 0,
+          "explanation": "Cùng tuổi không đồng nghĩa nhu cầu giống nhau; phải xem hoạt động và cảm nhận đi thử。"
+        },
+        {
+          "passage": "学校把课后作业数量减少后，部分家长担心学生练习不足。教师解释，新作业要求说明思路并修改错误，完成时间未必更短，但重复抄写减少了，重点转向理解与反馈。",
+          "prompt": "新作业的主要变化是什么？",
+          "options": [
+            "只检查字迹而不关心理解。",
+            "减少机械重复，增加解释和纠错。",
+            "要求学生完全停止课后练习。",
+            "保证所有作业几分钟就能做完。"
+          ],
+          "answer": 1,
+          "explanation": "Giảm số lượng không phải bỏ luyện; nhiệm vụ mới tập trung lý giải và sửa lỗi thay sao chép lặp。"
+        },
+        {
+          "passage": "街道准备更新指路牌，设计师先让不熟悉当地的人按旧标志找路。发现几个路口容易误解后，他们调整箭头和地名位置。测试关注的是能否找到目的地，而非设计者是否喜欢外观。",
+          "prompt": "指路牌测试以什么为主要标准？",
+          "options": [
+            "当地居民能否背出所有街名。",
+            "每块牌子的材料是否完全相同。",
+            "陌生使用者能否顺利找到目的地。",
+            "设计者是否最喜欢某种装饰。"
+          ],
+          "answer": 2,
+          "explanation": "Kiểm tra chức năng thực với người chưa biết đường giúp tìm chỗ mơ hồ trong ký hiệu。"
+        },
+        {
+          "passage": "一家企业收到员工关于会议过多的反映，没有立即取消全部会议。团队先区分信息通知、共同决策和复杂协调，把单纯通知改成书面更新，其他会议则明确目标和结束条件。",
+          "prompt": "企业怎样减少无效会议？",
+          "options": [
+            "不考虑用途就取消所有交流。",
+            "把所有书面通知都改为长会。",
+            "只要求每个会议增加更多参加者。",
+            "按沟通目的选择形式并明确必要会议的目标。"
+          ],
+          "answer": 3,
+          "explanation": "Phân loại mục đích giúp chuyển thông báo đơn thuần sang văn bản và giữ họp cần thiết có mục tiêu rõ。"
+        },
+        {
+          "passage": "一位旅行作者说，短暂停留很难了解一个地方的全部生活。因此她写下观察时的季节、地点和接触对象，并避免使用当地人都这样一类说法，让读者知道描述的范围。",
+          "prompt": "作者说明观察范围的作用是什么？",
+          "options": [
+            "避免把有限经历概括为所有人的生活。",
+            "证明自己已经访问每一户居民。",
+            "让读者认为季节完全不影响观察。",
+            "用模糊表达隐藏所有采访来源。"
+          ],
+          "answer": 0,
+          "explanation": "Ghi bối cảnh giúp độc giả biết giới hạn và tránh suy rộng trải nghiệm ngắn thành toàn bộ địa phương。"
+        },
+        {
+          "passage": "一家工厂尝试用传感器监测设备，但最初报警过多，工人逐渐忽略提醒。工程师随后分析哪些信号真正对应故障，调整阈值，并保留人工复查，使提醒更有针对性。",
+          "prompt": "最初的报警系统存在什么问题？",
+          "options": [
+            "工人只能通过更换工作服处理提醒。",
+            "过多提醒降低了使用者的重视程度。",
+            "完全没有产生过任何信号。",
+            "所有报警都必然意味着设备报废。"
+          ],
+          "answer": 1,
+          "explanation": "Cảnh báo quá nhiều gây mất chú ý; hiệu chỉnh tín hiệu và kiểm tra người hỗ trợ tính hữu ích。"
+        },
+        {
+          "passage": "手工课上，老师让学生先制作纸模型，再裁剪昂贵材料。有学生认为这多花时间，试过后却发现，纸模型暴露尺寸和连接问题，正式制作时反而减少了返工。",
+          "prompt": "先做纸模型带来什么好处？",
+          "options": [
+            "使昂贵材料可以无限使用。",
+            "完全代替学习裁剪技巧。",
+            "提前发现设计问题并减少正式制作的返工。",
+            "保证以后所有作品都不需要测量。"
+          ],
+          "answer": 2,
+          "explanation": "Mô hình giá rẻ bộc lộ kích thước và liên kết sai trước lúc dùng nguyên liệu đắt。"
+        },
+        {
+          "passage": "一个公益组织宣传活动时，不再只展示热闹合影，而是邀请参加者说明哪些帮助有用、哪些需求仍未满足。负责人员认为，真实反馈比单纯展示成功更能指导下一次行动。",
+          "prompt": "组织希望从宣传中获得什么？",
+          "options": [
+            "证明所有需要都已彻底解决。",
+            "只增加合影中出现的人数。",
+            "避免参加者发表不同意见。",
+            "了解实际作用和仍需改进的地方。"
+          ],
+          "answer": 3,
+          "explanation": "Phản hồi thực chất về hiệu quả và nhu cầu còn lại giúp cải thiện lần sau, ngoài ảnh thành công。"
+        },
+        {
+          "passage": "有些学生学会一条语法规则后，在熟悉例句里能答对，换成新的情境却常用错。教师因此安排角色交流，让学生根据说话目的选择表达，再解释为什么这样说。",
+          "prompt": "角色交流主要检查什么？",
+          "options": [
+            "能否根据情境恰当地运用规则。",
+            "能否只背出规则的中文名称。",
+            "能否不理解意思就复制例句。",
+            "是否记住了教材的页码顺序。"
+          ],
+          "answer": 0,
+          "explanation": "Đổi bối cảnh kiểm tra năng lực chọn cấu trúc phù hợp mục đích, không chỉ nhớ ví dụ quen。"
+        },
+        {
+          "passage": "小区要增设儿童活动场地，居民意见不一。讨论开始后，主持人先请大家说明担心的具体情况，如噪声、通行和安全，再比较不同位置，争论逐渐转向可处理的问题。",
+          "prompt": "讨论为何变得更有建设性？",
+          "options": [
+            "直接按谁说话更大声作决定。",
+            "把笼统分歧转成具体需要和条件。",
+            "只让支持建设的人继续发言。",
+            "完全不允许谈噪声和通行。"
+          ],
+          "answer": 1,
+          "explanation": "Nêu mối lo cụ thể làm cơ sở so sánh vị trí, giúp tranh luận thành vấn đề có thể xử lý。"
+        },
+        {
+          "passage": "一位面包师在网上公开制作步骤，却提醒读者，不同面粉吸水能力有差异，不能只照搬克数。观察面团状态并小幅调整，比机械执行数字更接近实际操作。",
+          "prompt": "面包师强调什么？",
+          "options": [
+            "配方中的数字从来没有参考价值。",
+            "只要加水越多面包就一定越好。",
+            "数量应结合材料状态作适当判断。",
+            "所有面粉的性质完全相同。"
+          ],
+          "answer": 2,
+          "explanation": "Công thức là tham chiếu, cần quan sát bột vì khả năng hút nước khác nhau giữa nguyên liệu。"
+        },
+        {
+          "passage": "一家零售店开展促销后销量增加，但利润没有同步增加。分析发现，折扣和额外配送费用抵消了部分收入。店主决定同时跟踪成本和复购情况，不再只看销售件数。",
+          "prompt": "销量增加为何不能单独说明成功？",
+          "options": [
+            "卖得越多利润就一定为零。",
+            "配送费用不会影响经营结果。",
+            "所有参加促销的顾客都不会再购买。",
+            "收入变化还需结合成本和长期效果判断。"
+          ],
+          "answer": 3,
+          "explanation": "Số lượng bán tăng chưa phản ánh lợi nhuận nếu chiết khấu và giao hàng tăng chi phí; cần xem mua lại。"
+        },
+        {
+          "passage": "老师让学生给低年级同学解释一个科学概念。准备时，学生发现自己只会重复定义，却说不清例子。为了让听众听懂，他们重新梳理知识，反而暴露并补上了理解的空缺。",
+          "prompt": "向他人解释有何学习价值？",
+          "options": [
+            "能发现并弥补自身理解中的空缺。",
+            "只需重复定义就一定能教会别人。",
+            "讲得越复杂越说明理解深。",
+            "听众的问题不应影响解释方式。"
+          ],
+          "answer": 0,
+          "explanation": "Dạy lại bằng ví dụ bộc lộ điều mình chưa hiểu, thúc đẩy sắp xếp kiến thức rõ hơn。"
+        },
+        {
+          "passage": "城市图像展征集居民照片，工作人员发现投稿集中在著名建筑。为呈现更多日常生活，他们增加普通街角和劳动场景的主题，并邀请较少参加活动的群体投稿。",
+          "prompt": "展览调整征集方式是为了什么？",
+          "options": [
+            "让所有照片只来自同一位作者。",
+            "扩大日常生活和不同群体的呈现。",
+            "证明著名建筑不属于城市。",
+            "限制普通居民参与拍摄。"
+          ],
+          "answer": 1,
+          "explanation": "Thêm chủ đề đời thường và nhóm ít tham gia giúp bức tranh đô thị phong phú hơn。"
+        },
+        {
+          "passage": "有位经理习惯在项目结束后才询问问题，往往已经很难补救。后来团队设置几个简短的中途检查点，重点看偏差和所需支持，不要求每次都提交冗长报告。",
+          "prompt": "中途检查主要起什么作用？",
+          "options": [
+            "让成员每天只写报告不做任务。",
+            "等到结束后才开始寻找问题。",
+            "及时发现偏差并提供支持。",
+            "完全代替项目实际执行。"
+          ],
+          "answer": 2,
+          "explanation": "Mốc kiểm tra gọn giữa chừng cho phép sửa kịp và cấp hỗ trợ, giảm vấn đề tích tụ tới cuối。"
+        },
+        {
+          "passage": "研究者比较两种教学方式时，发现其中一组的学生原本基础更好。他们没有直接把最终成绩差异都归因于教学方式，而是考虑起点，并说明现有设计还存在哪些局限。",
+          "prompt": "研究者谨慎解释结果的原因是什么？",
+          "options": [
+            "最终成绩完全无法记录。",
+            "教学方式绝不可能影响学习。",
+            "基础相同的学生一定得相同分数。",
+            "两组学生的初始基础不同。"
+          ],
+          "answer": 3,
+          "explanation": "Khác biệt đầu vào ảnh hưởng kết quả nên chưa thể quy toàn bộ chênh lệch cho phương pháp dạy。"
+        },
+        {
+          "passage": "一家家庭作坊扩大生产后，发现原来靠口头传授的步骤容易遗漏。老师傅把关键判断拍成短片，并让新工人实际示范，确认他们理解后再独立工作，保留经验也降低了误解。",
+          "prompt": "作坊如何改进培训？",
+          "options": [
+            "记录关键经验并用实际示范确认理解。",
+            "只发送视频后不再检查操作。",
+            "把所有判断都交给新工人猜测。",
+            "停止传授老师傅积累的经验。"
+          ],
+          "answer": 0,
+          "explanation": "Ghi kỹ thuật quan trọng và quan sát học viên làm lại giúp truyền nghề chính xác hơn chỉ nói miệng。"
+        },
+        {
+          "passage": "一位学生安排复习时，把最熟悉的内容反复看了很多遍，感觉很有把握。自测后却发现，未练过的问题仍很难。她于是用自测选择薄弱点，再分配后续时间。",
+          "prompt": "自测帮助学生改变了什么？",
+          "options": [
+            "用书本翻阅次数直接代替掌握程度。",
+            "根据真实薄弱点安排复习。",
+            "只复习最熟悉的内容以获得信心。",
+            "取消对未练问题的任何检查。"
+          ],
+          "answer": 1,
+          "explanation": "Cảm giác quen không chứng minh đã vững, tự kiểm giúp chọn chỗ yếu và phân bổ học。"
+        },
+        {
+          "passage": "一家玩具公司让儿童试用新产品时，起初不断提示怎么玩，测试很顺利。后来减少提示，才发现孩子难以理解几个标志。团队意识到，帮助过多会掩盖产品自身的问题。",
+          "prompt": "减少提示为何有必要？",
+          "options": [
+            "证明说明标志永远不需要设计。",
+            "让测试人员不必再记录任何情况。",
+            "观察儿童能否独立理解产品。",
+            "使所有儿童故意产生错误。"
+          ],
+          "answer": 2,
+          "explanation": "Không gợi ý quá mức giúp quan sát khả năng dùng tự nhiên và nhận ra ký hiệu khó hiểu。"
+        },
+        {
+          "passage": "某地举办夜间市集，起初重视摊位数量，后来发现道路拥堵影响居民通行。组织者重新安排摊位间距和装卸时间，让热闹经营与日常出行之间取得更合理的平衡。",
+          "prompt": "调整主要解决什么矛盾？",
+          "options": [
+            "所有商户都不愿参加夜市。",
+            "摊位越少道路一定越拥堵。",
+            "居民完全不需要任何公共道路。",
+            "经营活动与居民通行之间的冲突。"
+          ],
+          "answer": 3,
+          "explanation": "Bố trí khoảng cách và giờ bốc hàng giảm xung đột giữa kinh doanh và lối đi sinh hoạt。"
+        },
+        {
+          "passage": "一位记者访问技术团队时，不只问产品能做什么，还问在哪些条件下可能失效。报道写明这些限制，有助于使用者形成合理期待，也使展示的能力更容易得到准确理解。",
+          "prompt": "询问失效条件有何意义？",
+          "options": [
+            "帮助使用者理解能力的适用范围。",
+            "证明产品完全没有任何用途。",
+            "让报道只能写负面内容。",
+            "保证所有使用者永远不会遇到问题。"
+          ],
+          "answer": 0,
+          "explanation": "Nêu điều kiện thất bại làm kỳ vọng đúng mức, xác định phạm vi năng lực chứ không phủ nhận mọi giá trị。"
+        },
+        {
+          "passage": "传统木结构建筑中的连接方式看起来复杂，讲解员先用两个简单模型比较受力，再带观众看真实构件。观众理解基本关系后，细节就不再只是难记的名称。",
+          "prompt": "讲解员采用什么方法？",
+          "options": [
+            "用模型外观代替对作用关系的说明。",
+            "先建立基本理解，再介绍复杂细节。",
+            "先要求背下所有术语再看模型。",
+            "只展示模型而拒绝讨论真实构件。"
+          ],
+          "answer": 1,
+          "explanation": "Mô hình đơn giản giải thích nguyên lý trước khi tới cấu kiện thật giúp chi tiết có ý nghĩa。"
+        },
+        {
+          "passage": "有些人认为数字记录越多越客观，但记录工具只会收集预先设定的信息。分析者仍需询问哪些情况没有被记录、数据来自哪些使用者，避免忽略看不见的部分。",
+          "prompt": "文章提醒注意什么？",
+          "options": [
+            "任何数字记录都完全没有价值。",
+            "数据来源对分析永远没有影响。",
+            "大量数据仍可能有未覆盖的范围。",
+            "只要数量足够就自动包含所有情况。"
+          ],
+          "answer": 2,
+          "explanation": "Dữ liệu nhiều vẫn phụ thuộc thiết kế thu thập và người dùng được bao phủ; phải xét phần vắng mặt。"
+        },
+        {
+          "passage": "学校组织跨学科活动，学生用数学统计花园植物，再用文字说明观察过程。老师强调，各学科不是简单排在一起，而应共同帮助回答一个具体问题，方法之间需要真正的联系。",
+          "prompt": "老师怎样理解跨学科学习？",
+          "options": [
+            "把每科名称写在同一张纸上即可。",
+            "只增加任务数量而不考虑联系。",
+            "让学生放弃任何单一学科知识。",
+            "用不同方法共同解决具体问题。"
+          ],
+          "answer": 3,
+          "explanation": "Liên môn cần các phương pháp kết nối để giải quyết câu hỏi chung, không chỉ đặt tên môn cạnh nhau。"
+        },
+        {
+          "passage": "经营者原本想给店铺增加很多新服务，调查后却发现顾客最在意基本服务是否稳定。他先解决响应慢和步骤不清的问题，再逐步扩展，满意度反而有所改善。",
+          "prompt": "经营者优先做了什么？",
+          "options": [
+            "改善基本服务的可靠性和清晰度。",
+            "立即增加所有未经验证的新功能。",
+            "停止回应顾客已提出的问题。",
+            "只把宣传文字写得更长。"
+          ],
+          "answer": 0,
+          "explanation": "Nhu cầu chính là chất lượng dịch vụ nền, nên sửa phản hồi và quy trình trước mở rộng。"
+        },
+        {
+          "passage": "一名运动爱好者只按手表显示的数据评价训练，忽略睡眠与身体感受。教练提醒，设备记录可以参考，但应与恢复、疼痛及长期表现结合，单一数字无法概括身体状态。",
+          "prompt": "教练建议怎样使用设备数据？",
+          "options": [
+            "认定设备记录从来没有参考价值。",
+            "与身体感受和长期情况综合判断。",
+            "完全按一次数字决定全部训练。",
+            "不再考虑疼痛和恢复。"
+          ],
+          "answer": 1,
+          "explanation": "Chỉ số hỗ trợ nhưng không bao quát cơ thể; cần kết hợp hồi phục, triệu chứng và theo dõi dài hạn。"
+        },
+        {
+          "passage": "一间画廊把作品说明写得很专业，许多观众看完仍不知道从哪里开始欣赏。后来说明中加入观察提示，例如先看光线和人物关系，再介绍背景，观众讨论明显增多。",
+          "prompt": "观察提示起什么作用？",
+          "options": [
+            "删除作品的一切历史背景。",
+            "让专业词语数量变成唯一标准。",
+            "为普通观众提供进入作品的具体线索。",
+            "要求所有观众作出完全相同评价。"
+          ],
+          "answer": 2,
+          "explanation": "Gợi ý nhìn ánh sáng, quan hệ nhân vật tạo điểm bắt đầu cụ thể, rồi mới thêm bối cảnh。"
+        },
+        {
+          "passage": "一个团队希望缩短交付时间，先把流程画出来，发现等待确认占用的时间远大于实际制作。于是明确每个节点的负责人和回复期限，比要求所有人单纯加快操作更有效。",
+          "prompt": "团队发现的主要延迟来自哪里？",
+          "options": [
+            "制作材料本身全部不合格。",
+            "所有成员操作速度都完全一样。",
+            "交付时间根本无法分成不同环节。",
+            "等待确认而非实际制作。"
+          ],
+          "answer": 3,
+          "explanation": "Sơ đồ quy trình cho thấy chờ phê duyệt mới là nút chậm, cần rõ trách nhiệm và hạn phản hồi。"
+        },
+        {
+          "passage": "地方展览邀请居民补充老照片的背景，但不同人可能记错时间。工作人员把新线索与原有记录对照，保留修改来源，让资料不断完善，同时避免把一次补充当作最终结论。",
+          "prompt": "工作人员怎样使用居民提供的线索？",
+          "options": [
+            "核对并记录来源，允许后续继续修正。",
+            "收到任何说法就立即当作最终事实。",
+            "不允许任何居民补充资料。",
+            "删除所有已有记录只留最后留言。"
+          ],
+          "answer": 0,
+          "explanation": "Nguồn mới được đối chiếu và ghi lịch sử chỉnh, giúp tài liệu cải thiện có truy vết thay vì kết luận vội。"
+        },
+        {
+          "passage": "一个学习小组每次活动后只问大家是否满意，结果总是很好，却难以判断能力变化。后来他们增加课前与课后的小任务，比较具体表现，同时保留感受反馈，评价才更全面。",
+          "prompt": "新的评价方式有什么优点？",
+          "options": [
+            "不再需要任何实际任务证据。",
+            "同时观察表现变化和参与者感受。",
+            "把满意度完全当作能力增长。",
+            "只根据活动人数判断所有效果。"
+          ],
+          "answer": 1,
+          "explanation": "So sánh nhiệm vụ trước/sau thêm bằng chứng năng lực, bổ sung cảm nhận hài lòng để đánh giá đủ hơn。"
+        }
+      ],
+      "writing": [
+        {
+          "section": "Q71",
+          "minCharacters": 100,
+          "prompt": "Thay tranh bằng tình huống chữ phù hợp với giao diện ứng dụng. Viết ít nhất 100 chữ Hán, kể theo trình tự: Một người đến thư viện mượn sách thì phát hiện thẻ đã hết hạn; người ấy hỏi nhân viên, chuẩn bị giấy tờ, làm thủ tục gia hạn rồi mượn được sách. Nêu sự việc và kết quả.",
+          "adaptationNote": "Đề tham khảo gợi ý bằng tranh; ứng dụng thay tranh bằng tình huống chữ để luyện kể chuyện theo trình tự.",
+          "explanation": "Tự đánh giá độ dài, trình tự sự việc, kết quả, bố cục, ngữ pháp và dấu câu. Không chấm tự động."
+        },
+        {
+          "section": "Q72",
+          "minCharacters": 200,
+          "prompt": "Viết ít nhất 200 chữ Hán về một lần bạn thử làm một việc mới. Nêu vì sao bạn muốn thử, đã chuẩn bị và vượt khó thế nào, cảm xúc sau khi hoàn thành và điều bạn rút ra.",
+          "adaptationNote": "Bài viết theo chủ đề trải nghiệm thử làm việc mới và cảm xúc sau trải nghiệm.",
+          "explanation": "Tự đánh giá đủ độ dài, trả lời đúng chủ đề, có trải nghiệm cụ thể, bố cục rõ và dùng từ/ngữ pháp phù hợp. Không chấm tự động."
+        }
+      ],
+      "provenance": {
+        "content": "Original app-authored practice items; not copied from or represented as an official test.",
+        "examFormatReference": "https://www.chinesetest.cn/HSK/5"
+      }
+    },
+    {
+      "number": 2,
+      "provenance": {
+        "content": "Nội dung luyện tập nguyên bản do ứng dụng biên soạn; không phải đề chính thức.",
+        "formatReference": "https://www.chinesetest.cn/HSK/5"
+      },
+      "listening": [
+        {
+          "audio": "甲：你不是要买相机吗？乙：我借朋友的机器拍了一周，才发现自己主要用手机记录生活。新机器的功能用不上，我先不买了。",
+          "prompt": "乙为什么暂时不买相机？",
+          "options": [
+            "朋友不愿意再借给他。",
+            "商店没有他要的颜色。",
+            "他准备完全停止拍照。",
+            "现有工具已能满足需要。"
+          ],
+          "answer": 3,
+          "explanation": "Điện thoại đã đủ nhu cầu ghi lại đời sống, nên chưa cần máy ảnh mới。"
+        },
+        {
+          "audio": "甲：展览怎么没有按年代布置？乙：我们把作品按材料分组，让观众比较同种材料在不同时代的用法。入口处仍有完整的年代介绍。",
+          "prompt": "这样布置的目的是什么？",
+          "options": [
+            "比较材料在不同时代的使用。",
+            "证明所有作品来自同一时代。",
+            "避免介绍作品年代。",
+            "按照作品价格决定顺序。"
+          ],
+          "answer": 0,
+          "explanation": "Nhóm theo vật liệu nhằm so sánh cách dùng qua các thời kỳ。"
+        },
+        {
+          "audio": "甲：小李的演讲怎么比排练时短？乙：现场提问多，他临时删掉两个次要例子，但主要观点和结论都保留了。",
+          "prompt": "小李怎样调整演讲？",
+          "options": [
+            "忘记了演讲的结论。",
+            "删去次要例子以留出交流时间。",
+            "取消提问并增加全部例子。",
+            "改变主要观点来迎合观众。"
+          ],
+          "answer": 1,
+          "explanation": "Thời gian hỏi đáp tăng khiến Tiểu Lý bỏ ví dụ phụ, vẫn giữ luận điểm và kết luận。"
+        },
+        {
+          "audio": "甲：你怎么开始自己做午饭了？乙：附近的饭菜常常太油，我想控制配料。不过赶项目时，我也会选清淡的外卖。",
+          "prompt": "关于乙，可以知道什么？",
+          "options": [
+            "每天都有时间自己做饭。",
+            "做饭只是因为附近没有餐馆。",
+            "会根据实际情况选择午餐方式。",
+            "认为所有外卖都不健康。"
+          ],
+          "answer": 2,
+          "explanation": "Tự nấu để kiểm soát nguyên liệu, nhưng khi bận vẫn chọn đồ giao thanh đạm。"
+        },
+        {
+          "audio": "甲：小店为什么把招牌改了？乙：原来的名字很特别，可路人看不出卖什么。现在加上修鞋配钥匙，进来询问的人明显多了。",
+          "prompt": "修改招牌带来什么变化？",
+          "options": [
+            "不再提供配钥匙服务。",
+            "所有商品的价格降低了。",
+            "店主取消了原来的店名。",
+            "顾客更容易看懂店铺的服务。"
+          ],
+          "answer": 3,
+          "explanation": "Thêm mô tả dịch vụ giúp khách hiểu cửa hàng làm gì。"
+        },
+        {
+          "audio": "甲：问卷怎么又改了？乙：试填的人把经常理解成不同次数。我加了明确的时间范围，其他部分没变。",
+          "prompt": "问卷主要改进了什么？",
+          "options": [
+            "减少对频率的不同理解。",
+            "把所有问题改成开放式。",
+            "让受访者回忆童年。",
+            "删除有关时间范围的内容。"
+          ],
+          "answer": 0,
+          "explanation": "Phạm vi thời gian rõ giúp thống nhất cách hiểu tần suất。"
+        },
+        {
+          "audio": "甲：屋顶花园越大越好吗？乙：还得看承重和排水。专业人员评估后，我们决定先在允许的区域放轻便花箱。",
+          "prompt": "建花园前考虑了什么？",
+          "options": [
+            "直接照搬邻居花园面积。",
+            "建筑条件和专业评估结果。",
+            "仅仅考虑植物颜色。",
+            "先把整个屋顶堆满泥土。"
+          ],
+          "answer": 1,
+          "explanation": "Họ đánh giá tải trọng và thoát nước rồi chọn khu vực, vật liệu phù hợp。"
+        },
+        {
+          "audio": "甲：你怎么拒绝高薪工作？乙：单程要两个小时，我想晚上照顾家人。现在工资低些，但通勤只有二十分钟。",
+          "prompt": "乙选择工作时更看重什么？",
+          "options": [
+            "同事是否都与自己同龄。",
+            "公司是否提供免费午餐。",
+            "兼顾家庭所需的时间。",
+            "职位名称是否高级。"
+          ],
+          "answer": 2,
+          "explanation": "Lý do trực tiếp là đi lại ngắn để có thời gian chăm gia đình。"
+        },
+        {
+          "audio": "甲：孩子拆坏玩具，你不生气？乙：我让他先想能否修好，再一起找原因。只要没有危险，也是学习机会。",
+          "prompt": "乙的态度是什么？",
+          "options": [
+            "立刻丢掉所有玩具。",
+            "弄坏东西完全不必负责。",
+            "不允许孩子再提问题。",
+            "在安全前提下引导探索和修复。"
+          ],
+          "answer": 3,
+          "explanation": "Người lớn yêu cầu xem cách sửa và tìm nguyên nhân, với điều kiện an toàn。"
+        },
+        {
+          "audio": "甲：读者来信怎么不全登？乙：版面有限，我们选有代表性的内容，也保留不同意见。涉及个人信息的部分会先处理。",
+          "prompt": "编辑怎样选择来信？",
+          "options": [
+            "兼顾代表性、不同意见和个人信息。",
+            "只刊登赞同自己的意见。",
+            "公开所有私人资料。",
+            "根据字数判断观点正确性。"
+          ],
+          "answer": 0,
+          "explanation": "Biên tập giữ ý kiến khác nhau và xử lý thông tin cá nhân trước đăng。"
+        },
+        {
+          "audio": "甲：这批杯子为何不能发货？乙：外观检查通过了，但耐热测试还没结束。必须等全部指标合格后才能出库。",
+          "prompt": "暂时不能发货的原因是什么？",
+          "options": [
+            "仓库没有包装材料。",
+            "一项质量检验尚未完成。",
+            "外观发现大量裂纹。",
+            "客户取消全部订单。"
+          ],
+          "answer": 1,
+          "explanation": "Ngoại quan đã đạt, thử chịu nhiệt chưa xong nên chưa đủ điều kiện xuất。"
+        },
+        {
+          "audio": "甲：小陈是不是每天练更久？乙：时间差不多。她把练习录下来，找出一个问题，下次集中改，所以效果更好。",
+          "prompt": "小陈怎样提高练习效果？",
+          "options": [
+            "只听录音不再练习。",
+            "每次同时纠正所有问题。",
+            "用录音发现并集中改进具体问题。",
+            "不断延长练习时间。"
+          ],
+          "answer": 2,
+          "explanation": "Thời lượng tương đương, bản ghi giúp chọn vấn đề để sửa có trọng tâm。"
+        },
+        {
+          "audio": "甲：厂房改成剧场后怎么样？乙：演出带来人气，但夜间散场有些吵。剧场把出口调到远离住宅的一侧。",
+          "prompt": "调整出口的目的是什么？",
+          "options": [
+            "让观众必须经过住宅区。",
+            "永久取消晚间演出。",
+            "把所有演出改为电影。",
+            "减少散场对居民的影响。"
+          ],
+          "answer": 3,
+          "explanation": "Chuyển lối ra xa khu ở nhằm giảm tiếng ồn lúc tan buổi diễn。"
+        },
+        {
+          "audio": "甲：采购怎么没选最便宜的？乙：那款零件费高。把五年的维修和耗电成本都算进去，另一款反而更省。",
+          "prompt": "采购时比较了什么？",
+          "options": [
+            "购买及使用期间的总成本。",
+            "只比较首次付款。",
+            "只看机器外壳颜色。",
+            "用零件数量代替维修费用。"
+          ],
+          "answer": 0,
+          "explanation": "Nhóm tính cả mua, bảo trì và điện trong 5 năm。"
+        },
+        {
+          "audio": "甲：你现在怎么喜欢历史课了？乙：以前都是背年代。现在老师让我们比较不同人的日记，同一件事竟有不同观察。",
+          "prompt": "什么改变了乙的看法？",
+          "options": [
+            "每个人日记完全一样。",
+            "比较同一事件的不同记录。",
+            "老师取消了所有阅读。",
+            "课程只需记住年代。"
+          ],
+          "answer": 1,
+          "explanation": "Những góc nhìn khác nhau trong nhật ký làm môn học thú vị hơn。"
+        },
+        {
+          "audio": "甲：页面有空位怎么不能提交？乙：你选了两个时间重叠的活动。先取消一个，系统才能继续，空位没有问题。",
+          "prompt": "不能提交预约的原因是什么？",
+          "options": [
+            "必须现场付现金。",
+            "必须同时选三个活动。",
+            "所选活动时间发生冲突。",
+            "所有名额都已满了。"
+          ],
+          "answer": 2,
+          "explanation": "Chỗ vẫn trống, nguyên nhân là hai hoạt động trùng giờ。"
+        },
+        {
+          "audio": "甲：新员工手册怎么变薄了？乙：不常用细则放进可检索的资料库，手册只保留入职第一周必须掌握的内容。",
+          "prompt": "手册变薄说明什么？",
+          "options": [
+            "公司不再提供资料。",
+            "所有详细规则已取消。",
+            "员工只能猜测工作流程。",
+            "按使用时机重新组织了内容。"
+          ],
+          "answer": 3,
+          "explanation": "Nội dung chi tiết chuyển sang kho tra cứu, sổ tay giữ phần cần cho tuần đầu。"
+        },
+        {
+          "audio": "甲：小组怎么还没决定？乙：大家对完成的理解不同。我建议先列出验收条件，再比较方案，别急着投票。",
+          "prompt": "乙建议先做什么？",
+          "options": [
+            "明确判断完成的共同标准。",
+            "立即按人数决定方案。",
+            "选发言最长的人。",
+            "删掉不同意见。"
+          ],
+          "answer": 0,
+          "explanation": "Cần thống nhất tiêu chí nghiệm thu trước khi chọn phương án。"
+        },
+        {
+          "audio": "甲：广告只说省电，为何要改？乙：比例来自特定条件的测试，不能让顾客以为所有家庭都能达到同样结果。",
+          "prompt": "广告需要修改的原因是什么？",
+          "options": [
+            "所有家庭使用条件相同。",
+            "应说明条件，避免过度概括。",
+            "测试证明产品完全不省电。",
+            "顾客不许了解实验结果。"
+          ],
+          "answer": 1,
+          "explanation": "Kết quả thử trong điều kiện cụ thể không tự áp dụng cho mọi hộ。"
+        },
+        {
+          "audio": "我原以为跑得越快越有效。教练让我记录疲劳和恢复后，我发现有些日子放慢速度，反而能坚持更久。",
+          "prompt": "说话人学到了什么？",
+          "options": [
+            "身体记录对训练毫无作用。",
+            "放慢意味着永远没进步。",
+            "强度需要结合恢复情况调整。",
+            "每天必须达到最快速度。"
+          ],
+          "answer": 2,
+          "explanation": "Ghi nhận mệt mỏi và hồi phục giúp điều chỉnh cường độ để duy trì tập。"
+        },
+        {
+          "audio": "社区开儿童自然课，报名不少。老师建议每组不超过十人，这样孩子观察昆虫时更容易得到指导。",
+          "prompt": "限制每组人数是为了什么？",
+          "options": [
+            "减少接触自然的机会。",
+            "总共只让十名儿童报名。",
+            "把课程改成室内考试。",
+            "保证充分的观察指导。"
+          ],
+          "answer": 3,
+          "explanation": "Giới hạn theo nhóm để bảo đảm hướng dẫn, không phải hạn chế tổng số người。"
+        },
+        {
+          "audio": "我给老照片写说明。日期不确定时，会注明大致时期和判断依据，不把猜测写成已经确定的事实。",
+          "prompt": "说话人怎样处理不确定信息？",
+          "options": [
+            "标明不确定程度和判断依据。",
+            "随意写精确日期。",
+            "删除全部无日期照片。",
+            "把推测当拍摄者原话。"
+          ],
+          "answer": 0,
+          "explanation": "Người viết ghi thời kỳ gần đúng, căn cứ và mức chưa chắc chắn。"
+        },
+        {
+          "audio": "第一次卖果酱，我做了六种口味，库存太多。现在先问偏好，小批量试卖，卖完再增加生产。",
+          "prompt": "经营方式有何变化？",
+          "options": [
+            "完全停止制作果酱。",
+            "根据需求小规模试卖。",
+            "一次生产更多口味。",
+            "不关心顾客喜好。"
+          ],
+          "answer": 1,
+          "explanation": "Sau tồn kho, chủ hàng thăm dò nhu cầu và thử lô nhỏ。"
+        },
+        {
+          "audio": "比赛输了，但最后十分钟配合更流畅。复盘时，教练把失误和改善的地方分开讨论，大家更愿意继续练。",
+          "prompt": "教练复盘有什么特点？",
+          "options": [
+            "完全避免讨论失误。",
+            "只将队员与观众比较。",
+            "同时分析不足和进步。",
+            "根据输赢否定全部训练。"
+          ],
+          "answer": 2,
+          "explanation": "Huấn luyện viên phân tích cả lỗi và điểm tiến bộ để tìm hướng luyện tiếp。"
+        },
+        {
+          "audio": "我们想延长营业，员工担心太累。先试两周轮班，记录各时段客流，再决定是否长期实行。",
+          "prompt": "商店将怎样决定安排？",
+          "options": [
+            "永久增加所有人工时。",
+            "因有意见立即停业。",
+            "只问最早到店的顾客。",
+            "通过短期试行和客流评估。"
+          ],
+          "answer": 3,
+          "explanation": "Quyết định dài hạn dựa trên thử hai tuần và dữ liệu khách theo giờ。"
+        },
+        {
+          "audio": "读长文章，我先看标题和段落开头，找作者要解决的问题，再回到细节核实，不会一开始逐字翻译。",
+          "prompt": "说话人阅读时先做什么？",
+          "options": [
+            "把握问题和基本结构。",
+            "先逐字翻译再看标题。",
+            "跳过细节不再核实。",
+            "只记认识的名词。"
+          ],
+          "answer": 0,
+          "explanation": "Nắm vấn đề và cấu trúc trước rồi mới kiểm chứng chi tiết。"
+        },
+        {
+          "audio": "原来的包装很漂亮，却难分类回收。设计师减少粘合材料，外形虽简单，回收却方便多了。",
+          "prompt": "新包装主要改进是什么？",
+          "options": [
+            "取消运输的全部保护。",
+            "更容易拆分和分类回收。",
+            "增加难以分离的材料。",
+            "所有商品改为同尺寸。"
+          ],
+          "answer": 1,
+          "explanation": "Giảm keo kết dính làm bao bì dễ tách và tái chế hơn。"
+        },
+        {
+          "audio": "祖母教我做点心，让我看面团状态，再根据天气调整水量。我渐渐明白，经验也可以解释和记录。",
+          "prompt": "说话人学到了什么？",
+          "options": [
+            "不观察只记适量。",
+            "传统经验完全无法解释。",
+            "观察状态并把经验说明白。",
+            "任何天气加相同水量。"
+          ],
+          "answer": 2,
+          "explanation": "Quan sát bột và thời tiết là căn cứ điều chỉnh, có thể diễn giải lại。"
+        },
+        {
+          "audio": "活动报名很快满了，到场却只有一半。下次提前发确认提醒，让临时不能来的人释放名额。",
+          "prompt": "提醒主要解决什么问题？",
+          "options": [
+            "要求到场者再次付款。",
+            "证明报名毫无意义。",
+            "取消活动的一切准备。",
+            "让空出的名额提供给其他人。"
+          ],
+          "answer": 3,
+          "explanation": "Xác nhận lại giúp giải phóng suất của người bận cho người khác。"
+        },
+        {
+          "audio": "我现在先写三个要点，再补例子。修改时更容易发现哪一段偏离中心，比写完才列提纲有用。",
+          "prompt": "提前列要点有什么帮助？",
+          "options": [
+            "容易检查文章是否围绕中心。",
+            "从此完全不必修改。",
+            "不用例子支持观点。",
+            "保证每篇字数相同。"
+          ],
+          "answer": 0,
+          "explanation": "Dàn ý giúp phát hiện đoạn lệch trọng tâm khi chỉnh sửa。"
+        },
+        {
+          "audio": "观众说短片结尾突然。我们在关键决定前加反应镜头，让人物转变好理解，没有延长所有镜头。",
+          "prompt": "他们怎样改进短片？",
+          "options": [
+            "把所有意见写进字幕。",
+            "补充反应交代人物变化。",
+            "把每个镜头延长一倍。",
+            "删掉决定的过程。"
+          ],
+          "answer": 1,
+          "explanation": "Cảnh phản ứng làm rõ sự chuyển biến trước quyết định của nhân vật。"
+        },
+        {
+          "audio": "新软件填写快了，错填也增加。我们给易混淆项目加例子，再观察错误率是否下降。",
+          "prompt": "接下来重点观察什么？",
+          "options": [
+            "用户是否买新电脑。",
+            "是否必须降低填写速度。",
+            "示例能否减少填写错误。",
+            "能否取消全部必填项。"
+          ],
+          "answer": 2,
+          "explanation": "Ví dụ thêm vào nhằm giảm nhầm, hiệu quả đo bằng tỷ lệ lỗi。"
+        },
+        {
+          "audio": "采访老人时，他一直提一条旧街。我顺着问，才听到最有价值的一段经历，原先没想到这个问题。",
+          "prompt": "这次采访说明什么？",
+          "options": [
+            "只能按原问题顺序采访。",
+            "应忽略受访者提的细节。",
+            "准备问题完全没有价值。",
+            "倾听能发现计划外的内容。"
+          ],
+          "answer": 3,
+          "explanation": "Lắng nghe và hỏi tiếp chi tiết giúp phát hiện câu chuyện ngoài dự kiến。"
+        },
+        {
+          "audio": "报告数据很多，负责人仍问所以呢。后来每部分都说明发现意味着什么、还不能说明什么，才真正有用。",
+          "prompt": "报告增加了什么？",
+          "options": [
+            "解释数据含义和局限。",
+            "更多没有来源的数字。",
+            "只保留领导赞同的结果。",
+            "删除全部数据来源说明。"
+          ],
+          "answer": 0,
+          "explanation": "Báo cáo diễn giải ý nghĩa cùng giới hạn kết luận thay vì chỉ liệt kê số liệu。"
+        },
+        {
+          "audio": "学木工时，朋友让我先用废木料练接合，做好再处理正式材料。开始慢，最后浪费的木料却更少。",
+          "prompt": "先练废木料有什么作用？",
+          "options": [
+            "使正式材料全部作废。",
+            "降低处理正式材料时的失误。",
+            "永久不用学接合技术。",
+            "保证作品不必测量。"
+          ],
+          "answer": 1,
+          "explanation": "Thử với gỗ thừa giúp giảm sai sót và lãng phí khi làm sản phẩm thật。"
+        }
+      ],
+      "reading": [
+        {
+          "passage": "一家连锁店原本根据销售额奖励员工，后来发现有些人为了成交夸大商品效果。管理者于是把退货原因和顾客评价加入考核，销售额不再是唯一标准。",
+          "prompt": "考核调整主要为了什么？",
+          "options": [
+            "彻底取消销售目标。",
+            "只奖励退货最多的员工。",
+            "用顾客年龄代替收入数据。",
+            "兼顾销售结果和服务质量。"
+          ],
+          "answer": 3,
+          "explanation": "Do doanh số đơn thuần khuyến khích phóng đại, cửa hàng bổ sung đánh giá chất lượng phục vụ。"
+        },
+        {
+          "passage": "研究人员在一片湿地观察鸟类，却没有只记录看到多少只。他们同时登记观察时间、天气和水位，避免把环境变化造成的差异误认为鸟类数量的长期趋势。",
+          "prompt": "记录环境信息有什么作用？",
+          "options": [
+            "帮助解释数量差异的可能原因。",
+            "证明鸟类永远不会迁移。",
+            "使观察不再需要记录时间。",
+            "用水位直接替代鸟类数量。"
+          ],
+          "answer": 0,
+          "explanation": "Thời gian, thời tiết và mực nước là bối cảnh cần xét trước khi kết luận xu hướng。"
+        },
+        {
+          "passage": "学徒第一次修复旧家具时，急着把所有划痕磨平。师傅提醒他，有些使用痕迹体现家具的历史，修复并不等于让物件看起来完全像新的一样。",
+          "prompt": "师傅强调什么？",
+          "options": [
+            "家具只有全新时才有价值。",
+            "修复时应判断哪些历史痕迹值得保留。",
+            "所有划痕都必须立即磨掉。",
+            "旧家具无法进行任何修复。"
+          ],
+          "answer": 1,
+          "explanation": "Thầy hướng dẫn phân biệt hư hỏng với dấu tích lịch sử cần bảo tồn。"
+        },
+        {
+          "passage": "有些团队开会时很快就形成一致意见，但这并不一定表示方案最好。若成员担心提出异议会影响关系，表面的一致可能掩盖问题，因此主持人应主动邀请不同观点。",
+          "prompt": "作者如何看待迅速达成一致？",
+          "options": [
+            "表示方案绝不会有风险。",
+            "证明主持人应取消讨论。",
+            "需要确认成员是否能自由表达异议。",
+            "一定说明讨论非常充分。"
+          ],
+          "answer": 2,
+          "explanation": "Đồng thuận nhanh có thể do ngại phản biện, nên cần tạo điều kiện nêu ý khác。"
+        },
+        {
+          "passage": "某校把食堂剩饭数量公示后，浪费有所下降。不过调查发现，菜量不合适也是原因之一。学校随后提供大小份选择，让不同食量的学生都能选到合适的一餐。",
+          "prompt": "学校后来的改进针对什么？",
+          "options": [
+            "所有学生都不喜欢热饭。",
+            "食堂完全没有足够的食物。",
+            "学生拒绝了解浪费情况。",
+            "用餐份量与个人需要不匹配。"
+          ],
+          "answer": 3,
+          "explanation": "Ngoài nâng ý thức, khẩu phần linh hoạt giải quyết nguyên nhân từ lượng thức ăn không phù hợp。"
+        },
+        {
+          "passage": "网上课程提供了大量视频，但学习者容易看完就忘。教师把每段视频控制在一个主题内，并要求学生先回忆要点再做小任务，使观看变成主动使用知识的过程。",
+          "prompt": "这些课程调整强调什么？",
+          "options": [
+            "通过回忆和任务促进主动学习。",
+            "视频数量越多效果必然越好。",
+            "只要看完就不需要练习。",
+            "取消所有与主题有关的任务。"
+          ],
+          "answer": 0,
+          "explanation": "Truy hồi ý chính và vận dụng giúp học chủ động, không chỉ xem thụ động。"
+        },
+        {
+          "passage": "一种新材料在实验室中表现良好，却不能马上用在所有建筑上。实际使用还涉及气候、施工和维护条件，研究人员必须在有限范围试验，并持续收集反馈。",
+          "prompt": "新材料为何仍需试用？",
+          "options": [
+            "反馈一定会证明材料无效。",
+            "实验室表现不能覆盖所有实际条件。",
+            "实验室测试完全没有价值。",
+            "所有建筑都使用同样的施工方法。"
+          ],
+          "answer": 1,
+          "explanation": "Cần kiểm chứng điều kiện thực tế vì kết quả phòng thí nghiệm chưa bao quát khí hậu, thi công, bảo dưỡng。"
+        },
+        {
+          "passage": "一位译者说，翻译说明书时，忠实原文并不意味着照搬句子顺序。若目标语言读者难以理解，译者应在不改变信息的前提下调整表达，并核实专业术语。",
+          "prompt": "译者认为怎样才算忠实？",
+          "options": [
+            "删去全部难懂的专业信息。",
+            "根据个人喜好改变使用步骤。",
+            "保留准确内容并采用读者能理解的表达。",
+            "保持每个词的位置完全不动。"
+          ],
+          "answer": 2,
+          "explanation": "Trung thành về thông tin cho phép đổi cấu trúc diễn đạt, nhưng không tự đổi nội dung hay thuật ngữ。"
+        },
+        {
+          "passage": "市集摊位以前先到先选，结果有些摊主很早排队却长期空置摊位。新规则要求事先申报经营时间，暂时不使用时可让候补摊主进入，提高了空间使用率。",
+          "prompt": "新规则主要改善了什么？",
+          "options": [
+            "保证最早排队者永久占位。",
+            "禁止候补摊主参加市集。",
+            "让所有摊位销售同一种商品。",
+            "减少摊位空置并提高利用率。"
+          ],
+          "answer": 3,
+          "explanation": "Khai thời gian và dùng danh sách chờ giúp giảm chỗ bị chiếm mà không dùng。"
+        },
+        {
+          "passage": "博主介绍一座城市时，只拍了几条热闹街道。编辑建议补充普通居民的日常生活，并说明拍摄时间，因为少量漂亮镜头不足以代表整座城市的全貌。",
+          "prompt": "编辑担心什么？",
+          "options": [
+            "有限镜头可能造成片面的印象。",
+            "观众一定不喜欢普通生活。",
+            "拍摄时间与内容完全无关。",
+            "热闹街道不属于这座城市。"
+          ],
+          "answer": 0,
+          "explanation": "Một vài cảnh đẹp không đại diện toàn thành phố; cần bối cảnh và góc nhìn đời sống。"
+        },
+        {
+          "passage": "公司推出线上客服后，简单问题得到快速回应，但复杂投诉在多次转接中丢失信息。公司保留自动回复，同时让专人持续跟进复杂案例，直到问题解决。",
+          "prompt": "公司采取了什么改进？",
+          "options": [
+            "要求用户每次重新叙述全部经过。",
+            "按问题复杂程度安排处理方式。",
+            "取消所有自动回复。",
+            "让复杂投诉永远停留在排队中。"
+          ],
+          "answer": 1,
+          "explanation": "Tự động hóa giữ cho việc đơn giản, còn ca phức tạp có người theo đến cùng để tránh mất thông tin。"
+        },
+        {
+          "passage": "跑步社团成员水平差异很大。负责人没有要求大家用同一速度，而是按目标分组，各组共享热身和安全说明，训练后交流感受，既保留共同活动，也照顾个人差异。",
+          "prompt": "社团怎样兼顾不同成员？",
+          "options": [
+            "取消热身来节省时间。",
+            "不允许不同小组交流。",
+            "共享必要环节并按目标分组训练。",
+            "让所有人保持最快成员的速度。"
+          ],
+          "answer": 2,
+          "explanation": "Nhóm chia theo mục tiêu nhưng vẫn chung khởi động, an toàn và trao đổi sau tập。"
+        },
+        {
+          "passage": "一位作家习惯每天固定写作，即使只能写一小段也不例外。他认为灵感出现的时间难以预测，但稳定的习惯能够让自己在灵感来临时有能力把它发展成作品。",
+          "prompt": "作家重视习惯的原因是什么？",
+          "options": [
+            "固定写作能精确预测灵感时间。",
+            "每天必须完成一部长篇作品。",
+            "有习惯以后就再也不需要灵感。",
+            "持续练习为运用灵感做好准备。"
+          ],
+          "answer": 3,
+          "explanation": "Thói quen tạo năng lực để phát triển ý tưởng, không bảo đảm dự đoán hay thay thế cảm hứng。"
+        },
+        {
+          "passage": "新开的咖啡馆把所有座位都布置得适合拍照，却没有考虑客人放包和走动的空间。收到反馈后，店主减少装饰，增加通道和挂钩，顾客停留体验反而改善了。",
+          "prompt": "咖啡馆的经历说明什么？",
+          "options": [
+            "美观设计还需照顾实际使用。",
+            "装饰越多客人一定越舒适。",
+            "顾客完全不在意空间是否好看。",
+            "拍照需求必须彻底禁止。"
+          ],
+          "answer": 0,
+          "explanation": "Công năng như lối đi và chỗ treo đồ cần được cân nhắc cùng thẩm mỹ。"
+        },
+        {
+          "passage": "村里计划举办传统手艺体验活动。老人愿意教，年轻人则负责预约和介绍资料。双方共同决定课程内容，使活动既保留工艺特点，也方便第一次接触的人参与。",
+          "prompt": "这项活动如何组织？",
+          "options": [
+            "为了方便而去掉所有工艺特点。",
+            "不同年龄群体发挥各自优势并共同决定内容。",
+            "只由年轻人决定全部技法。",
+            "老人仅负责网上预约。"
+          ],
+          "answer": 1,
+          "explanation": "Người cao tuổi dạy nghề, người trẻ hỗ trợ đặt chỗ và truyền thông, cùng quyết định nội dung。"
+        },
+        {
+          "passage": "许多人整理房间时只关注是否丢掉东西，设计师却建议先观察哪些物品每天都用、哪些总找不到。整理的目的应是方便生活，而不是让房间在照片里显得空旷。",
+          "prompt": "设计师建议先关注什么？",
+          "options": [
+            "一次丢弃的物品数量。",
+            "别人家是否拥有同样的家具。",
+            "日常使用习惯及寻找物品的困难。",
+            "照片中能否看见任何物品。"
+          ],
+          "answer": 2,
+          "explanation": "Cần quan sát việc dùng đồ thực tế để tổ chức thuận tiện, không chỉ làm phòng trống đẹp ảnh。"
+        },
+        {
+          "passage": "研究显示，某种练习可能改善短期记忆。但参与者主要来自一个年龄段，研究时间也较短。作者因此提醒，不能直接把结果推广到所有年龄和长期学习效果。",
+          "prompt": "作者提醒读者注意什么？",
+          "options": [
+            "研究已经证明练习对所有人无效。",
+            "短期记忆与任何学习完全无关。",
+            "样本来自一个年龄段就一定造假。",
+            "研究对象和时间限制结论的适用范围。"
+          ],
+          "answer": 3,
+          "explanation": "Độ tuổi mẫu và thời gian theo dõi giới hạn mức khái quát của kết quả。"
+        },
+        {
+          "passage": "运输公司引入路线软件后，系统推荐最短距离。然而部分道路在放学时十分拥堵，司机提出补充时段信息。软件结合这些记录后，安排更接近实际需要。",
+          "prompt": "司机的经验起到了什么作用？",
+          "options": [
+            "补充系统原先缺少的时间条件。",
+            "证明路线软件完全不能使用。",
+            "让所有车辆只走距离最长的路。",
+            "用个人喜好替代全部交通数据。"
+          ],
+          "answer": 0,
+          "explanation": "Thông tin ùn tắc theo thời điểm bổ sung điều kiện cho mô hình tính đường。"
+        },
+        {
+          "passage": "学生交来的文章词汇丰富，却缺少段落之间的联系。老师没有再要求增加难词，而是让他画出各段如何支持中心论点，再删去与论点无关的例子。",
+          "prompt": "老师主要帮助学生改进什么？",
+          "options": [
+            "用更多例子掩盖观点不清。",
+            "文章结构和论证的连贯性。",
+            "把所有常用词改成难词。",
+            "不考虑主题而增加字数。"
+          ],
+          "answer": 1,
+          "explanation": "Vấn đề là liên kết lập luận, cần sắp xếp đoạn và bỏ ví dụ lệch ý thay vì thêm từ khó。"
+        },
+        {
+          "passage": "一家工厂原先把维修看成机器故障后的事情，后来开始定期记录噪声和温度变化。发现异常便安排检查，使一些小问题在造成停机前得到处理。",
+          "prompt": "新的维修方式有什么特点？",
+          "options": [
+            "只听一次声音就更换全部机器。",
+            "不再需要专业人员参与检查。",
+            "利用日常记录及早发现异常。",
+            "等机器完全停机后才行动。"
+          ],
+          "answer": 2,
+          "explanation": "Theo dõi thường xuyên giúp phát hiện sớm, chuyển từ chờ hỏng sang xử lý bất thường。"
+        },
+        {
+          "passage": "有人把公开表达看成展示口才的机会，培训师则让学员先回答听众最想知道什么。即使语言流畅，若内容没有回应听众的问题，也难以形成有效交流。",
+          "prompt": "培训师强调什么？",
+          "options": [
+            "只要语速快就能交流。",
+            "流畅语言必然保证内容有用。",
+            "演讲者不需要考虑听众。",
+            "表达应回应听众的信息需要。"
+          ],
+          "answer": 3,
+          "explanation": "Trọng tâm giao tiếp là đáp ứng câu hỏi người nghe, không chỉ thể hiện nói hay。"
+        },
+        {
+          "passage": "小组开发游戏时，先制作了只有基本规则的版本，请少量玩家试用。玩家反馈帮助团队发现玩法问题，避免在规则尚不清楚时花大量时间绘制精美画面。",
+          "prompt": "先做简单版本的主要作用是什么？",
+          "options": [
+            "较早验证玩法并减少无效投入。",
+            "保证以后不必再修改任何规则。",
+            "证明画面质量毫无作用。",
+            "让玩家替团队完成全部制作。"
+          ],
+          "answer": 0,
+          "explanation": "Nguyên mẫu đơn giản cho phép kiểm chứng cách chơi trước khi đầu tư đồ họa lớn。"
+        },
+        {
+          "passage": "菜市场安装电子价签后，有些老人不会查看单位价格。管理方保留清楚的大字说明，并安排工作人员示范。推广新工具时，照顾不同使用者比单纯追求速度更重要。",
+          "prompt": "作者借此说明什么？",
+          "options": [
+            "老人不应进入使用电子设备的市场。",
+            "新工具应兼顾不同人群的理解和使用。",
+            "电子设备只适合年轻商户。",
+            "保留说明会使所有交易失效。"
+          ],
+          "answer": 1,
+          "explanation": "Công nghệ cần hướng dẫn dễ đọc, hỗ trợ người dùng khác nhau, không loại trừ nhóm chậm thích ứng。"
+        },
+        {
+          "passage": "音乐老师让学生录下同一首曲子的两次演奏。学生起初只觉得第二次更好，比较后才说清节奏哪里稳定、换气哪里自然。具体比较使进步变得可观察。",
+          "prompt": "录音比较帮助学生做什么？",
+          "options": [
+            "避免再听自己演奏的细节。",
+            "只按照录音长度判断水平。",
+            "用具体依据描述自己的进步。",
+            "保证第二次演奏永远没有错误。"
+          ],
+          "answer": 2,
+          "explanation": "Đối chiếu bản ghi giúp chuyển nhận xét cảm tính thành bằng chứng về nhịp và hơi thở。"
+        },
+        {
+          "passage": "工艺品商家接到海外订单，发现买家对包装图案的理解不同。设计团队没有认定对方不了解艺术，而是先询问文化背景，再调整可能产生误解的部分。",
+          "prompt": "团队采取了怎样的沟通方式？",
+          "options": [
+            "指责买家不懂任何艺术。",
+            "完全不询问就取消订单。",
+            "认为所有图案在各地意义相同。",
+            "先理解差异再调整表达。"
+          ],
+          "answer": 3,
+          "explanation": "Tìm hiểu bối cảnh văn hóa trước giúp xử lý hiểu nhầm mà không quy lỗi cho khách。"
+        },
+        {
+          "passage": "生态园希望游客不乱踩草地，最初只增加禁止标志，效果有限。后来把常被穿行的路线改成合理步道，既满足通行需要，也减少了其他区域的破坏。",
+          "prompt": "措施效果改善的原因是什么？",
+          "options": [
+            "管理同时考虑了游客实际通行需要。",
+            "完全取消了对草地的保护。",
+            "只把禁止标志做得更贵。",
+            "要求所有游客停止在园内行走。"
+          ],
+          "answer": 0,
+          "explanation": "Lối đi phù hợp nhu cầu làm quy định bảo vệ cỏ dễ thực hiện hơn。"
+        },
+        {
+          "passage": "一名新人做方案时总想一次解决所有问题，结果迟迟无法完成。导师让她把必要目标与以后可以改进的部分分开，先交出可用版本，再根据反馈完善。",
+          "prompt": "导师建议的核心是什么？",
+          "options": [
+            "等所有想法实现后才征求反馈。",
+            "区分优先级并逐步改进。",
+            "忽略所有必要目标。",
+            "无论问题多大都立即发布。"
+          ],
+          "answer": 1,
+          "explanation": "Phân biệt mục tiêu thiết yếu và cải tiến sau giúp có bản dùng được rồi nhận phản hồi。"
+        },
+        {
+          "passage": "新闻标题用了引人注目的数字，但正文说明这个数字只是某个地区的一次调查。读者若只看标题，可能误以为它代表全国，因此编辑补充了调查范围。",
+          "prompt": "编辑补充范围是为了什么？",
+          "options": [
+            "证明任何数字都不能报道。",
+            "删除调查的全部来源。",
+            "避免读者扩大理解调查结论。",
+            "把地方调查改写成全国统计。"
+          ],
+          "answer": 2,
+          "explanation": "Nêu phạm vi ngăn suy diễn số liệu một địa phương thành kết quả toàn quốc。"
+        },
+        {
+          "passage": "老人学习使用新设备时，子女常替他直接操作，事情很快办完，他却仍不会用。后来家人让老人自己操作，只在需要时提示，虽然慢些，却逐渐能独立完成。",
+          "prompt": "两种帮助方式的差别是什么？",
+          "options": [
+            "前者保证老人已经掌握步骤。",
+            "后者完全拒绝提供任何帮助。",
+            "设备操作越慢功能就越多。",
+            "后者让学习者通过亲自操作获得能力。"
+          ],
+          "answer": 3,
+          "explanation": "Làm thay nhanh nhưng không tạo kỹ năng; để tự thao tác có gợi ý giúp độc lập dần。"
+        },
+        {
+          "passage": "一个小镇吸引了许多游客，商店纷纷改卖纪念品。居民却越来越难购买日用品。规划者因此建议在发展旅游时保留基本生活服务，避免只关注外来消费。",
+          "prompt": "规划者担心什么？",
+          "options": [
+            "旅游发展忽略居民日常需要。",
+            "游客完全不会购买纪念品。",
+            "所有商店都应停止接待游客。",
+            "日用品不可能在小镇销售。"
+          ],
+          "answer": 0,
+          "explanation": "Cần cân bằng du lịch với dịch vụ thiết yếu cho cư dân, không chỉ chi tiêu của khách。"
+        },
+        {
+          "passage": "公司让员工匿名提出流程问题，收到的意见比公开会议多。负责人认为，这不代表员工突然变得挑剔，而可能说明以前表达意见的成本太高。",
+          "prompt": "负责人如何解释意见增多？",
+          "options": [
+            "公开会议已经解决全部问题。",
+            "表达方式改变使原有问题更容易被提出。",
+            "员工突然都不愿意工作。",
+            "匿名意见一定全部正确。"
+          ],
+          "answer": 1,
+          "explanation": "Ẩn danh giảm trở ngại phản ánh, nên lượng ý kiến tăng có thể là vấn đề cũ nay được nói ra。"
+        },
+        {
+          "passage": "登山者在出发前准备了详细计划，但途中发现一名队友体力下降。他们选择缩短路线。计划的价值在于提供依据，并不要求忽视现场变化而机械执行。",
+          "prompt": "作者认为应怎样使用计划？",
+          "options": [
+            "出发前完全不需要准备。",
+            "只要改计划就表示准备无效。",
+            "根据实际变化作有依据的调整。",
+            "无论现场情况都按原路完成。"
+          ],
+          "answer": 2,
+          "explanation": "Kế hoạch là cơ sở, cần điều chỉnh khi thể lực thực tế thay đổi, không máy móc bám lịch。"
+        },
+        {
+          "passage": "公益活动宣传强调帮助了多少人，评估者还追问参与者是否真正解决困难。人数容易统计，却不足以独立说明成效，因此团队增加了活动后的回访。",
+          "prompt": "增加回访的目的是什么？",
+          "options": [
+            "把参与人数全部改成零。",
+            "只计算宣传材料的印刷量。",
+            "避免与曾参加的人再次交流。",
+            "了解帮助是否产生实际效果。"
+          ],
+          "answer": 3,
+          "explanation": "Theo dõi sau hoạt động đo kết quả thực chất, bổ sung chỉ số số người tham gia。"
+        },
+        {
+          "passage": "某种植物在城市绿化中很受欢迎，但专家提醒，选择品种应考虑当地气候和生态关系。外观好看或生长快，并不足以证明它适合所有地区。",
+          "prompt": "专家反对哪种判断？",
+          "options": [
+            "只凭外观或生长速度就普遍推广。",
+            "根据当地条件选择植物。",
+            "调查植物与其他生物的关系。",
+            "在引种前评估气候适应性。"
+          ],
+          "answer": 0,
+          "explanation": "Đẹp và lớn nhanh không đủ, phải đánh giá khí hậu và hệ sinh thái địa phương。"
+        },
+        {
+          "passage": "学生练口语时害怕出错，总把句子写好后背出来。老师让他先用熟悉词语回答一个真实问题，再回听找一处改进。目标是逐渐提高自主表达，而非一次说得完美。",
+          "prompt": "老师设定了什么目标？",
+          "options": [
+            "禁止学生回听自己的回答。",
+            "通过真实交流逐步提高独立表达。",
+            "要求第一次就完全没有错误。",
+            "把全部练习改成背诵文章。"
+          ],
+          "answer": 1,
+          "explanation": "Nhiệm vụ nhỏ có ý nghĩa giúp nói tự chủ dần, sửa một lỗi mỗi lượt thay vì đòi hoàn hảo。"
+        }
+      ],
+      "writing": [
+        {
+          "section": "Q71",
+          "minCharacters": 100,
+          "prompt": "Kể ít nhất 100 chữ Hán theo trình tự: một nhóm bạn định nấu bữa ăn chung; họ phát hiện một người dị ứng với một nguyên liệu, hỏi lại thành phần, đổi món phù hợp, rồi cùng chuẩn bị và ăn tối. Nêu cách trao đổi và kết quả.",
+          "adaptationNote": "Tình huống chữ thay cho gợi ý bằng tranh; luyện kể diễn biến và kết quả.",
+          "explanation": "Tự đánh giá đúng trình tự, đủ tình tiết, câu nối rõ, độ dài và ngữ pháp. Không chấm tự động."
+        },
+        {
+          "section": "Q72",
+          "minCharacters": 200,
+          "prompt": "Viết ít nhất 200 chữ Hán về ý kiến: học một kỹ năng mới cần cả luyện tập và phản hồi. Nêu quan điểm, một trải nghiệm hoặc ví dụ cụ thể, cách phản hồi giúp cải tiến và một giới hạn cần lưu ý.",
+          "adaptationNote": "Đề nghị luận ngắn do ứng dụng tự soạn để luyện trình bày quan điểm có ví dụ.",
+          "explanation": "Tự đánh giá quan điểm rõ, ví dụ liên quan, giải thích quan hệ luyện tập–phản hồi, bố cục và ngữ pháp. Không chấm tự động."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "provenance": {
+        "content": "Nội dung luyện tập nguyên bản do ứng dụng biên soạn; không phải đề chính thức.",
+        "formatReference": "https://www.chinesetest.cn/HSK/5"
+      },
+      "listening": [
+        {
+          "audio": "甲：这座桥这么旧，为什么不直接拆了？乙：它连接两岸的历史很重要。工程师正在检测结构，确认能否修复后再决定怎么使用。",
+          "prompt": "关于旧桥，乙认为应该怎样做？",
+          "options": [
+            "因为有历史就完全不必检测。",
+            "立刻开放所有车辆通行。",
+            "不看检查结果直接拆除。",
+            "先评估结构和修复可能性。"
+          ],
+          "answer": 3,
+          "explanation": "Cần kiểm tra kết cấu và khả năng phục hồi trước khi quyết định dùng cầu cũ。"
+        },
+        {
+          "audio": "甲：你们的宣传片怎么没有明星？乙：预算有限，而且我们想让真实使用者讲体验。先试播给目标顾客，看他们能否理解产品。",
+          "prompt": "团队主要想验证什么？",
+          "options": [
+            "目标顾客能否理解产品。",
+            "明星是否愿意免费演出。",
+            "所有观众是否都认识导演。",
+            "宣传片是否比电影更长。"
+          ],
+          "answer": 0,
+          "explanation": "Nhóm thử chiếu với khách mục tiêu để xem thông điệp sản phẩm có được hiểu không。"
+        },
+        {
+          "audio": "甲：你把工作台升高了吗？乙：医生建议我减少长时间弯腰。我按自己的身高调了高度，还设置提醒，隔一段时间就活动。",
+          "prompt": "乙调整工作方式的目的是什么？",
+          "options": [
+            "取消工作中的全部休息。",
+            "减少长时间保持不合适姿势。",
+            "证明站着工作永远不会疲劳。",
+            "让所有同事用同样的高度。"
+          ],
+          "answer": 1,
+          "explanation": "Điều chỉnh theo chiều cao và nhắc vận động nhằm giảm tư thế bất lợi kéo dài。"
+        },
+        {
+          "audio": "甲：这次导览为什么先发地图？乙：游客可以先选感兴趣的主题，再跟相应的小组。我们不再要求所有人走完全一样的路线。",
+          "prompt": "新的导览有什么特点？",
+          "options": [
+            "游客只能自己看地图不许提问。",
+            "取消了全部小组讲解。",
+            "允许游客根据兴趣选择主题。",
+            "所有人必须走完整条路线。"
+          ],
+          "answer": 2,
+          "explanation": "Bản đồ hỗ trợ chọn nhóm theo chủ đề yêu thích, thay cho một lịch trình bắt buộc chung。"
+        },
+        {
+          "audio": "甲：这家餐厅的菜谱为何标季节？乙：他们尽量用当季食材，每月调整部分菜品。这样顾客知道哪些菜暂时不提供，免得以为菜单印错。",
+          "prompt": "标明季节主要帮助顾客了解什么？",
+          "options": [
+            "所有菜全年价格完全相同。",
+            "餐厅只在一个季节营业。",
+            "菜单上的食材永远不变。",
+            "部分菜品会随食材供应调整。"
+          ],
+          "answer": 3,
+          "explanation": "Món thay theo nguyên liệu mùa vụ nên cần nói rõ tính thời điểm trên thực đơn。"
+        },
+        {
+          "audio": "甲：报告里怎么写了相反的结果？乙：另一组用了不同的方法。我们把条件列出来，解释差异，还不能断定谁完全错了。",
+          "prompt": "乙对不同结果持什么态度？",
+          "options": [
+            "比较方法和条件后谨慎解释。",
+            "直接删除不符合自己看法的结果。",
+            "认定另一组一定没有做实验。",
+            "认为条件差异完全不必说明。"
+          ],
+          "answer": 0,
+          "explanation": "Kết quả khác có thể do phương pháp và điều kiện, chưa đủ để khẳng định nhóm kia sai hoàn toàn。"
+        },
+        {
+          "audio": "甲：你怎么不再同时学三种语言？乙：我每种都学一点，却没法进行完整交流。现在先集中一种，每周和伙伴完成实际对话。",
+          "prompt": "乙调整学习的主要原因是什么？",
+          "options": [
+            "她已经完全掌握所有语言。",
+            "原先分散学习未形成实际交流能力。",
+            "语言伙伴要求她永远只学一种。",
+            "同时学习三种语言一定违法。"
+          ],
+          "answer": 1,
+          "explanation": "Học dàn trải khiến chưa nói được trọn cuộc, nên tập trung một ngôn ngữ và giao tiếp thực。"
+        },
+        {
+          "audio": "甲：客人投诉茶太淡，你马上换了吗？乙：我先问他习惯的口味，再说明浸泡时间可以调整。他想浓些，我就延长了一点。",
+          "prompt": "乙如何处理顾客意见？",
+          "options": [
+            "不询问就退掉全部茶叶。",
+            "把投诉解释为客人不懂喝茶。",
+            "先了解口味再调整冲泡。",
+            "坚持所有顾客必须接受同一浓度。"
+          ],
+          "answer": 2,
+          "explanation": "Hỏi sở thích rồi điều chỉnh thời gian ngâm là phản hồi dựa trên nhu cầu cụ thể。"
+        },
+        {
+          "audio": "甲：你们为什么保留失败的样品？乙：上面能看出哪一步出了问题。培训新人时，把它和合格样品对比，比只讲标准更直观。",
+          "prompt": "失败样品有什么用途？",
+          "options": [
+            "当作合格商品继续销售。",
+            "证明以后都不需要质量标准。",
+            "只用于占满仓库空间。",
+            "通过对比帮助理解问题和标准。"
+          ],
+          "answer": 3,
+          "explanation": "Mẫu lỗi đối chiếu mẫu đạt làm bước sai và tiêu chuẩn dễ quan sát hơn。"
+        },
+        {
+          "audio": "甲：看完用户留言，你们改了所有功能吗？乙：没有。有些建议互相冲突，我们先找反复出现、影响主要任务的问题，再安排修改。",
+          "prompt": "团队如何决定修改重点？",
+          "options": [
+            "优先处理反复出现且影响主要任务的问题。",
+            "按最后一条留言修改全部功能。",
+            "只接受赞美而不看问题。",
+            "把矛盾建议全部同时实现。"
+          ],
+          "answer": 0,
+          "explanation": "Ưu tiên dựa trên mức lặp lại và ảnh hưởng nhiệm vụ chính, không chạy theo mọi góp ý。"
+        },
+        {
+          "audio": "甲：怎么给志愿讲解员安排练习？乙：先让他们用自己的话讲清一个展品，再补充容易误解的细节，最后模拟观众提问。",
+          "prompt": "练习的第一步是什么？",
+          "options": [
+            "只练习讲解时的走路速度。",
+            "用自己的话解释一个展品。",
+            "先背下所有观众的问题。",
+            "直接进行最后的现场考核。"
+          ],
+          "answer": 1,
+          "explanation": "Trình tự bắt đầu bằng giải thích một hiện vật bằng lời mình, sau đó bổ sung và mô phỏng hỏi đáp。"
+        },
+        {
+          "audio": "甲：这件衣服为什么定价更高？乙：材料贵一些，但更重要的是能更换磨损部件。店里展示维修过程，让顾客自己判断值不值得。",
+          "prompt": "店铺怎样说明产品特点？",
+          "options": [
+            "只说越贵的东西一定越好。",
+            "不许顾客了解材料信息。",
+            "展示可维修的设计和过程。",
+            "承诺衣服永远不会磨损。"
+          ],
+          "answer": 2,
+          "explanation": "Sản phẩm có thể thay bộ phận mòn, cửa hàng minh họa sửa chữa để khách đánh giá giá trị。"
+        },
+        {
+          "audio": "甲：你们的小程序怎么先只给一个班用？乙：我们想观察老师和学生实际怎么操作，修好关键问题后再让更多班级使用。",
+          "prompt": "先在一个班试用是为了什么？",
+          "options": [
+            "保证其他班永远不能使用。",
+            "让一个班代替所有人付费。",
+            "证明软件已不需要任何修改。",
+            "发现实际使用问题后再扩大范围。"
+          ],
+          "answer": 3,
+          "explanation": "Thử nhỏ để quan sát thao tác thật, sửa vấn đề trọng yếu rồi mở rộng。"
+        },
+        {
+          "audio": "甲：你拍完照片怎么又回去一次？乙：第一次是晴天，但我要记录屋顶漏雨的情况。下雨时的现场才能看清水从哪里进来。",
+          "prompt": "乙第二次去现场的原因是什么？",
+          "options": [
+            "需要在合适条件下观察漏雨。",
+            "第一次忘记携带照相机。",
+            "晴天的照片全部丢失了。",
+            "只想拍同一地点的日出。"
+          ],
+          "answer": 0,
+          "explanation": "Rò nước chỉ rõ khi mưa, nên cần quan sát đúng điều kiện thay vì ảnh trời nắng。"
+        },
+        {
+          "audio": "甲：设计稿已经很漂亮，还改什么？乙：测试时有人看不清按钮文字。我们增大字号和对比度，装饰可以保留，但不能影响操作。",
+          "prompt": "此次修改重点是什么？",
+          "options": [
+            "只让视力最好的用户测试。",
+            "提高文字可读性和操作便利。",
+            "把所有装饰改成同一种颜色。",
+            "增加按钮数量来填满画面。"
+          ],
+          "answer": 1,
+          "explanation": "Cần tăng cỡ chữ, tương phản để đọc và dùng được; thẩm mỹ phải hỗ trợ thao tác。"
+        },
+        {
+          "audio": "甲：你们办讲座为何安排休息？乙：内容密集，连续听容易疲劳。休息时大家还能交流疑问，下一段再集中讨论。",
+          "prompt": "安排休息有什么考虑？",
+          "options": [
+            "取消后面所有讨论环节。",
+            "让大家尽快离开不再回来。",
+            "缓解疲劳并为交流留出机会。",
+            "因为主讲人没有准备内容。"
+          ],
+          "answer": 2,
+          "explanation": "Nghỉ giúp giảm mệt, đồng thời có chỗ trao đổi câu hỏi cho phần tiếp theo。"
+        },
+        {
+          "audio": "甲：你怎么知道这个教学方法有用？乙：还不能确定。试用班成绩提高了，但他们练习时间也增加了，需要进一步比较。",
+          "prompt": "乙认为目前能得出什么结论？",
+          "options": [
+            "已经证明方法适合所有学生。",
+            "成绩提高说明练习毫无作用。",
+            "只要成绩变化就不需再研究。",
+            "尚不能把进步完全归因于新方法。"
+          ],
+          "answer": 3,
+          "explanation": "Thời lượng luyện cũng tăng nên còn yếu tố gây nhiễu, chưa tách được tác động phương pháp mới。"
+        },
+        {
+          "audio": "甲：你为什么把简历缩短了？乙：原来把所有经历都列上，重点反而不清楚。现在按岗位要求选择相关例子，并说明自己做了什么。",
+          "prompt": "乙如何改进简历？",
+          "options": [
+            "围绕岗位要求突出相关经历。",
+            "删掉全部具体工作内容。",
+            "只增加与岗位无关的爱好。",
+            "把同事的经历写成自己的。"
+          ],
+          "answer": 0,
+          "explanation": "Chọn ví dụ liên quan vị trí và mô tả việc tự làm làm hồ sơ rõ trọng tâm hơn。"
+        },
+        {
+          "audio": "甲：孩子问问题时你总马上回答吗？乙：有时先让他猜一猜，再一起找证据。答案很重要，学会怎样核实也重要。",
+          "prompt": "乙希望孩子获得什么能力？",
+          "options": [
+            "避免接触任何不同答案。",
+            "提出想法并寻找证据核实。",
+            "不用依据就坚持猜测。",
+            "只记住家长说的每个结论。"
+          ],
+          "answer": 1,
+          "explanation": "Người lớn khuyến khích dự đoán rồi kiểm chứng, hình thành cách tìm căn cứ。"
+        },
+        {
+          "audio": "我们做社区声音地图时，不只录下最热闹的集市，也记录清晨小巷和晚间公园。不同时间的声音，让地方的日常变化显得更完整。",
+          "prompt": "说话人怎样让记录更完整？",
+          "options": [
+            "把所有安静片段都删除。",
+            "只比较录音设备的价格。",
+            "收集不同地点和时段的声音。",
+            "只录集市最响的一分钟。"
+          ],
+          "answer": 2,
+          "explanation": "Lấy mẫu âm thanh đa địa điểm, đa thời điểm phản ánh biến đổi đời sống tốt hơn。"
+        },
+        {
+          "audio": "我第一次带团队总替大家解决细节，自己忙得无法安排方向。后来明确分工，让成员决定各自部分，再在关键节点交流，效率才提高。",
+          "prompt": "说话人管理方式有什么变化？",
+          "options": [
+            "继续亲自处理所有细节。",
+            "完全不再关心团队方向。",
+            "让成员之间永远不交流。",
+            "明确分工并在关键节点协调。"
+          ],
+          "answer": 3,
+          "explanation": "Phân quyền phần việc và phối hợp ở mốc quan trọng giúp trưởng nhóm tập trung định hướng。"
+        },
+        {
+          "audio": "有人看到便宜的套票就立即购买，后来才发现几个项目都在同一时段。我会先看自己真正想参加哪些，再算是否划算。",
+          "prompt": "说话人购买套票前先考虑什么？",
+          "options": [
+            "实际兴趣和时间安排。",
+            "项目总数是否足够多。",
+            "广告上打折字体的大小。",
+            "别人是否已经买了最多张。"
+          ],
+          "answer": 0,
+          "explanation": "Cần chọn hoạt động muốn tham gia và xem giờ có phù hợp trước khi tính tiết kiệm。"
+        },
+        {
+          "audio": "修复录音时，技术员能减少杂音，但不能凭空恢复从未录到的内容。我们保留原始文件，说明处理过哪些部分，避免听众误解资料的完整性。",
+          "prompt": "说话人强调什么？",
+          "options": [
+            "听众完全不必知道录音被修改。",
+            "说明技术处理的范围和限制。",
+            "技术能恢复任何不存在的声音。",
+            "处理后应销毁全部原始资料。"
+          ],
+          "answer": 1,
+          "explanation": "Khử nhiễu có giới hạn; giữ gốc và ghi xử lý để không gây hiểu nhầm dữ liệu hoàn chỉnh。"
+        },
+        {
+          "audio": "我给不同部门做培训，不再只用同一个例子。财务同事用报表练习，设计同事用修改记录练习，基本方法相同，但更容易理解。",
+          "prompt": "培训怎样适应不同对象？",
+          "options": [
+            "要求所有人先学习财务专业。",
+            "只让设计部门参加练习。",
+            "用与其工作相关的例子解释同一方法。",
+            "每个部门都取消基本方法。"
+          ],
+          "answer": 2,
+          "explanation": "Ví dụ theo công việc giúp tiếp cận cùng phương pháp nền dễ hơn。"
+        },
+        {
+          "audio": "我们的产品试用者大多是熟人，他们常说很好。后来请不认识团队的人完成指定任务，才发现一个大家之前没指出的问题。",
+          "prompt": "更换试用对象带来什么作用？",
+          "options": [
+            "保证陌生人的意见永远正确。",
+            "证明熟人不能使用产品。",
+            "让团队不再需要观察操作。",
+            "发现熟人反馈中可能遗漏的问题。"
+          ],
+          "answer": 3,
+          "explanation": "Người thử độc lập làm lộ khó khăn bị bỏ qua trong lời khen của người quen。"
+        },
+        {
+          "audio": "老街翻修时，店主希望保留各家门面的特色。施工队在保证安全的前提下统一管线，而没有把所有招牌做成同一种样子。",
+          "prompt": "翻修方案兼顾了什么？",
+          "options": [
+            "基础安全和店铺各自的特色。",
+            "只追求招牌完全一致。",
+            "保留所有危险管线。",
+            "取消街上全部经营活动。"
+          ],
+          "answer": 0,
+          "explanation": "Hạ tầng thống nhất để an toàn, nhưng không đồng nhất hóa đặc trưng mặt tiền。"
+        },
+        {
+          "audio": "我以前把参加会议等同于完成沟通。后来发现，没人确认负责人与期限，事情仍然没推进。现在会后用几行文字确认行动安排。",
+          "prompt": "说话人会后增加了什么？",
+          "options": [
+            "不再允许任何人提出问题。",
+            "明确任务负责人和完成期限。",
+            "重复记录每个人的全部口头禅。",
+            "只统计参会者人数。"
+          ],
+          "answer": 1,
+          "explanation": "Họp chưa đủ; xác nhận người chịu trách nhiệm và hạn mới hỗ trợ triển khai。"
+        },
+        {
+          "audio": "这次野外考察原计划拍很多植物，老师却让我们选三种持续观察。记录它们一周的变化，比只拍大量照片更能回答研究问题。",
+          "prompt": "老师为什么缩小观察范围？",
+          "options": [
+            "要求完全停止拍照。",
+            "认为一次照片就足以说明长期变化。",
+            "便于持续观察并回答具体问题。",
+            "因为其他植物都没有任何价值。"
+          ],
+          "answer": 2,
+          "explanation": "Ít đối tượng hơn cho phép theo dõi có chiều sâu, phù hợp câu hỏi nghiên cứu。"
+        },
+        {
+          "audio": "新员工说培训内容全懂，实际操作却会卡住。我们让他边做边说判断过程，才发现他不清楚两个步骤之间的先后条件。",
+          "prompt": "怎样发现了培训中的问题？",
+          "options": [
+            "仅凭员工说懂了就结束。",
+            "增加更多与操作无关的定义。",
+            "让他不作解释地反复抄写。",
+            "观察操作并请员工说明判断。"
+          ],
+          "answer": 3,
+          "explanation": "Quan sát hành động cùng suy nghĩ diễn giải giúp phát hiện thiếu hiểu biết quan hệ các bước。"
+        },
+        {
+          "audio": "同一件瓷器在不同灯光下颜色不一样。我们拍商品图时固定光源，并提醒顾客屏幕显示仍可能有差异，避免把图片当作绝对一致的承诺。",
+          "prompt": "商家怎样减少颜色误解？",
+          "options": [
+            "控制拍摄条件并说明显示差异。",
+            "保证所有屏幕颜色完全一样。",
+            "故意每张图用不同灯光。",
+            "不让顾客看到任何实物说明。"
+          ],
+          "answer": 0,
+          "explanation": "Chuẩn hóa ánh sáng nhưng vẫn nêu giới hạn hiển thị màu qua màn hình。"
+        },
+        {
+          "audio": "我为小镇写旅行介绍时，居民提醒有些院子是私人住宅。我们在地图上标明公共通道，让游客能参观，也减少打扰居民。",
+          "prompt": "地图增加说明主要为了什么？",
+          "options": [
+            "让游客随意进入所有住宅。",
+            "引导参观同时尊重居民私人空间。",
+            "把私人院落全部改为收费景点。",
+            "禁止游客走任何公共道路。"
+          ],
+          "answer": 1,
+          "explanation": "Phân biệt lối công cộng với nhà riêng để tham quan không xâm phạm sinh hoạt cư dân。"
+        },
+        {
+          "audio": "团队的想法很多，可每周都换方向，作品始终没成形。我们决定先完成一个核心场景，验证后再决定哪些想法值得加入。",
+          "prompt": "团队接下来怎样推进？",
+          "options": [
+            "因为想法多而停止制作。",
+            "不作验证就不断改变方向。",
+            "先完成并验证一个核心场景。",
+            "同时开始所有新想法。"
+          ],
+          "answer": 2,
+          "explanation": "Thu hẹp đến một cảnh cốt lõi giúp có sản phẩm kiểm chứng, rồi mới chọn ý mở rộng。"
+        },
+        {
+          "audio": "我学画时总临摹最漂亮的成品，却不了解起稿过程。老师展示一张画从草图到修改的记录，我才明白很多效果是逐步试出来的。",
+          "prompt": "过程记录给说话人什么帮助？",
+          "options": [
+            "证明好作品从来不需要修改。",
+            "只靠成品就能知道全部过程。",
+            "认为草图对学习毫无意义。",
+            "理解作品如何通过尝试和修改形成。"
+          ],
+          "answer": 3,
+          "explanation": "Ghi chép phác thảo và sửa làm rõ cách tác phẩm hình thành qua thử nghiệm。"
+        },
+        {
+          "audio": "这家合作社原来只说产品来自山区，消费者不知道差别。后来展示种植方式、加工过程和可核实的记录，让介绍更具体，也便于回答疑问。",
+          "prompt": "合作社怎样改进产品介绍？",
+          "options": [
+            "提供具体过程和可核实的信息。",
+            "只把山区两个字印得更大。",
+            "隐藏加工步骤避免提问。",
+            "用没有依据的承诺代替记录。"
+          ],
+          "answer": 0,
+          "explanation": "Thông tin quy trình và hồ sơ kiểm chứng làm nguồn gốc sản phẩm cụ thể hơn khẩu hiệu địa lý。"
+        },
+        {
+          "audio": "我原定周末做完全部研究，整理资料后发现范围太广。与导师讨论后，我缩小问题，保留相关资料，把其他方向留作以后研究。",
+          "prompt": "说话人如何解决研究范围过大的问题？",
+          "options": [
+            "删除已有资料不再研究。",
+            "缩小问题并筛选相关资料。",
+            "不分主题继续增加全部资料。",
+            "为了按时完成而编造结论。"
+          ],
+          "answer": 1,
+          "explanation": "Trao đổi với người hướng dẫn giúp thu hẹp câu hỏi và giữ dữ liệu liên quan, không làm kết luận khi phạm vi quá rộng。"
+        }
+      ],
+      "reading": [
+        {
+          "passage": "一座地方博物馆曾只展示完整、精美的器物，后来增加了普通人的工具和使用说明。策展人认为，历史不仅属于著名人物，日常用品也能帮助观众理解过去的劳动与生活。",
+          "prompt": "增加日常用品体现什么想法？",
+          "options": [
+            "只有完整器物才值得研究。",
+            "著名人物与地方历史毫无关系。",
+            "工具只能说明制造材料的价格。",
+            "通过普通生活补充对历史的理解。"
+          ],
+          "answer": 3,
+          "explanation": "Đồ dùng thường ngày phản ánh lao động, đời sống, bổ sung lịch sử ngoài nhân vật nổi tiếng。"
+        },
+        {
+          "passage": "一家工作室收到不少定制要求，最初全部答应，结果交付经常延期。后来他们明确可选范围和修改次数，在接单前确认，顾客反而更清楚自己会得到什么。",
+          "prompt": "工作室怎样改善合作？",
+          "options": [
+            "事先明确交付范围和修改规则。",
+            "把所有要求都不加区分地接受。",
+            "不再向顾客说明交付内容。",
+            "每次都等延期后才决定做什么。"
+          ],
+          "answer": 0,
+          "explanation": "Thống nhất phạm vi và lượt sửa trước giúp khách kỳ vọng rõ và giảm quá tải giao hàng。"
+        },
+        {
+          "passage": "科学展览让孩子用不同材料做降落装置，保护同样重量的模型。讲解员不急着公布最佳答案，而是请他们说明预测、测试结果和准备怎样修改，重视推理过程。",
+          "prompt": "讲解员重视哪种学习过程？",
+          "options": [
+            "不看结果就宣布所有设计成功。",
+            "提出预测、测试并根据结果改进。",
+            "直接背诵唯一正确的制作步骤。",
+            "只比较模型外表是否漂亮。"
+          ],
+          "answer": 1,
+          "explanation": "Trẻ luyện chu trình dự đoán–thử–sửa và trình bày lý do thay vì chỉ nhận đáp án。"
+        },
+        {
+          "passage": "某些在线评价写得很肯定，却没有交代使用时间和场景。消费者可以参考这些意见，但还应区分个人偏好与可验证的性能，避免把一个人的体验当作普遍保证。",
+          "prompt": "作者建议怎样看待评价？",
+          "options": [
+            "所有个人体验都应完全忽略。",
+            "一条评价足以保证所有人满意。",
+            "结合使用条件并区分偏好和性能。",
+            "只要语气肯定就必然可靠。"
+          ],
+          "answer": 2,
+          "explanation": "Cần bối cảnh sử dụng, phân biệt sở thích với thông số kiểm chứng được, không khái quát một trải nghiệm。"
+        },
+        {
+          "passage": "一家出版机构把专业图书改编成大众读物时，删去了部分技术推导，却保留结论的条件和主要依据。编辑认为，通俗不是省略所有限制，更不能把尚有争议的观点写成定论。",
+          "prompt": "编辑如何理解通俗表达？",
+          "options": [
+            "为了好懂而删除全部限制。",
+            "把争议观点改成毫无疑问的事实。",
+            "要求大众掌握所有技术推导后才能阅读。",
+            "降低理解门槛但保留必要条件和依据。"
+          ],
+          "answer": 3,
+          "explanation": "Diễn giải phổ thông có thể giản lược kỹ thuật nhưng phải giữ căn cứ và điều kiện của kết luận。"
+        },
+        {
+          "passage": "一位设计师观察到，用户不是不会使用工具，而是不知道何时该用哪个功能。于是教程从罗列按钮改成完成具体任务的示范，用户更容易把功能与需要联系起来。",
+          "prompt": "教程改变的关键是什么？",
+          "options": [
+            "围绕实际任务解释功能的使用时机。",
+            "增加按钮名称的数量。",
+            "要求用户记住所有菜单位置再尝试。",
+            "把功能用途从教程中全部删除。"
+          ],
+          "answer": 0,
+          "explanation": "Hướng dẫn theo nhiệm vụ giúp hiểu lúc nào dùng chức năng, vượt ngoài liệt kê nút bấm。"
+        },
+        {
+          "passage": "古建筑维护需要长期观察。墙面裂缝的宽度可能随温度变化，单次照片难以判断是否继续扩大。工作人员在固定位置定期记录，再请专业人员分析变化。",
+          "prompt": "定期记录的主要价值是什么？",
+          "options": [
+            "代替所有专业检查和分析。",
+            "比较变化以支持专业判断。",
+            "仅凭一次照片确定所有原因。",
+            "证明温度永远不会影响建筑。"
+          ],
+          "answer": 1,
+          "explanation": "Chuỗi quan sát cùng vị trí giúp đánh giá xu hướng nứt, không suy nguyên nhân từ ảnh đơn lẻ。"
+        },
+        {
+          "passage": "一家企业号召员工提出节约建议，却最初没有回应任何建议的处理结果。参与热情逐渐下降。负责人后来公布采纳、试验或暂不实施的理由，使员工知道意见确实被认真考虑。",
+          "prompt": "公布处理理由改善了什么？",
+          "options": [
+            "要求员工只提出领导已同意的想法。",
+            "证明暂不实施的建议都没有价值。",
+            "让员工了解反馈如何进入决策过程。",
+            "保证每条建议都必须立刻实施。"
+          ],
+          "answer": 2,
+          "explanation": "Thông báo cách xử lý cùng lý do tạo phản hồi minh bạch, không hứa làm mọi đề xuất。"
+        },
+        {
+          "passage": "一项运动课程宣传平均参与者减重，但平均数掩盖了个体差异。有些人变化很大，有些几乎没有变化。教练因此同时说明分布及其他影响因素，避免只报一个令人满意的数字。",
+          "prompt": "只报平均数的问题是什么？",
+          "options": [
+            "可以完整解释每个人的经历。",
+            "证明所有参与者变化完全相同。",
+            "意味着数据一定是伪造的。",
+            "可能隐藏参与者之间的差异。"
+          ],
+          "answer": 3,
+          "explanation": "Trung bình không phản ánh đầy đủ biến thiên từng người, cần thêm phân bố và yếu tố ảnh hưởng。"
+        },
+        {
+          "passage": "某地恢复传统节日时，年轻人想加入新节目，老人希望保留仪式。组织者先梳理不可缺少的部分，再在其他时段尝试新活动，使传承与参与之间找到空间。",
+          "prompt": "组织者怎样协调分歧？",
+          "options": [
+            "保留核心仪式并在其他部分尝试创新。",
+            "把所有传统部分完全取消。",
+            "规定年轻人不得参与任何活动。",
+            "不经讨论就把新节目全部禁止。"
+          ],
+          "answer": 0,
+          "explanation": "Nhận diện nghi lễ cốt lõi rồi thử chương trình mới ở phần khác tạo cân bằng truyền thống–tham gia。"
+        },
+        {
+          "passage": "学习者常把做过很多题等同于掌握知识。教师让他们隔几天用自己的话解释一个概念，并解决新情境的问题。能够在变化的条件下使用知识，比熟悉题目表面更能反映理解。",
+          "prompt": "教师的检查重点是什么？",
+          "options": [
+            "回答是否完全照抄教材句子。",
+            "知识能否被解释并迁移到新情境。",
+            "学习者是否记住旧题的排版。",
+            "做题数量是否超过所有同学。"
+          ],
+          "answer": 1,
+          "explanation": "Giải thích và áp dụng tình huống mới kiểm tra hiểu và chuyển giao, không chỉ quen đề cũ。"
+        },
+        {
+          "passage": "城里的共享工具柜曾经很受欢迎，几个月后却有不少工具无法使用。管理者发现，只提供借用渠道不够，还需要检查、维修和清楚的归还记录，否则方便难以持续。",
+          "prompt": "工具柜的问题说明什么？",
+          "options": [
+            "归还记录会使工具自动损坏。",
+            "所有共享方式都不可能成功。",
+            "共享服务需要持续维护和管理。",
+            "只要有人借用工具就永远完好。"
+          ],
+          "answer": 2,
+          "explanation": "Dịch vụ chia sẻ bền cần bảo dưỡng và theo dõi ngoài bước cho mượn ban đầu。"
+        },
+        {
+          "passage": "摄影师介绍作品时，不只展示最终照片，还说明为何舍弃其他角度。观众由此看到选择背后的判断，而不是以为按下快门就自然得到同样的效果。",
+          "prompt": "说明舍弃角度有什么作用？",
+          "options": [
+            "证明其他角度都没有任何价值。",
+            "让观众只比较相机品牌。",
+            "保证任何人都能拍出完全相同照片。",
+            "展示创作选择背后的思考。"
+          ],
+          "answer": 3,
+          "explanation": "Lý do chọn và bỏ góc chụp giúp hiểu quyết định sáng tác, không xem kết quả là tự nhiên có sẵn。"
+        },
+        {
+          "passage": "某种节能设备在冬天的效果明显，夏天却未必相同。推广人员在介绍时注明测试季节和使用场景，也建议用户根据自己的情况估算，而不承诺统一的节约金额。",
+          "prompt": "推广人员避免了什么做法？",
+          "options": [
+            "把特定条件下的效果当作普遍承诺。",
+            "向用户说明测试发生的季节。",
+            "提醒用户考虑实际使用情境。",
+            "允许用户自己估算可能的效果。"
+          ],
+          "answer": 0,
+          "explanation": "Nêu mùa thử và bối cảnh giúp tránh bảo đảm cùng một mức tiết kiệm cho mọi người。"
+        },
+        {
+          "passage": "有位编辑修改新人稿件时，只圈出问题，却不直接重写全部句子。他请作者解释原意，再给两种修改方向，目的是让作者逐渐学会判断，而不只是交出一篇被代写的文章。",
+          "prompt": "编辑的做法主要培养什么？",
+          "options": [
+            "认为同一意思只能有一种表达。",
+            "作者独立判断和修改的能力。",
+            "作者依赖他人代写的习惯。",
+            "不说明原意就接受任何改动。"
+          ],
+          "answer": 1,
+          "explanation": "Hỏi ý định rồi đưa hướng sửa giúp tác giả học tự quyết, không chỉ có bản viết thay。"
+        },
+        {
+          "passage": "一个社区为减少塑料使用，推出可重复借用的餐盒。调查发现，归还点太少使一些居民不愿参与。增加沿途归还点后，使用量才明显上升，说明便利条件影响行动。",
+          "prompt": "使用量上升的直接原因是什么？",
+          "options": [
+            "居民被禁止购买任何食品。",
+            "所有餐盒都改成一次性塑料。",
+            "归还餐盒变得更方便。",
+            "餐盒不再需要归还。"
+          ],
+          "answer": 2,
+          "explanation": "Điểm trả thuận đường giảm trở ngại thực tế, làm nhiều người tham gia hơn。"
+        },
+        {
+          "passage": "一家公司整理知识库时，把旧文档全部搬到新系统，却仍难查找。后来按常见问题建立入口，并标明更新时间和负责人，信息才真正容易找到并确认是否适用。",
+          "prompt": "第二次整理主要改进什么？",
+          "options": [
+            "仅仅增加文档总量。",
+            "删除所有文档的更新时间。",
+            "不再允许员工提出问题。",
+            "检索路径及信息时效、责任标识。"
+          ],
+          "answer": 3,
+          "explanation": "Di chuyển dữ liệu chưa đủ; đường truy cập theo câu hỏi và metadata hỗ trợ tìm, đánh giá tính hiện hành。"
+        },
+        {
+          "passage": "城市更新调查邀请居民参加，但最初安排在工作日下午，许多上班族无法到场。团队增加晚间和线上渠道后，收到了原先较少出现的意见，样本也更接近日常使用者。",
+          "prompt": "新增渠道带来了什么改善？",
+          "options": [
+            "降低参与障碍并获得更多样的意见。",
+            "让原有居民全部失去发言机会。",
+            "保证每条意见都完全相同。",
+            "证明最初所有意见都是错误的。"
+          ],
+          "answer": 0,
+          "explanation": "Giờ và kênh linh hoạt cho nhóm đi làm tham gia, giúp ý kiến đa dạng hơn。"
+        },
+        {
+          "passage": "一位园艺师提醒，植物叶片发黄可能与水分、光照或根部情况有关。不能看到同一表面现象就使用同一种处理方式，而应先了解种植条件并逐步排查。",
+          "prompt": "园艺师强调怎样解决问题？",
+          "options": [
+            "认为表面现象总对应唯一原因。",
+            "结合条件寻找不同可能原因。",
+            "看到黄叶就给所有植物加同量肥料。",
+            "不需观察就直接更换全部土壤。"
+          ],
+          "answer": 1,
+          "explanation": "Cùng triệu chứng có nhiều nguyên nhân, cần chẩn đoán theo điều kiện thay vì xử lý đồng loạt。"
+        },
+        {
+          "passage": "剧团排练时，一名演员提出节奏不自然。导演先让大家试演两种版本，再根据观众是否能理解人物动机作选择，而不是仅凭职位高低决定谁的意见正确。",
+          "prompt": "导演怎样处理不同意见？",
+          "options": [
+            "不允许演员再提出问题。",
+            "根据哪版台词更长决定质量。",
+            "通过试演比较对人物表达的效果。",
+            "直接认为职位最高者一定正确。"
+          ],
+          "answer": 2,
+          "explanation": "Thử hai phương án và xét mức rõ động cơ nhân vật cho cơ sở lựa chọn ngoài thẩm quyền cá nhân。"
+        },
+        {
+          "passage": "某课程把所有提示一开始就展示出来，学生做得很顺利，却难以独立完成。教师改成先给任务，遇到困难再逐级提供提示，使帮助与思考之间保持适当距离。",
+          "prompt": "逐级提示的目的是什么？",
+          "options": [
+            "让所有学生永远无法完成任务。",
+            "把每个答案立即放在题目旁边。",
+            "完全拒绝回应学生的困难。",
+            "在必要帮助下保留独立思考机会。"
+          ],
+          "answer": 3,
+          "explanation": "Gợi ý theo mức giữ cơ hội tự nghĩ, hỗ trợ khi cần mà không làm thay ngay từ đầu。"
+        },
+        {
+          "passage": "手工制品每件略有差异，商家以前把差异一概称为特色。后来他们区分合理的手工变化和影响使用的缺陷，并明确处理办法，让消费者更容易判断。",
+          "prompt": "商家的改进体现什么原则？",
+          "options": [
+            "区分正常差异与质量问题。",
+            "任何缺陷都不必负责。",
+            "手工产品必须完全一样才可出售。",
+            "顾客不能了解产品的适用条件。"
+          ],
+          "answer": 0,
+          "explanation": "Đặc trưng thủ công không đồng nghĩa bỏ qua lỗi công năng; cần chuẩn phân biệt và cách xử lý。"
+        },
+        {
+          "passage": "读者看到长篇报道中的一个故事，往往容易产生强烈印象。作者同时给出更广的调查资料，是为了让具体经历有背景，而不是让个别故事代替对整体情况的分析。",
+          "prompt": "调查资料在报道中起什么作用？",
+          "options": [
+            "使作者不必解释任何数据。",
+            "为个案提供更广的背景。",
+            "证明具体故事完全没有价值。",
+            "保证所有人经历都一样。"
+          ],
+          "answer": 1,
+          "explanation": "Dữ liệu diện rộng đặt chuyện cá nhân vào bối cảnh, ngăn lấy cá biệt thay toàn thể。"
+        },
+        {
+          "passage": "一家食品企业想减少损耗，先统计了各环节丢弃的原因。发现主要问题在运输温度后，他们优先改进冷藏，而没有把全部责任归给售货员，措施因此更有针对性。",
+          "prompt": "企业如何找到改进重点？",
+          "options": [
+            "没有调查就增加所有环节处罚。",
+            "认为运输条件不可能影响食品。",
+            "根据损耗记录定位主要原因。",
+            "只根据员工人数决定责任。"
+          ],
+          "answer": 2,
+          "explanation": "Thống kê nguyên nhân từng khâu cho thấy nhiệt độ vận chuyển mới là trọng điểm cần sửa。"
+        },
+        {
+          "passage": "艺术课让学生观看同一幅画并描述所见。不同答案并非都同样有依据，老师请学生指出画面中的细节来支持解释，同时接受有证据的多种理解。",
+          "prompt": "老师怎样处理不同解释？",
+          "options": [
+            "认为任何解释都不必提供依据。",
+            "只允许重复老师的原话。",
+            "用发言声音大小判断正确性。",
+            "要求依据画面细节，同时允许多种有据理解。"
+          ],
+          "answer": 3,
+          "explanation": "Đa cách hiểu có thể hợp lệ nhưng đều cần căn cứ từ chi tiết tác phẩm。"
+        },
+        {
+          "passage": "一些小组为了显得忙碌，安排了很多活动，却无法说明活动如何帮助目标。指导者让他们先写出希望产生的变化，再选择能够检验这种变化的任务，减少无关安排。",
+          "prompt": "指导者建议从什么开始？",
+          "options": [
+            "明确目标变化再选择相关任务。",
+            "先增加活动数量再寻找理由。",
+            "只比较谁的日程最满。",
+            "不设目标就认定所有活动有效。"
+          ],
+          "answer": 0,
+          "explanation": "Cần mục tiêu kết quả trước rồi chọn nhiệm vụ kiểm chứng, tránh bận mà không có tác dụng。"
+        },
+        {
+          "passage": "数字化保存让老资料更容易查看，但扫描文件仍可能缺页、模糊或排序错误。档案人员需要核对原件和电子版本，并记录处理过程，不能把完成扫描等同于完成保存。",
+          "prompt": "为什么扫描后仍需核对？",
+          "options": [
+            "扫描成功就保证每页内容准确。",
+            "电子版本也可能存在完整性和顺序问题。",
+            "所有扫描设备都无法生成图像。",
+            "纸质资料从来没有任何价值。"
+          ],
+          "answer": 1,
+          "explanation": "Số hóa xong chưa chứng minh đủ trang, rõ chữ và đúng thứ tự; cần đối chiếu và ghi quy trình。"
+        },
+        {
+          "passage": "公司讨论远程办公时，有人只比较通勤时间，有人只谈沟通困难。负责人要求分别列出任务类型、协作需要和个人条件，再决定哪些安排适合试行，而不寻求一条适用所有工作的规则。",
+          "prompt": "负责人主张怎样决策？",
+          "options": [
+            "完全不考虑协作需要。",
+            "把个人条件从讨论中全部排除。",
+            "结合任务和条件作具体安排。",
+            "根据一个因素规定所有岗位。"
+          ],
+          "answer": 2,
+          "explanation": "Tính phù hợp làm từ xa tùy công việc, phối hợp và hoàn cảnh, không có một quy tắc chung từ một yếu tố。"
+        },
+        {
+          "passage": "一个村庄发展民宿时，最初模仿热门城市的装饰。游客却更喜欢本地院落和日常饮食。经营者逐渐认识到，了解自身特点比简单复制流行风格更能形成吸引力。",
+          "prompt": "经营者获得什么认识？",
+          "options": [
+            "必须复制每一种流行装饰。",
+            "所有游客都希望住完全相同的房间。",
+            "当地饮食与住宿体验毫无关系。",
+            "本地真实特点可以成为吸引力。"
+          ],
+          "answer": 3,
+          "explanation": "Nét sân vườn, ẩm thực địa phương là giá trị riêng, không cần sao chép hoàn toàn xu hướng đô thị。"
+        },
+        {
+          "passage": "教师让学生先预测实验结果，再观察实际现象。预测错误时不立刻扣分，而是要求说明哪里与设想不同、下一步如何验证，使错误成为调整理解的起点。",
+          "prompt": "教师怎样使用错误预测？",
+          "options": [
+            "把它作为反思和进一步验证的机会。",
+            "证明学生不该参加实验。",
+            "要求学生隐藏所有不符结果。",
+            "认定预测错误使实验毫无意义。"
+          ],
+          "answer": 0,
+          "explanation": "Dự đoán sai dùng để xác định khác biệt và đặt bước kiểm chứng tiếp, không che kết quả。"
+        },
+        {
+          "passage": "居民反映新广场夏天太热，设计者原先准备增加喷泉。现场观察却显示，缺少遮阴才是多数人不愿停留的主要原因，因此方案先补充树木和遮阴设施。",
+          "prompt": "方案改变的依据是什么？",
+          "options": [
+            "树木能立即消除所有季节变化。",
+            "现场观察揭示了主要使用障碍。",
+            "喷泉的外形不够豪华。",
+            "所有居民都不需要公共空间。"
+          ],
+          "answer": 1,
+          "explanation": "Quan sát hiện trường nhận diện thiếu bóng râm, nên ưu tiên giải quyết nguyên nhân thay vì trang trí。"
+        },
+        {
+          "passage": "一名职员为了提高效率，把每天相似的工作写成清单。遇到特殊情况时，她仍会判断是否需要调整，而不是照单机械执行。清单帮助减少遗漏，却不能代替对情境的理解。",
+          "prompt": "文章如何看待清单？",
+          "options": [
+            "只要有特殊情况就应丢掉全部清单。",
+            "会使所有相似任务失去价值。",
+            "能减少遗漏，但仍需结合情境判断。",
+            "可以完全取代人的理解。"
+          ],
+          "answer": 2,
+          "explanation": "Checklist hỗ trợ nhớ bước, không thay thế phán đoán khi điều kiện khác thường。"
+        },
+        {
+          "passage": "纪录片团队拍摄传统技艺时，让手艺人自己说明关键步骤，并把不确定的历史说法标注为口述记忆。这样既保留当事人的声音，也让观众知道资料的性质。",
+          "prompt": "标注口述记忆有什么作用？",
+          "options": [
+            "证明所有回忆都不值得保存。",
+            "把没有证实的说法变成官方定论。",
+            "使观众无法听见手艺人的声音。",
+            "说明资料来源性质和确定程度。"
+          ],
+          "answer": 3,
+          "explanation": "Ghi nguồn lời kể giúp bảo tồn tiếng nói nhân chứng và phân biệt mức đã được kiểm chứng。"
+        },
+        {
+          "passage": "小企业推出新服务前，给十位目标顾客做了演示，得到积极评价。但经营者没有立刻大规模扩张，而是继续观察实际付费使用情况，因为喜欢概念未必等于愿意长期购买。",
+          "prompt": "经营者为何继续观察？",
+          "options": [
+            "口头认可不一定转化为持续购买。",
+            "积极评价证明服务完全没有需求。",
+            "十个人足以代表所有市场。",
+            "付费使用与服务需求毫无关系。"
+          ],
+          "answer": 0,
+          "explanation": "Khách khen ý tưởng chưa đồng nghĩa trả tiền lâu dài, cần quan sát hành vi thực。"
+        },
+        {
+          "passage": "一位学习者完成阶段课程后，发现阅读明显进步，听力仍较弱。她没有简单地延长全部学习时间，而是减少已熟悉题型的重复，把更多时间用于辨认语音和理解新材料。",
+          "prompt": "学习者怎样调整计划？",
+          "options": [
+            "取消对听力的任何练习。",
+            "根据各技能的差异重新分配时间。",
+            "把所有时间都用于已经熟悉的题型。",
+            "认为阅读进步说明听力也必然提高。"
+          ],
+          "answer": 1,
+          "explanation": "Kế hoạch dựa trên điểm mạnh/yếu thực tế, chuyển thời gian từ dạng đã vững sang nghe còn yếu。"
+        }
+      ],
+      "writing": [
+        {
+          "section": "Q71",
+          "minCharacters": 100,
+          "prompt": "Kể ít nhất 100 chữ Hán theo trình tự: một học viên chuẩn bị thuyết trình, nhận ra các ý chưa liên kết, xin bạn nghe thử, sửa bố cục theo góp ý, rồi thuyết trình rõ ràng hơn. Nêu phản ứng và kết quả.",
+          "adaptationNote": "Tình huống chữ thay cho gợi ý bằng tranh; luyện kể diễn biến theo trình tự.",
+          "explanation": "Tự đánh giá đủ tình tiết, thứ tự hợp lý, kết quả rõ, độ dài và ngữ pháp. Không chấm tự động."
+        },
+        {
+          "section": "Q72",
+          "minCharacters": 200,
+          "prompt": "Viết ít nhất 200 chữ Hán về cách cân bằng tiện lợi của công nghệ với nhu cầu của những người sử dụng khác nhau. Nêu quan điểm, ví dụ cụ thể, một khó khăn và giải pháp có thể thực hiện.",
+          "adaptationNote": "Chủ đề nghị luận ngắn do ứng dụng tự biên soạn để luyện lập luận và giải pháp.",
+          "explanation": "Tự đánh giá quan điểm, ví dụ và giải pháp có liên hệ; bố cục, từ nối, độ dài và tính chính xác. Không chấm tự động."
+        }
+      ]
+    }
+  ]
+}

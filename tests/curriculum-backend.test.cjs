@@ -111,6 +111,19 @@ test('lesson content rejects malformed, null, excessive or mistyped data without
   for (const value of invalid) assert.equal(gas.parseLessonContent_(value), null, 'invalid input should fall back to legacy content');
 });
 
+test('open paragraph writing accepts an empty model answer while guided exercises still require one', () => {
+  const gas = backend();
+  const essay = { prompt: 'Tự đánh giá đoạn văn: Viết 100 chữ Hán về một lần thay đổi kế hoạch.', answer: '', pinyin: '', explanation: 'Tự đối chiếu nội dung và mạch lạc; không chấm tự động.' };
+  const lesson = { ...content, exercises: [content.exercises[0], essay] };
+  assert.deepEqual(plain(gas.parseLessonContent_(JSON.stringify(lesson))), lesson);
+  for (const invalid of [
+    { ...essay, prompt: 'Dịch: Tôi là học sinh.' },
+    { ...essay, answer: null },
+    { ...essay, answer: undefined },
+    { ...essay, prompt: 'Tự đánh giá đoạn văn' }
+  ]) assert.equal(gas.parseLessonContent_(JSON.stringify({ ...content, exercises: [invalid] })), null);
+});
+
 test('migrating a seven-column curriculum appends content without changing existing cells', () => {
   const original = [legacyHeaders, ['old', '1', 'Một', 'Bài hiện có', 'Giữ nguyên', '我|wǒ|Tôi', 'Câu?|我|wǒ']];
   const sheet = sheetFixture(original);

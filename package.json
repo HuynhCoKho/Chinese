@@ -8,7 +8,11 @@
     "check:public": "node scripts/check-public.cjs",
     "export:hsk2": "node scripts/export-hsk2.cjs",
     "export:hsk3": "node scripts/export-hsk3.cjs",
-    "export:hsk4": "node scripts/export-hsk4.cjs"
+    "export:hsk4": "node scripts/export-hsk4.cjs",
+    "build:hsk5": "node scripts/build-hsk5.cjs",
+    "export:hsk5": "node scripts/export-hsk5.cjs"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  }
 }
