@@ -6,6 +6,7 @@
   'use strict';
   const list=value=>Array.isArray(value)?value:[];
   const text=value=>String(value==null?'':value).trim();
+  const writingFormat=exercise=>/chọn bộ phận chữ/u.test(text(exercise&&exercise.prompt))?'components':/điền đúng một chữ Hán/u.test(text(exercise&&exercise.prompt))?'hanzi':'';
   function normalizeAnswer(value){return text(value).normalize('NFKC').replace(/[\p{P}\p{Z}\s]/gu,'').toLowerCase()}
   function acceptsAnswer(value,exercise){
     const answer=normalizeAnswer(value);
@@ -14,7 +15,8 @@
   function exercisesFor(lesson){
     if(!lesson)return [];
     const authored=list(lesson.content&&lesson.content.exercises).filter(x=>x&&text(x.prompt)&&text(x.answer));
-    if(authored.length)return authored;
+    // These writing formats store multiple-choice distractors in alternatives.
+    if(authored.length)return authored.map(x=>writingFormat(x)?{...x,alternatives:[]}:x);
     if(lesson.practice&&text(lesson.practice.prompt))return [lesson.practice];
     return list(lesson.vocab).filter(v=>v&&text(v[0])&&text(v[2])).map(v=>({prompt:'Viết chữ Hán cho từ: “'+v[2]+'”.',answer:v[0],pinyin:v[1],explanation:v[0]+' nghĩa là '+v[2]+'.'}));
   }
@@ -36,7 +38,9 @@
     const seen=new Set();
     return raw.filter(v=>{
       if(!v||!text(v.word)||!text(v.meaning))return false;
-      const key=normalizeAnswer(v.word);if(!key||seen.has(key))return false;
+      const word=normalizeAnswer(v.word);
+      const key=options.source==='notebook'?word:JSON.stringify([word,text(v.pinyin).normalize('NFC'),text(v.meaning).normalize('NFC')]);
+      if(!word||seen.has(key))return false;
       seen.add(key);return true;
     }).map(v=>({word:text(v.word),pinyin:text(v.pinyin),meaning:text(v.meaning),example:text(v.example),exampleMeaning:text(v.exampleMeaning)}));
   }
@@ -74,6 +78,18 @@
     const extra=sections.listening.slice(10).concat(sections.reading.slice(10));
     return selected.concat(extra.slice(0,20-selected.length));
   }
+  function writingQuestion(exercise,index){
+    const format=writingFormat(exercise);
+    if(!format||!text(exercise.answer))return null;
+    if(format==='hanzi'){
+      if(!/^\p{Script=Han}$/u.test(text(exercise.answer)))return null;
+      return {kind:'writing',input:'hanzi',prompt:text(exercise.prompt),answer:text(exercise.answer),options:[],explanation:text(exercise.explanation)};
+    }
+    const options=[...new Set(list(exercise.alternatives).map(text).filter(Boolean))];
+    if(!options.includes(text(exercise.answer)))options.push(text(exercise.answer));
+    const question=cleanQuestion({kind:'reading',prompt:exercise.prompt,options,answer:options.indexOf(text(exercise.answer)),explanation:exercise.explanation},index);
+    return question?{...question,kind:'writing'}:null;
+  }
   function buildQuiz(options){
     const curriculum=list(options.curriculum),source=options.source||'lesson';
     let day=Number(options.day),lessons=[];
@@ -84,19 +100,25 @@
     }else if(source==='cumulative')lessons=scopedLessons(options);
     else lessons=curriculum.filter(c=>Number(c.day)===day);
     let questions=source==='cumulative'?cumulativeQuestions(lessons):lessons.flatMap(c=>list(c.content&&c.content.quiz)).map(cleanQuestion).filter(Boolean);
+    const timedMock=text(options.courseId)==='hsk2-60'&&source!=='cumulative'&&lessons.length===1&&lessons[0].content&&lessons[0].content.kind==='mock';
+    if(timedMock)questions=questions.concat(list(lessons[0].content.exercises).map(writingQuestion).filter(Boolean));
     if(source!=='mock'&&!questions.length)questions=vocabQuiz(wordsFor({...options,source:source==='lesson'?'lesson':'learned'}));
-    return {courseId:text(options.courseId),day,source,questions};
+    return {courseId:text(options.courseId),day,source,questions,...(timedMock?{timeLimitSeconds:55*60}:{})};
   }
   function gradeQuiz(questions,answers){
     const qs=list(questions),as=list(answers);
     const sections={listening:{correct:0,total:0},reading:{correct:0,total:0}};
-    let correct=0,answered=0;
+    let correct=0,answered=0;const results=[];
     qs.forEach((q,i)=>{
-      const section=sections[q.kind==='listening'?'listening':'reading'];section.total++;
+      const kind=q.kind==='writing'?'writing':q.kind==='listening'?'listening':'reading';
+      const section=sections[kind]||(sections[kind]={correct:0,total:0});section.total++;
       const a=as[i];
-      if(Number.isInteger(a)&&a>=0&&a<list(q.options).length){answered++;if(a===q.answer){correct++;section.correct++}}
+      const valid=q.input==='hanzi'?typeof a==='string'&&/^\p{Script=Han}$/u.test(text(a).normalize('NFKC')):Number.isInteger(a)&&a>=0&&a<list(q.options).length;
+      const right=valid&&(q.input==='hanzi'?normalizeAnswer(a)===normalizeAnswer(q.answer):a===q.answer);
+      results.push(right);
+      if(valid)answered++;if(right){correct++;section.correct++}
     });
-    return {complete:qs.length>0&&answered===qs.length,answered,correct,total:qs.length,score:qs.length?Math.round(correct/qs.length*100):0,sections};
+    return {complete:qs.length>0&&answered===qs.length,answered,correct,total:qs.length,score:qs.length?Math.round(correct/qs.length*100):0,sections,results};
   }
   return {normalizeAnswer,acceptsAnswer,exercisesFor,scopedLessons,wordsFor,buildQuiz,gradeQuiz};
 });

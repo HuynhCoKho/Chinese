@@ -9,6 +9,9 @@ const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8').replace(/\r\
 const application = html.match(/<script>([\s\S]*?)<\/script>/)[1];
 function harness(){
   const elements=new Map(), calls=[],selected=new Map();
+  let clock=0,intervalId=0;
+  const intervals=new Map();
+  class ClockDate extends Date { static now(){return clock} }
   function element(id){
     if(!elements.has(id)){
       const classes=new Set();
@@ -21,9 +24,9 @@ function harness(){
   let success,failure;
   const run=new Proxy({withSuccessHandler(fn){success=fn;return run},withFailureHandler(fn){failure=fn;return run}},{get(target,key){if(key in target)return target[key];return (...args)=>{calls.push({method:key,args,success,failure})}}});
   const window={ChineseLearning:L,matchMedia:()=>({matches:false}),addEventListener(){},scrollTo(){}};
-  const context=vm.createContext({window,document,google:{script:{run}},console,setTimeout:()=>1,clearTimeout(){},localStorage:{getItem(){return ''},setItem(){},removeItem(){}},encodeURIComponent,decodeURIComponent});
+  const context=vm.createContext({window,document,google:{script:{run}},console,Date:ClockDate,setInterval(fn){intervals.set(++intervalId,fn);return intervalId},clearInterval(id){intervals.delete(id)},setTimeout:()=>1,clearTimeout(){},localStorage:{getItem(){return ''},setItem(){},removeItem(){}},encodeURIComponent,decodeURIComponent});
   vm.runInContext(application,context);
-  return {context,element,calls,selected,eval:code=>vm.runInContext(code,context),setData:data=>{context.fixture=data;vm.runInContext('DATA=fixture;learningCourseId=DATA.courseId;TOKEN="test-session";',context)}};
+  return {context,element,calls,selected,tick:ms=>{clock+=ms;for(const fn of [...intervals.values()])fn()},eval:code=>vm.runInContext(code,context),setData:data=>{context.fixture=data;vm.runInContext('DATA=fixture;learningCourseId=DATA.courseId;TOKEN="test-session";',context)}};
 }
 function data(){return {username:'test',profile:{},courses:[{id:'hsk1',name:'HSK 1',description:'Luyện cơ bản',total:2,done:1}],courseId:'hsk1',totalDays:2,progress:[{day:1,status:'completed',title:'Một'}],vocabulary:[],reviews:[],quizzes:[],history:[],curriculum:[{day:1,title:'Một',week:'Cơ bản',objective:'Chào hỏi',vocab:[['我','wǒ','tôi'],['你','nǐ','bạn'],['他','tā','anh ấy']],content:{minutes:60,tasks:['10 phút nghe'],grammar:[{pattern:'我是…',explanation:'Giới thiệu',example:'我是学生。',pinyin:'Wǒ shì xuésheng.',meaning:'Tôi là học sinh.'}],dialogue:[{zh:'你好。',py:'Nǐ hǎo.',vi:'Xin chào.'}],exercises:[{prompt:'Giới thiệu',answer:'我是学生。',explanation:'是 nối chủ ngữ với danh từ.'}],quiz:[{kind:'listening',prompt:'Nghe và chọn',audio:'我是学生',options:['Tôi là học sinh','Bạn là bác sĩ'],answer:0,explanation:'是 là là.'},{kind:'reading',prompt:'我 nghĩa là gì?',options:['tôi','bạn'],answer:0,explanation:'我 chỉ người nói.'}]}},{day:2,title:'Hai',objective:'Số',vocab:[['一','yī','một'],['二','èr','hai']]}]}}
 
@@ -129,4 +132,47 @@ test('a progress refresh does not replace a quiz attempt while its captured resu
   const captured=h.eval('quizState');
   h.eval('loadData()');const updated=data();updated.progress=[{day:1,status:'completed',title:'Một'}];h.calls[1].success(updated);
   assert.equal(h.eval('quizState'),captured);assert.equal(h.eval('quizState.saving'),true);assert.equal(h.calls[0].args[1].day,1);
+});
+
+function hsk2Data(){
+  const course=require('../data/hsk2-60.json');
+  return {...data(),courses:[{id:'hsk2-60',name:'HSK2',total:60,done:0}],courseId:'hsk2-60',totalDays:60,progress:[],curriculum:course.lessons};
+}
+test('HSK2 renders sixty questions, collects written characters and saves writing scores',()=>{
+  const h=harness();h.setData(hsk2Data());h.eval('currentDay=58;renderQuiz();startQuiz()');
+  assert.match(h.element('quizScope').textContent,/60 câu \(25 nghe, 25 đọc, 10 viết\)/);
+  assert.equal((h.element('quizQuestions').innerHTML.match(/type="text"/g)||[]).length,5);
+  assert.equal(h.element('quizTimer').textContent,'Còn lại 55:00');
+  const questions=h.eval('quizState.questions');
+  questions.forEach((q,i)=>{if(q.input==='hanzi')h.element('quizAnswer'+i).value=q.answer;else h.selected.set(i,q.answer)});
+  h.eval('submitQuiz()');
+  assert.equal(h.calls[0].args[1].score,100);
+  assert.match(h.calls[0].args[1].details,/60\/60; nghe 25\/25; đọc 25\/25; viết 10\/10/);
+  assert.match(h.element('quizResult').innerHTML,/Viết: 10\/10/);
+  h.tick(3300000);assert.equal(h.calls.length,1,'submitted timer must not save twice');
+});
+test('HSK2 deadline survives delayed callbacks, submits unanswered items once, and supports save retry',()=>{
+  const h=harness();h.setData(hsk2Data());h.eval('currentDay=60;renderQuiz();startQuiz()');
+  h.tick(3299000);assert.equal(h.element('quizTimer').textContent,'Còn lại 00:01');assert.equal(h.calls.length,0);
+  h.eval('renderQuiz()');h.tick(2000);
+  assert.equal(h.calls.length,1);assert.equal(h.calls[0].method,'saveQuizResult');
+  assert.match(h.calls[0].args[1].details,/0\/60; nghe 0\/25; đọc 0\/25; viết 0\/10/);
+  assert.match(h.element('quizResult').innerHTML,/Hết thời gian/);
+  assert.match(h.element('quizResult').innerHTML,/Chưa trả lời/);
+  h.calls[0].failure(new Error('offline'));h.eval('submitQuiz()');
+  assert.equal(h.calls.length,2);assert.equal(h.calls[1].args[1].score,0);
+  h.tick(5000);assert.equal(h.calls.length,2);
+});
+test('HSK2 reporting recognizes a completed sixty-question mock',()=>{
+  const h=harness(),d=hsk2Data();d.quizzes=[{day:58,score:90,total:100,details:'Đúng 54/60; nghe 24/25; đọc 22/25; viết 8/10; nguồn mock câu'}];
+  h.setData(d);h.eval('renderReport()');
+  assert.match(h.element('courseReadiness').innerHTML,/Đề mô phỏng gần nhất: 90\/100/);
+});
+test('a mock loaded outside the quiz view waits for an explicit start and refreshing does not restart it',()=>{
+  const h=harness();h.setData(hsk2Data());h.eval('currentDay=58;renderAll()');
+  assert.equal(h.element('quizSubmit').disabled,true);
+  h.tick(3600000);assert.equal(h.calls.length,0);assert.ok(!h.eval('quizState.deadline'));
+  h.eval('startQuiz()');h.tick(60000);h.eval('renderAll();startQuiz()');
+  assert.equal(h.element('quizTimer').textContent,'Còn lại 54:00');
+  h.eval('openLesson(1)');h.tick(3600000);assert.equal(h.calls.length,0,'changing lessons cancels the previous attempt');
 });

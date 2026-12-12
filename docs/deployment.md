@@ -29,7 +29,7 @@ Khi đợt phát hành bao gồm ứng dụng Apps Script gốc, tạo `Index.ht
 3. Chuẩn hóa xuống dòng của `assets/learning.js`, rồi chèn toàn bộ nội dung tệp ngay trước dòng `const Learning=window.ChineseLearning;` trong khối script ứng dụng. Giữ nguyên phần giao diện và logic còn lại.
 4. Cập nhật tệp `Index` trong trình soạn thảo Apps Script bằng bản vừa tạo. Áp dụng các thay đổi backend cần thiết và giữ nguyên cấu hình riêng đang vận hành.
 
-Tạo một phiên bản Apps Script mới, rồi cập nhật cả deployment ứng dụng gốc và deployment cầu nối hiện có sang phiên bản đó. Hai deployment vẫn giữ ID và URL riêng. Sau phát hành, kiểm tra cả hai giao diện đọc được hai khóa và cùng dữ liệu; chỉ thực hiện kiểm tra ghi bằng tài khoản và thao tác được phép.
+Tạo một phiên bản Apps Script mới, rồi cập nhật cả deployment ứng dụng gốc và deployment cầu nối hiện có sang phiên bản đó. Hai deployment vẫn giữ ID và URL riêng. Sau phát hành, kiểm tra cả hai giao diện đọc được các khóa và cùng dữ liệu; chỉ thực hiện kiểm tra ghi bằng tài khoản và thao tác được phép.
 
 ### Thêm nội dung HSK1
 
@@ -40,6 +40,24 @@ Tạo một phiên bản Apps Script mới, rồi cập nhật cả deployment �
 Trước khi nhập dữ liệu, lưu bản sao các tab `Courses` và `Curriculum`; ghi nhận tiêu đề, mã khóa và số bài của từng khóa từ dữ liệu mới nhất. Thêm `hsk1-30` vào hàng trống mới của `Courses`, không thay hàng khóa đang có. Chỉ nối những cặp mã khóa/ngày chưa tồn tại vào cuối `Curriculum`; nếu đã có thì đối chiếu nội dung trước khi quyết định cập nhật.
 
 Sau khi nhập, `Courses` phải còn cả `nen-tang-30` và `hsk1-30`, mỗi mã đúng một hàng; `Curriculum` phải có đủ ngày 1–30 cho từng mã, tổng cộng 60 bài của hai khóa. Đối chiếu lại trạng thái bật/tắt và thông tin khóa nền tảng với bản sao trước nhập, không chỉ đếm số bài. Sau đó phát hành backend đọc cột H; nếu cập nhật cả hai giao diện, dùng quy trình đồng thời ở trên, còn phát hành riêng Pages thì chỉ chuyển deployment cầu nối.
+
+### Thêm nội dung HSK2
+
+`data/hsk2-60.json` là nguồn nội dung khóa HSK2 trong 60 ngày. Chạy `npm run export:hsk2` để tạo `Courses-HSK2-row.tsv`, `Curriculum-HSK2-rows.tsv`, `Curriculum-HSK2.tsv`, `HSK2-60-ngay.json` và `Lo-trinh-HSK2-60-ngay.md` trong thư mục xuất mặc định. Có thể truyền thư mục thử riêng: `node scripts/export-hsk2.cjs <thư-mục-xuất>`. Bảng `Curriculum-HSK2.tsv` có hàng tiêu đề; tệp `Curriculum-HSK2-rows.tsv` chỉ chứa các hàng dữ liệu để nối vào bảng hiện tại.
+
+Trước khi chỉnh Sheet:
+
+1. Trong giao diện Google Sheets, mở lần lượt tab `Courses` và `Curriculum`, rồi tải đúng tab hoặc sao chép vùng dữ liệu của tab đó thành TSV qua clipboard. Lưu đúng hai bản này vào thư mục backup ngày, ví dụ `E:\Backup\[yyyyMMdd]\Chinese\HSK2-60`. Xác nhận hàng tiêu đề của từng bản sao vì chức năng xuất CSV tự động có thể lấy nhầm tab. Không tải hoặc sao chép các tab người học không liên quan.
+2. Ghi vào manifest tên tab, thời điểm xuất, số dòng, tên tệp và SHA-256. Mở lại hai tệp backup, đối chiếu số dòng và hash rồi mới tiếp tục. Ghi nhận riêng các mã khóa, trạng thái hoạt động và số dòng hiện có; không đưa mã nhận dạng bảng vào manifest hoặc repository.
+3. Kiểm tra hàng tiêu đề mới nhất trước khi nhập. `Courses` cần đúng thứ tự `courseId`, `name`, `description`, `active`; `Curriculum` cần đúng thứ tự `courseId`, `day`, `week`, `title`, `objective`, `vocab`, `practice`, `content`. Dừng để rà soát nếu tiêu đề khác, thiếu hoặc đổi vị trí.
+4. So sánh mã `hsk2-60` và các ngày 1–60 với dữ liệu hiện có. Chỉ nối các hàng còn thiếu. Nếu mã khóa/ngày đã có, so sánh cả hàng trước khi quyết định cập nhật; không ghi đè hoặc sắp xếp lại các hàng đang có. Dùng hàng duy nhất trong `Courses-HSK2-row.tsv` và 60 hàng trong `Curriculum-HSK2-rows.tsv`.
+5. Sau khi nhập, đọc lại hai tab và xác nhận `hsk2-60` có đúng một hàng đang bật, `Curriculum` có đúng 60 ngày duy nhất từ 1 đến 60, mỗi hàng có đủ tám cột và dữ liệu `content` không bị cắt. Đối chiếu nội dung đã nhập với tệp TSV xuất.
+
+Khóa HSK2 nối tiếp HSK1 với 200 mục từ mới, đưa tổng danh mục lên 500 mục từ. Bài thi HSK2 theo trang chính thức có 25 câu nghe, 25 câu đọc, 10 câu viết và thời gian tổng cộng 55 phút; bài trong ứng dụng chỉ là mô phỏng luyện tập. Giao diện HSK2 bổ sung phần viết và nút **Bắt đầu đề** chạy đồng hồ 55 phút, tự chấm khi hết giờ. Phát hành Pages và cập nhật `Index.html` cùng hai deployment hiện có theo quy trình phía trên; không cần đổi schema hoặc cấu hình backend. Xem [lộ trình HSK2](hsk2-60.md) để biết lịch học và nguồn.
+
+Luồng backend hiện tại đọc danh sách khóa và giáo trình theo `courseId`, không cần đổi `Code.gs` để đọc thêm 60 bài. Thay đổi giao diện `Index.html` vẫn cần phát hành để có đủ phần viết và đồng hồ. Kiểm tra trên bản Pages/Apps Script đang dùng: khóa xuất hiện, mở được bài thường và đề mô phỏng, tiến độ tiếp tục gắn đúng khóa.
+
+Nếu cần ẩn khóa để hoàn tác dữ liệu, tắt trạng thái `active` của riêng `hsk2-60`, giữ lại lịch sử tiến độ của học viên; không xóa hoặc thay dữ liệu các khóa khác.
 
 ## Frontend Pages
 

@@ -8,6 +8,8 @@ Khóa **HSK1 trong 30 ngày** bổ sung lộ trình theo danh sách 300 từ c�
 
 Giáo trình nằm trong `data/hsk1-30.json`; danh sách tham chiếu 300 từ và nguồn công khai nằm trong `data/hsk1-reference.json`. Xem [thiết kế và cách cập nhật Sheet](docs/hsk1-30.md). Dùng `node scripts/export-hsk1.cjs` để tạo bảng TSV có thể dán vào hai tab `Courses` và `Curriculum` cùng bản JSON bàn giao trong thư mục xuất.
 
+Khóa **HSK2 trong 60 ngày** nối tiếp HSK1, giới thiệu 200 mục từ cấp 2 và dùng các bài luyện theo cấu trúc HSK 3.0. Hai đề cuối khóa có 25 câu nghe, 25 câu đọc, 10 câu viết và đồng hồ 55 phút bắt đầu bằng nút **Bắt đầu đề**; hết giờ tự chấm, câu bỏ trống tính sai. Nội dung trong ứng dụng là để học tập, không cấp chứng chỉ hoặc bảo đảm kết quả thi. Xem [lộ trình và nguồn HSK2](docs/hsk2-60.md), rồi chạy `npm run export:hsk2` để tạo các tệp bàn giao. Đợt bổ sung này cần phát hành giao diện Pages và `Index.html` Apps Script để hỗ trợ phần viết và đồng hồ; backend đọc Sheet giữ schema hiện có.
+
 Riêng thanh đầu trang Pages được thu gọn theo yêu cầu: ô chọn khóa học, tên người dùng và nút Đăng xuất luôn nằm trên cùng một hàng. Ô chọn khóa học tự co lại và tên dài được rút gọn khi màn hình hẹp.
 
 ## Dữ liệu dùng chung
