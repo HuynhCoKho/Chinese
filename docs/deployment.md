@@ -33,6 +33,8 @@ Cầu nối chỉ cho phép: `register`, `login`, `getBootstrapData`, `setCurren
 
 ### Cập nhật đồng thời hai giao diện
 
+Tab **Bộ thủ** nằm trong `index.html`, gồm nút điều hướng và iframe trỏ đến trang tra cứu đã có. Iframe chỉ nhận URL khi mở tab lần đầu, không gửi token hay dữ liệu học viên qua cầu nối. Khi đổi tab này, áp dụng quy trình đồng bộ dưới đây để Pages và Apps Script cùng hiển thị.
+
 Khi đợt phát hành bao gồm ứng dụng Apps Script gốc, tạo `Index.html` độc lập từ `index.html` theo các bước sau:
 
 1. Chuẩn hóa xuống dòng CRLF/CR thành LF.

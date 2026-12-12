@@ -4,6 +4,8 @@
 
 Gồm tài khoản học viên, chọn khóa học, giáo trình từng ngày, bài tập, sổ tay từ vựng, flashcard, luyện hội thoại, kiểm tra, hồ sơ và báo cáo tiến độ. Giao diện, nội dung hiển thị và logic học tập được chuyển từ ứng dụng Apps Script hiện có.
 
+Tab **Bộ thủ** nhúng nguyên trang tra cứu 214 bộ thủ của Huỳnh Cỏ Khô. Trang chỉ tải khi chọn tab lần đầu và giữ trạng thái khi chuyển sang mục khác; có nút **Mở trang riêng** để xem trong tab mới. Nội dung phụ thuộc trang Apps Script được nhúng, dùng chung trên Pages và giao diện Apps Script gốc.
+
 Khóa **HSK1 trong 30 ngày** bổ sung lộ trình theo danh sách 300 từ của đề cương HSK 3.0 đang áp dụng: 24 ngày học theo chủ đề, 4 ngày ôn và 2 bài luyện tổng hợp 40 câu nghe–đọc. Mỗi ngày có ngữ pháp, hội thoại, bài tập, thời lượng và lịch ôn. Đây là nội dung luyện tập, không phải đề thi hoặc chứng chỉ.
 
 Giáo trình nằm trong `data/hsk1-30.json`; danh sách tham chiếu 300 từ và nguồn công khai nằm trong `data/hsk1-reference.json`. Xem [thiết kế và cách cập nhật Sheet](docs/hsk1-30.md). Dùng `node scripts/export-hsk1.cjs` để tạo bảng TSV có thể dán vào hai tab `Courses` và `Curriculum` cùng bản JSON bàn giao trong thư mục xuất.
