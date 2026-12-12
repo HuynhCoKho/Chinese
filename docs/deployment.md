@@ -35,6 +35,8 @@ Cầu nối chỉ cho phép: `register`, `login`, `getBootstrapData`, `setCurren
 
 Tab **Bộ thủ** nằm trong `index.html`, gồm nút điều hướng và iframe trỏ đến trang tra cứu đã có. Iframe chỉ nhận URL khi mở tab lần đầu, không gửi token hay dữ liệu học viên qua cầu nối. Khi đổi tab này, áp dụng quy trình đồng bộ dưới đây để Pages và Apps Script cùng hiển thị.
 
+Địa chỉ anh cung cấp mở CK Station, bên trong nhúng ứng dụng 214 Bộ Thủ. CK Station từ chối được nhúng trên Pages; vì vậy iframe dùng địa chỉ ứng dụng Bộ Thủ đang hiển thị bên trong CK Station, còn nút **Mở trang riêng** giữ địa chỉ CK Station gốc. Không sao chép lại nội dung hay sửa ứng dụng nguồn.
+
 Khi đợt phát hành bao gồm ứng dụng Apps Script gốc, tạo `Index.html` độc lập từ `index.html` theo các bước sau:
 
 1. Chuẩn hóa xuống dòng CRLF/CR thành LF.
