@@ -1,0 +1,4008 @@
+{
+  "standard": "HSK 3.0 Level 3 (2025-11; effective 2026-07)",
+  "source": "https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf",
+  "sourcePage": "Trang in 89–101 (PDF trang 92–104); serial 501–1000",
+  "meaningNote": "Bản dịch tiếng Việt ngắn để học; PDF gốc cung cấp chữ Hán, pinyin và từ loại. sourceHanzi giữ chỉ số phân biệt mục đồng tự trong PDF; hanzi là cách viết dùng trong bài học. sourcePartOfSpeech giữ nguyên ký hiệu từ loại của PDF, kể cả từ loại dành cho cấp cao hơn đặt trong ngoặc; trường rỗng là mục không ghi từ loại.",
+  "vocabulary": [
+    {
+      "serial": 501,
+      "hanzi": "阿姨",
+      "sourceHanzi": "阿姨",
+      "pinyin": "āyí",
+      "sourcePartOfSpeech": "名",
+      "meaning": "dì; cô (cách gọi phụ nữ lớn tuổi hơn)"
+    },
+    {
+      "serial": 502,
+      "hanzi": "矮",
+      "sourceHanzi": "矮",
+      "pinyin": "ǎi",
+      "sourcePartOfSpeech": "形",
+      "meaning": "thấp; lùn"
+    },
+    {
+      "serial": 503,
+      "hanzi": "爱人",
+      "sourceHanzi": "爱人",
+      "pinyin": "àiren",
+      "sourcePartOfSpeech": "名",
+      "meaning": "vợ hoặc chồng; người bạn đời"
+    },
+    {
+      "serial": 504,
+      "hanzi": "安静",
+      "sourceHanzi": "安静",
+      "pinyin": "ānjìng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "yên tĩnh"
+    },
+    {
+      "serial": 505,
+      "hanzi": "安全",
+      "sourceHanzi": "安全",
+      "pinyin": "ānquán",
+      "sourcePartOfSpeech": "形",
+      "meaning": "an toàn"
+    },
+    {
+      "serial": 506,
+      "hanzi": "把",
+      "sourceHanzi": "把",
+      "pinyin": "bǎ",
+      "sourcePartOfSpeech": "量、介",
+      "meaning": "lượng từ chỉ vật có cán hoặc tay cầm; đưa tân ngữ lên trước động từ"
+    },
+    {
+      "serial": 507,
+      "hanzi": "班级",
+      "sourceHanzi": "班级",
+      "pinyin": "bānjí",
+      "sourcePartOfSpeech": "名",
+      "meaning": "lớp học"
+    },
+    {
+      "serial": 508,
+      "hanzi": "搬",
+      "sourceHanzi": "搬",
+      "pinyin": "bān",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chuyển; dọn; khuân"
+    },
+    {
+      "serial": 509,
+      "hanzi": "搬家",
+      "sourceHanzi": "搬家",
+      "pinyin": "bānjiā",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chuyển nhà"
+    },
+    {
+      "serial": 510,
+      "hanzi": "办",
+      "sourceHanzi": "办",
+      "pinyin": "bàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "làm; xử lý; tổ chức"
+    },
+    {
+      "serial": 511,
+      "hanzi": "办法",
+      "sourceHanzi": "办法",
+      "pinyin": "bànfǎ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cách; biện pháp"
+    },
+    {
+      "serial": 512,
+      "hanzi": "办公室",
+      "sourceHanzi": "办公室",
+      "pinyin": "bàngōngshì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "văn phòng"
+    },
+    {
+      "serial": 513,
+      "hanzi": "半天",
+      "sourceHanzi": "半天",
+      "pinyin": "bàntiān",
+      "sourcePartOfSpeech": "数量",
+      "meaning": "nửa ngày; một lúc lâu"
+    },
+    {
+      "serial": 514,
+      "hanzi": "帮助",
+      "sourceHanzi": "帮助",
+      "pinyin": "bāngzhù",
+      "sourcePartOfSpeech": "动",
+      "meaning": "giúp đỡ"
+    },
+    {
+      "serial": 515,
+      "hanzi": "饱",
+      "sourceHanzi": "饱",
+      "pinyin": "bǎo",
+      "sourcePartOfSpeech": "形",
+      "meaning": "no"
+    },
+    {
+      "serial": 516,
+      "hanzi": "报纸",
+      "sourceHanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "báo; tờ báo"
+    },
+    {
+      "serial": 517,
+      "hanzi": "北",
+      "sourceHanzi": "北",
+      "pinyin": "běi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phía bắc"
+    },
+    {
+      "serial": 518,
+      "hanzi": "北方",
+      "sourceHanzi": "北方",
+      "pinyin": "běifāng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "miền bắc"
+    },
+    {
+      "serial": 519,
+      "hanzi": "被",
+      "sourceHanzi": "被",
+      "pinyin": "bèi",
+      "sourcePartOfSpeech": "介",
+      "meaning": "bị; được (dẫn tác nhân trong câu bị động)"
+    },
+    {
+      "serial": 520,
+      "hanzi": "比较",
+      "sourceHanzi": "比较",
+      "pinyin": "bǐjiào",
+      "sourcePartOfSpeech": "动、介、副",
+      "meaning": "so sánh; khá; tương đối"
+    },
+    {
+      "serial": 521,
+      "hanzi": "比如",
+      "sourceHanzi": "比如",
+      "pinyin": "bǐrú",
+      "sourcePartOfSpeech": "动",
+      "meaning": "ví dụ; chẳng hạn"
+    },
+    {
+      "serial": 522,
+      "hanzi": "比赛",
+      "sourceHanzi": "比赛",
+      "pinyin": "bǐsài",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "thi đấu; cuộc thi"
+    },
+    {
+      "serial": 523,
+      "hanzi": "笔记",
+      "sourceHanzi": "笔记",
+      "pinyin": "bǐjì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ghi chép; bản ghi chép"
+    },
+    {
+      "serial": 524,
+      "hanzi": "笔记本",
+      "sourceHanzi": "笔记本",
+      "pinyin": "bǐjìběn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "sổ ghi chép; máy tính xách tay"
+    },
+    {
+      "serial": 525,
+      "hanzi": "必须",
+      "sourceHanzi": "必须",
+      "pinyin": "bìxū",
+      "sourcePartOfSpeech": "副",
+      "meaning": "nhất định phải; bắt buộc"
+    },
+    {
+      "serial": 526,
+      "hanzi": "变",
+      "sourceHanzi": "变",
+      "pinyin": "biàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "thay đổi; biến đổi"
+    },
+    {
+      "serial": 527,
+      "hanzi": "变成",
+      "sourceHanzi": "变成",
+      "pinyin": "biànchéng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "biến thành; trở thành"
+    },
+    {
+      "serial": 528,
+      "hanzi": "变化",
+      "sourceHanzi": "变化",
+      "pinyin": "biànhuà",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "thay đổi; sự biến đổi"
+    },
+    {
+      "serial": 529,
+      "hanzi": "遍",
+      "sourceHanzi": "遍",
+      "pinyin": "biàn",
+      "sourcePartOfSpeech": "量",
+      "meaning": "lần; lượt (làm trọn một quá trình)"
+    },
+    {
+      "serial": 530,
+      "hanzi": "表演",
+      "sourceHanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "biểu diễn"
+    },
+    {
+      "serial": 531,
+      "hanzi": "别的",
+      "sourceHanzi": "别的",
+      "pinyin": "biéde",
+      "sourcePartOfSpeech": "代",
+      "meaning": "cái khác; khác"
+    },
+    {
+      "serial": 532,
+      "hanzi": "别人",
+      "sourceHanzi": "别人",
+      "pinyin": "biérén",
+      "sourcePartOfSpeech": "代",
+      "meaning": "người khác"
+    },
+    {
+      "serial": 533,
+      "hanzi": "宾馆",
+      "sourceHanzi": "宾馆",
+      "pinyin": "bīnguǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "khách sạn"
+    },
+    {
+      "serial": 534,
+      "hanzi": "冰",
+      "sourceHanzi": "冰",
+      "pinyin": "bīng",
+      "sourcePartOfSpeech": "名、（动）",
+      "meaning": "nước đá; băng"
+    },
+    {
+      "serial": 535,
+      "hanzi": "冰激凌",
+      "sourceHanzi": "冰激凌",
+      "pinyin": "bīngjīlíng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "kem"
+    },
+    {
+      "serial": 536,
+      "hanzi": "冰箱",
+      "sourceHanzi": "冰箱",
+      "pinyin": "bīngxiāng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "tủ lạnh"
+    },
+    {
+      "serial": 537,
+      "hanzi": "病人",
+      "sourceHanzi": "病人",
+      "pinyin": "bìngrén",
+      "sourcePartOfSpeech": "名",
+      "meaning": "người bệnh; bệnh nhân"
+    },
+    {
+      "serial": 538,
+      "hanzi": "不但",
+      "sourceHanzi": "不但",
+      "pinyin": "búdàn",
+      "sourcePartOfSpeech": "连",
+      "meaning": "không những"
+    },
+    {
+      "serial": 539,
+      "hanzi": "不见",
+      "sourceHanzi": "不见",
+      "pinyin": "bújiàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "không gặp; mất; không thấy"
+    },
+    {
+      "serial": 540,
+      "hanzi": "不久",
+      "sourceHanzi": "不久",
+      "pinyin": "bùjiǔ",
+      "sourcePartOfSpeech": "形",
+      "meaning": "không lâu; chẳng bao lâu"
+    },
+    {
+      "serial": 541,
+      "hanzi": "不同",
+      "sourceHanzi": "不同",
+      "pinyin": "bù tóng",
+      "sourcePartOfSpeech": "",
+      "meaning": "khác; không giống"
+    },
+    {
+      "serial": 542,
+      "hanzi": "不行",
+      "sourceHanzi": "不行",
+      "pinyin": "bùxíng",
+      "sourcePartOfSpeech": "动、形",
+      "meaning": "không được; không ổn"
+    },
+    {
+      "serial": 543,
+      "hanzi": "不用",
+      "sourceHanzi": "不用",
+      "pinyin": "búyòng",
+      "sourcePartOfSpeech": "副",
+      "meaning": "không cần"
+    },
+    {
+      "serial": 544,
+      "hanzi": "才",
+      "sourceHanzi": "才1",
+      "pinyin": "cái",
+      "sourcePartOfSpeech": "副",
+      "meaning": "mới; mãi mới; chỉ (nhấn mạnh số lượng ít)"
+    },
+    {
+      "serial": 545,
+      "hanzi": "菜单",
+      "sourceHanzi": "菜单",
+      "pinyin": "càidān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thực đơn"
+    },
+    {
+      "serial": 546,
+      "hanzi": "参加",
+      "sourceHanzi": "参加",
+      "pinyin": "cānjiā",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tham gia"
+    },
+    {
+      "serial": 547,
+      "hanzi": "草",
+      "sourceHanzi": "草",
+      "pinyin": "cǎo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cỏ"
+    },
+    {
+      "serial": 548,
+      "hanzi": "草地",
+      "sourceHanzi": "草地",
+      "pinyin": "cǎodì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bãi cỏ; thảm cỏ"
+    },
+    {
+      "serial": 549,
+      "hanzi": "层",
+      "sourceHanzi": "层",
+      "pinyin": "céng",
+      "sourcePartOfSpeech": "量",
+      "meaning": "tầng; lớp"
+    },
+    {
+      "serial": 550,
+      "hanzi": "查",
+      "sourceHanzi": "查",
+      "pinyin": "chá",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tra cứu; kiểm tra"
+    },
+    {
+      "serial": 551,
+      "hanzi": "差",
+      "sourceHanzi": "差",
+      "pinyin": "chà",
+      "sourcePartOfSpeech": "形、动",
+      "meaning": "kém; thiếu; chênh lệch"
+    },
+    {
+      "serial": 552,
+      "hanzi": "差不多",
+      "sourceHanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "sourcePartOfSpeech": "形、副",
+      "meaning": "gần như; xấp xỉ"
+    },
+    {
+      "serial": 553,
+      "hanzi": "尝",
+      "sourceHanzi": "尝",
+      "pinyin": "cháng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nếm; thử vị"
+    },
+    {
+      "serial": 554,
+      "hanzi": "常",
+      "sourceHanzi": "常",
+      "pinyin": "cháng",
+      "sourcePartOfSpeech": "副",
+      "meaning": "thường; hay"
+    },
+    {
+      "serial": 555,
+      "hanzi": "常常",
+      "sourceHanzi": "常常",
+      "pinyin": "chángcháng",
+      "sourcePartOfSpeech": "副",
+      "meaning": "thường xuyên"
+    },
+    {
+      "serial": 556,
+      "hanzi": "常见",
+      "sourceHanzi": "常见",
+      "pinyin": "cháng jiàn",
+      "sourcePartOfSpeech": "",
+      "meaning": "thường gặp"
+    },
+    {
+      "serial": 557,
+      "hanzi": "常用",
+      "sourceHanzi": "常用",
+      "pinyin": "cháng yòng",
+      "sourcePartOfSpeech": "",
+      "meaning": "thường dùng"
+    },
+    {
+      "serial": 558,
+      "hanzi": "衬衫",
+      "sourceHanzi": "衬衫",
+      "pinyin": "chènshān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "áo sơ mi"
+    },
+    {
+      "serial": 559,
+      "hanzi": "成绩",
+      "sourceHanzi": "成绩",
+      "pinyin": "chéngjì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thành tích; kết quả học tập"
+    },
+    {
+      "serial": 560,
+      "hanzi": "城市",
+      "sourceHanzi": "城市",
+      "pinyin": "chéngshì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thành phố"
+    },
+    {
+      "serial": 561,
+      "hanzi": "迟到",
+      "sourceHanzi": "迟到",
+      "pinyin": "chídào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đến muộn; đi trễ"
+    },
+    {
+      "serial": 562,
+      "hanzi": "出发",
+      "sourceHanzi": "出发",
+      "pinyin": "chūfā",
+      "sourcePartOfSpeech": "动",
+      "meaning": "xuất phát; khởi hành"
+    },
+    {
+      "serial": 563,
+      "hanzi": "出生",
+      "sourceHanzi": "出生",
+      "pinyin": "chūshēng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "sinh ra; chào đời"
+    },
+    {
+      "serial": 564,
+      "hanzi": "出院",
+      "sourceHanzi": "出院",
+      "pinyin": "chūyuàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "xuất viện"
+    },
+    {
+      "serial": 565,
+      "hanzi": "初中",
+      "sourceHanzi": "初中",
+      "pinyin": "chūzhōng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trung học cơ sở"
+    },
+    {
+      "serial": 566,
+      "hanzi": "除了",
+      "sourceHanzi": "除了",
+      "pinyin": "chúle",
+      "sourcePartOfSpeech": "介",
+      "meaning": "ngoài; trừ"
+    },
+    {
+      "serial": 567,
+      "hanzi": "船",
+      "sourceHanzi": "船",
+      "pinyin": "chuán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thuyền; tàu thủy"
+    },
+    {
+      "serial": 568,
+      "hanzi": "春天",
+      "sourceHanzi": "春天",
+      "pinyin": "chūntiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mùa xuân"
+    },
+    {
+      "serial": 569,
+      "hanzi": "词典",
+      "sourceHanzi": "词典",
+      "pinyin": "cídiǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "từ điển"
+    },
+    {
+      "serial": 570,
+      "hanzi": "聪明",
+      "sourceHanzi": "聪明",
+      "pinyin": "cōngmíng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "thông minh"
+    },
+    {
+      "serial": 571,
+      "hanzi": "打扫",
+      "sourceHanzi": "打扫",
+      "pinyin": "dǎsǎo",
+      "sourcePartOfSpeech": "动",
+      "meaning": "quét dọn; dọn dẹp"
+    },
+    {
+      "serial": 572,
+      "hanzi": "打算",
+      "sourceHanzi": "打算",
+      "pinyin": "dǎsuàn",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "dự định; kế hoạch"
+    },
+    {
+      "serial": 573,
+      "hanzi": "大概",
+      "sourceHanzi": "大概",
+      "pinyin": "dàgài",
+      "sourcePartOfSpeech": "形、副、（名）",
+      "meaning": "khoảng; có lẽ; đại khái"
+    },
+    {
+      "serial": 574,
+      "hanzi": "大人",
+      "sourceHanzi": "大人",
+      "pinyin": "dàren",
+      "sourcePartOfSpeech": "名",
+      "meaning": "người lớn"
+    },
+    {
+      "serial": 575,
+      "hanzi": "大小",
+      "sourceHanzi": "大小",
+      "pinyin": "dàxiǎo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "kích thước; độ lớn"
+    },
+    {
+      "serial": 576,
+      "hanzi": "大熊猫",
+      "sourceHanzi": "大熊猫",
+      "pinyin": "dàxióngmāo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "gấu trúc lớn"
+    },
+    {
+      "serial": 577,
+      "hanzi": "大衣",
+      "sourceHanzi": "大衣",
+      "pinyin": "dàyī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "áo khoác dài; áo măng tô"
+    },
+    {
+      "serial": 578,
+      "hanzi": "带",
+      "sourceHanzi": "带",
+      "pinyin": "dài",
+      "sourcePartOfSpeech": "动、（名）",
+      "meaning": "mang theo; dẫn theo"
+    },
+    {
+      "serial": 579,
+      "hanzi": "担心",
+      "sourceHanzi": "担心",
+      "pinyin": "dānxīn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "lo lắng"
+    },
+    {
+      "serial": 580,
+      "hanzi": "蛋糕",
+      "sourceHanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bánh ngọt; bánh kem"
+    },
+    {
+      "serial": 581,
+      "hanzi": "当然",
+      "sourceHanzi": "当然",
+      "pinyin": "dāngrán",
+      "sourcePartOfSpeech": "副",
+      "meaning": "đương nhiên; tất nhiên"
+    },
+    {
+      "serial": 582,
+      "hanzi": "到处",
+      "sourceHanzi": "到处",
+      "pinyin": "dàochù",
+      "sourcePartOfSpeech": "副",
+      "meaning": "khắp nơi"
+    },
+    {
+      "serial": 583,
+      "hanzi": "得",
+      "sourceHanzi": "得",
+      "pinyin": "dé",
+      "sourcePartOfSpeech": "动",
+      "meaning": "được; đạt được"
+    },
+    {
+      "serial": 584,
+      "hanzi": "得到",
+      "sourceHanzi": "得到",
+      "pinyin": "dédào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nhận được; có được"
+    },
+    {
+      "serial": 585,
+      "hanzi": "得分",
+      "sourceHanzi": "得分",
+      "pinyin": "défēn",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "ghi điểm; điểm số đạt được"
+    },
+    {
+      "serial": 586,
+      "hanzi": "的话",
+      "sourceHanzi": "的话",
+      "pinyin": "dehuà",
+      "sourcePartOfSpeech": "助",
+      "meaning": "nếu; trong trường hợp (đặt sau điều kiện)"
+    },
+    {
+      "serial": 587,
+      "hanzi": "得",
+      "sourceHanzi": "得",
+      "pinyin": "děi",
+      "sourcePartOfSpeech": "动",
+      "meaning": "phải; cần phải"
+    },
+    {
+      "serial": 588,
+      "hanzi": "灯",
+      "sourceHanzi": "灯",
+      "pinyin": "dēng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đèn"
+    },
+    {
+      "serial": 589,
+      "hanzi": "地",
+      "sourceHanzi": "地",
+      "pinyin": "dì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đất; mặt đất"
+    },
+    {
+      "serial": 590,
+      "hanzi": "地点",
+      "sourceHanzi": "地点",
+      "pinyin": "dìdiǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "địa điểm"
+    },
+    {
+      "serial": 591,
+      "hanzi": "地方",
+      "sourceHanzi": "地方",
+      "pinyin": "dìfang",
+      "sourcePartOfSpeech": "名",
+      "meaning": "nơi; chỗ; địa phương"
+    },
+    {
+      "serial": 592,
+      "hanzi": "地图",
+      "sourceHanzi": "地图",
+      "pinyin": "dìtú",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bản đồ"
+    },
+    {
+      "serial": 593,
+      "hanzi": "电",
+      "sourceHanzi": "电",
+      "pinyin": "diàn",
+      "sourcePartOfSpeech": "名、（动）",
+      "meaning": "điện"
+    },
+    {
+      "serial": 594,
+      "hanzi": "电梯",
+      "sourceHanzi": "电梯",
+      "pinyin": "diàntī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thang máy"
+    },
+    {
+      "serial": 595,
+      "hanzi": "电子书",
+      "sourceHanzi": "电子书",
+      "pinyin": "diànzǐshū",
+      "sourcePartOfSpeech": "名",
+      "meaning": "sách điện tử"
+    },
+    {
+      "serial": 596,
+      "hanzi": "丢",
+      "sourceHanzi": "丢",
+      "pinyin": "diū",
+      "sourcePartOfSpeech": "动",
+      "meaning": "làm mất; vứt; đánh rơi"
+    },
+    {
+      "serial": 597,
+      "hanzi": "东",
+      "sourceHanzi": "东",
+      "pinyin": "dōng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phía đông"
+    },
+    {
+      "serial": 598,
+      "hanzi": "东北",
+      "sourceHanzi": "东北",
+      "pinyin": "dōngběi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phía đông bắc"
+    },
+    {
+      "serial": 599,
+      "hanzi": "东方",
+      "sourceHanzi": "东方",
+      "pinyin": "dōngfāng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phương đông; phía đông"
+    },
+    {
+      "serial": 600,
+      "hanzi": "东南",
+      "sourceHanzi": "东南",
+      "pinyin": "dōngnán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phía đông nam"
+    },
+    {
+      "serial": 601,
+      "hanzi": "冬天",
+      "sourceHanzi": "冬天",
+      "pinyin": "dōngtiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mùa đông"
+    },
+    {
+      "serial": 602,
+      "hanzi": "懂得",
+      "sourceHanzi": "懂得",
+      "pinyin": "dǒngde",
+      "sourcePartOfSpeech": "动",
+      "meaning": "hiểu; biết"
+    },
+    {
+      "serial": 603,
+      "hanzi": "动物",
+      "sourceHanzi": "动物",
+      "pinyin": "dòngwù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "động vật"
+    },
+    {
+      "serial": 604,
+      "hanzi": "动物园",
+      "sourceHanzi": "动物园",
+      "pinyin": "dòngwùyuán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "vườn thú"
+    },
+    {
+      "serial": 605,
+      "hanzi": "短",
+      "sourceHanzi": "短",
+      "pinyin": "duǎn",
+      "sourcePartOfSpeech": "形",
+      "meaning": "ngắn"
+    },
+    {
+      "serial": 606,
+      "hanzi": "短裤",
+      "sourceHanzi": "短裤",
+      "pinyin": "duǎnkù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "quần đùi; quần soóc"
+    },
+    {
+      "serial": 607,
+      "hanzi": "段",
+      "sourceHanzi": "段",
+      "pinyin": "duàn",
+      "sourcePartOfSpeech": "量",
+      "meaning": "đoạn; quãng"
+    },
+    {
+      "serial": 608,
+      "hanzi": "锻炼",
+      "sourceHanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "rèn luyện; tập thể dục"
+    },
+    {
+      "serial": 609,
+      "hanzi": "对话",
+      "sourceHanzi": "对话",
+      "pinyin": "duìhuà",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đối thoại; trò chuyện"
+    },
+    {
+      "serial": 610,
+      "hanzi": "饿",
+      "sourceHanzi": "饿",
+      "pinyin": "è",
+      "sourcePartOfSpeech": "形",
+      "meaning": "đói"
+    },
+    {
+      "serial": 611,
+      "hanzi": "而且",
+      "sourceHanzi": "而且",
+      "pinyin": "érqiě",
+      "sourcePartOfSpeech": "连",
+      "meaning": "hơn nữa; mà còn"
+    },
+    {
+      "serial": 612,
+      "hanzi": "耳朵",
+      "sourceHanzi": "耳朵",
+      "pinyin": "ěrduo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "tai"
+    },
+    {
+      "serial": 613,
+      "hanzi": "耳机",
+      "sourceHanzi": "耳机",
+      "pinyin": "ěrjī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "tai nghe"
+    },
+    {
+      "serial": 614,
+      "hanzi": "发",
+      "sourceHanzi": "发",
+      "pinyin": "fā",
+      "sourcePartOfSpeech": "动",
+      "meaning": "gửi; phát; phát ra"
+    },
+    {
+      "serial": 615,
+      "hanzi": "发烧",
+      "sourceHanzi": "发烧",
+      "pinyin": "fāshāo",
+      "sourcePartOfSpeech": "动",
+      "meaning": "sốt; bị sốt"
+    },
+    {
+      "serial": 616,
+      "hanzi": "发生",
+      "sourceHanzi": "发生",
+      "pinyin": "fāshēng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "xảy ra"
+    },
+    {
+      "serial": 617,
+      "hanzi": "发现",
+      "sourceHanzi": "发现",
+      "pinyin": "fāxiàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "phát hiện; nhận thấy"
+    },
+    {
+      "serial": 618,
+      "hanzi": "发展",
+      "sourceHanzi": "发展",
+      "pinyin": "fāzhǎn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "phát triển"
+    },
+    {
+      "serial": 619,
+      "hanzi": "方便",
+      "sourceHanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "sourcePartOfSpeech": "形",
+      "meaning": "thuận tiện; tiện lợi"
+    },
+    {
+      "serial": 620,
+      "hanzi": "方便面",
+      "sourceHanzi": "方便面",
+      "pinyin": "fāngbiànmiàn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mì ăn liền"
+    },
+    {
+      "serial": 621,
+      "hanzi": "方法",
+      "sourceHanzi": "方法",
+      "pinyin": "fāngfǎ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phương pháp; cách làm"
+    },
+    {
+      "serial": 622,
+      "hanzi": "方向",
+      "sourceHanzi": "方向",
+      "pinyin": "fāngxiàng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phương hướng; hướng"
+    },
+    {
+      "serial": 623,
+      "hanzi": "房子",
+      "sourceHanzi": "房子",
+      "pinyin": "fángzi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "nhà; căn nhà"
+    },
+    {
+      "serial": 624,
+      "hanzi": "放",
+      "sourceHanzi": "放",
+      "pinyin": "fàng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đặt; để; thả"
+    },
+    {
+      "serial": 625,
+      "hanzi": "放假",
+      "sourceHanzi": "放假",
+      "pinyin": "fàngjià",
+      "sourcePartOfSpeech": "动",
+      "meaning": "được nghỉ; nghỉ lễ"
+    },
+    {
+      "serial": 626,
+      "hanzi": "放心",
+      "sourceHanzi": "放心",
+      "pinyin": "fàngxīn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "yên tâm"
+    },
+    {
+      "serial": 627,
+      "hanzi": "放学",
+      "sourceHanzi": "放学",
+      "pinyin": "fàngxué",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tan học"
+    },
+    {
+      "serial": 628,
+      "hanzi": "分开",
+      "sourceHanzi": "分开",
+      "pinyin": "fēnkāi",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tách ra; chia ra"
+    },
+    {
+      "serial": 629,
+      "hanzi": "风",
+      "sourceHanzi": "风",
+      "pinyin": "fēng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "gió"
+    },
+    {
+      "serial": 630,
+      "hanzi": "封",
+      "sourceHanzi": "封",
+      "pinyin": "fēng",
+      "sourcePartOfSpeech": "量、（动）",
+      "meaning": "bức (lượng từ dùng cho thư)"
+    },
+    {
+      "serial": 631,
+      "hanzi": "夫妻",
+      "sourceHanzi": "夫妻",
+      "pinyin": "fūqī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "vợ chồng"
+    },
+    {
+      "serial": 632,
+      "hanzi": "服务",
+      "sourceHanzi": "服务",
+      "pinyin": "fúwù",
+      "sourcePartOfSpeech": "动",
+      "meaning": "phục vụ"
+    },
+    {
+      "serial": 633,
+      "hanzi": "附近",
+      "sourceHanzi": "附近",
+      "pinyin": "fùjìn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "gần đây; vùng lân cận"
+    },
+    {
+      "serial": 634,
+      "hanzi": "复习",
+      "sourceHanzi": "复习",
+      "pinyin": "fùxí",
+      "sourcePartOfSpeech": "动",
+      "meaning": "ôn tập"
+    },
+    {
+      "serial": 635,
+      "hanzi": "该",
+      "sourceHanzi": "该1",
+      "pinyin": "gāi",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nên; đến lượt"
+    },
+    {
+      "serial": 636,
+      "hanzi": "干净",
+      "sourceHanzi": "干净",
+      "pinyin": "gānjìng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "sạch sẽ"
+    },
+    {
+      "serial": 637,
+      "hanzi": "感到",
+      "sourceHanzi": "感到",
+      "pinyin": "gǎndào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "cảm thấy"
+    },
+    {
+      "serial": 638,
+      "hanzi": "感冒",
+      "sourceHanzi": "感冒",
+      "pinyin": "gǎnmào",
+      "sourcePartOfSpeech": "名、动",
+      "meaning": "cảm; bị cảm"
+    },
+    {
+      "serial": 639,
+      "hanzi": "感兴趣",
+      "sourceHanzi": "感兴趣",
+      "pinyin": "gǎn xìngqù",
+      "sourcePartOfSpeech": "",
+      "meaning": "có hứng thú"
+    },
+    {
+      "serial": 640,
+      "hanzi": "干",
+      "sourceHanzi": "干",
+      "pinyin": "gàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "làm; làm việc"
+    },
+    {
+      "serial": 641,
+      "hanzi": "刚",
+      "sourceHanzi": "刚",
+      "pinyin": "gāng",
+      "sourcePartOfSpeech": "副",
+      "meaning": "vừa; mới"
+    },
+    {
+      "serial": 642,
+      "hanzi": "刚才",
+      "sourceHanzi": "刚才",
+      "pinyin": "gāngcái",
+      "sourcePartOfSpeech": "名",
+      "meaning": "vừa nãy"
+    },
+    {
+      "serial": 643,
+      "hanzi": "刚刚",
+      "sourceHanzi": "刚刚",
+      "pinyin": "gānggāng",
+      "sourcePartOfSpeech": "副",
+      "meaning": "vừa mới"
+    },
+    {
+      "serial": 644,
+      "hanzi": "高铁",
+      "sourceHanzi": "高铁",
+      "pinyin": "gāotiě",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đường sắt cao tốc; tàu cao tốc"
+    },
+    {
+      "serial": 645,
+      "hanzi": "根据",
+      "sourceHanzi": "根据",
+      "pinyin": "gēnjù",
+      "sourcePartOfSpeech": "动、介、（名）",
+      "meaning": "căn cứ vào; dựa theo"
+    },
+    {
+      "serial": 646,
+      "hanzi": "更",
+      "sourceHanzi": "更",
+      "pinyin": "gèng",
+      "sourcePartOfSpeech": "副",
+      "meaning": "hơn; càng"
+    },
+    {
+      "serial": 647,
+      "hanzi": "工作日",
+      "sourceHanzi": "工作日",
+      "pinyin": "gōngzuòrì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ngày làm việc"
+    },
+    {
+      "serial": 648,
+      "hanzi": "公斤",
+      "sourceHanzi": "公斤",
+      "pinyin": "gōngjīn",
+      "sourcePartOfSpeech": "量",
+      "meaning": "kilôgam"
+    },
+    {
+      "serial": 649,
+      "hanzi": "公园",
+      "sourceHanzi": "公园",
+      "pinyin": "gōngyuán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "công viên"
+    },
+    {
+      "serial": 650,
+      "hanzi": "故事",
+      "sourceHanzi": "故事",
+      "pinyin": "gùshi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "câu chuyện"
+    },
+    {
+      "serial": 651,
+      "hanzi": "刮",
+      "sourceHanzi": "刮",
+      "pinyin": "guā",
+      "sourcePartOfSpeech": "动",
+      "meaning": "thổi (gió); cạo"
+    },
+    {
+      "serial": 652,
+      "hanzi": "关",
+      "sourceHanzi": "关",
+      "pinyin": "guān",
+      "sourcePartOfSpeech": "动、（名）",
+      "meaning": "đóng; tắt"
+    },
+    {
+      "serial": 653,
+      "hanzi": "关机",
+      "sourceHanzi": "关机",
+      "pinyin": "guānjī",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tắt máy"
+    },
+    {
+      "serial": 654,
+      "hanzi": "关系",
+      "sourceHanzi": "关系",
+      "pinyin": "guānxì",
+      "sourcePartOfSpeech": "名、（动）",
+      "meaning": "quan hệ; mối liên hệ"
+    },
+    {
+      "serial": 655,
+      "hanzi": "关心",
+      "sourceHanzi": "关心",
+      "pinyin": "guānxīn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "quan tâm"
+    },
+    {
+      "serial": 656,
+      "hanzi": "关于",
+      "sourceHanzi": "关于",
+      "pinyin": "guānyú",
+      "sourcePartOfSpeech": "介",
+      "meaning": "về; liên quan đến"
+    },
+    {
+      "serial": 657,
+      "hanzi": "关注",
+      "sourceHanzi": "关注",
+      "pinyin": "guānzhù",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chú ý; theo dõi; quan tâm"
+    },
+    {
+      "serial": 658,
+      "hanzi": "国家",
+      "sourceHanzi": "国家",
+      "pinyin": "guójiā",
+      "sourcePartOfSpeech": "名",
+      "meaning": "quốc gia; đất nước"
+    },
+    {
+      "serial": 659,
+      "hanzi": "过节",
+      "sourceHanzi": "过节",
+      "pinyin": "guòjié",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đón lễ; ăn lễ"
+    },
+    {
+      "serial": 660,
+      "hanzi": "过去",
+      "sourceHanzi": "过去2",
+      "pinyin": "guòqù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "quá khứ; trước kia"
+    },
+    {
+      "serial": 661,
+      "hanzi": "海",
+      "sourceHanzi": "海",
+      "pinyin": "hǎi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "biển"
+    },
+    {
+      "serial": 662,
+      "hanzi": "害怕",
+      "sourceHanzi": "害怕",
+      "pinyin": "hàipà",
+      "sourcePartOfSpeech": "动",
+      "meaning": "sợ; lo sợ"
+    },
+    {
+      "serial": 663,
+      "hanzi": "好多",
+      "sourceHanzi": "好多",
+      "pinyin": "hǎoduō",
+      "sourcePartOfSpeech": "数",
+      "meaning": "rất nhiều"
+    },
+    {
+      "serial": 664,
+      "hanzi": "好久",
+      "sourceHanzi": "好久",
+      "pinyin": "hǎojiǔ",
+      "sourcePartOfSpeech": "形",
+      "meaning": "rất lâu"
+    },
+    {
+      "serial": 665,
+      "hanzi": "好像",
+      "sourceHanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "sourcePartOfSpeech": "动、副",
+      "meaning": "hình như; có vẻ; giống như"
+    },
+    {
+      "serial": 666,
+      "hanzi": "号码",
+      "sourceHanzi": "号码",
+      "pinyin": "hàomǎ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "số; số hiệu"
+    },
+    {
+      "serial": 667,
+      "hanzi": "合适",
+      "sourceHanzi": "合适",
+      "pinyin": "héshì",
+      "sourcePartOfSpeech": "形",
+      "meaning": "phù hợp; vừa vặn"
+    },
+    {
+      "serial": 668,
+      "hanzi": "河",
+      "sourceHanzi": "河",
+      "pinyin": "hé",
+      "sourcePartOfSpeech": "名",
+      "meaning": "sông"
+    },
+    {
+      "serial": 669,
+      "hanzi": "黑板",
+      "sourceHanzi": "黑板",
+      "pinyin": "hēibǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bảng đen"
+    },
+    {
+      "serial": 670,
+      "hanzi": "红绿灯",
+      "sourceHanzi": "红绿灯",
+      "pinyin": "hóng-lǜdēng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đèn giao thông"
+    },
+    {
+      "serial": 671,
+      "hanzi": "后来",
+      "sourceHanzi": "后来",
+      "pinyin": "hòulái",
+      "sourcePartOfSpeech": "名",
+      "meaning": "sau đó; về sau"
+    },
+    {
+      "serial": 672,
+      "hanzi": "后年",
+      "sourceHanzi": "后年",
+      "pinyin": "hòunián",
+      "sourcePartOfSpeech": "名",
+      "meaning": "năm sau nữa"
+    },
+    {
+      "serial": 673,
+      "hanzi": "后天",
+      "sourceHanzi": "后天",
+      "pinyin": "hòutiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ngày kia"
+    },
+    {
+      "serial": 674,
+      "hanzi": "护照",
+      "sourceHanzi": "护照",
+      "pinyin": "hùzhào",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hộ chiếu"
+    },
+    {
+      "serial": 675,
+      "hanzi": "花园",
+      "sourceHanzi": "花园",
+      "pinyin": "huāyuán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "vườn hoa"
+    },
+    {
+      "serial": 676,
+      "hanzi": "画家",
+      "sourceHanzi": "画家",
+      "pinyin": "huàjiā",
+      "sourcePartOfSpeech": "名",
+      "meaning": "họa sĩ"
+    },
+    {
+      "serial": 677,
+      "hanzi": "欢迎",
+      "sourceHanzi": "欢迎",
+      "pinyin": "huānyíng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "hoan nghênh; chào đón"
+    },
+    {
+      "serial": 678,
+      "hanzi": "还",
+      "sourceHanzi": "还",
+      "pinyin": "huán",
+      "sourcePartOfSpeech": "动",
+      "meaning": "trả lại; hoàn trả"
+    },
+    {
+      "serial": 679,
+      "hanzi": "环境",
+      "sourceHanzi": "环境",
+      "pinyin": "huánjìng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "môi trường"
+    },
+    {
+      "serial": 680,
+      "hanzi": "换",
+      "sourceHanzi": "换",
+      "pinyin": "huàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đổi; thay"
+    },
+    {
+      "serial": 681,
+      "hanzi": "黄色",
+      "sourceHanzi": "黄色",
+      "pinyin": "huángsè",
+      "sourcePartOfSpeech": "名",
+      "meaning": "màu vàng"
+    },
+    {
+      "serial": 682,
+      "hanzi": "回答",
+      "sourceHanzi": "回答",
+      "pinyin": "huídá",
+      "sourcePartOfSpeech": "动",
+      "meaning": "trả lời"
+    },
+    {
+      "serial": 683,
+      "hanzi": "会",
+      "sourceHanzi": "会2",
+      "pinyin": "huì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cuộc họp; hội"
+    },
+    {
+      "serial": 684,
+      "hanzi": "会议",
+      "sourceHanzi": "会议",
+      "pinyin": "huìyì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hội nghị; cuộc họp"
+    },
+    {
+      "serial": 685,
+      "hanzi": "或",
+      "sourceHanzi": "或",
+      "pinyin": "huò",
+      "sourcePartOfSpeech": "连、（副）",
+      "meaning": "hoặc; hay"
+    },
+    {
+      "serial": 686,
+      "hanzi": "或者",
+      "sourceHanzi": "或者",
+      "pinyin": "huòzhě",
+      "sourcePartOfSpeech": "连",
+      "meaning": "hoặc; hay là"
+    },
+    {
+      "serial": 687,
+      "hanzi": "几乎",
+      "sourceHanzi": "几乎",
+      "pinyin": "jīhū",
+      "sourcePartOfSpeech": "副",
+      "meaning": "hầu như; gần như"
+    },
+    {
+      "serial": 688,
+      "hanzi": "机会",
+      "sourceHanzi": "机会",
+      "pinyin": "jīhuì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cơ hội"
+    },
+    {
+      "serial": 689,
+      "hanzi": "鸡",
+      "sourceHanzi": "鸡",
+      "pinyin": "jī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "gà"
+    },
+    {
+      "serial": 690,
+      "hanzi": "极",
+      "sourceHanzi": "极",
+      "pinyin": "jí",
+      "sourcePartOfSpeech": "副",
+      "meaning": "cực kỳ; vô cùng"
+    },
+    {
+      "serial": 691,
+      "hanzi": "急",
+      "sourceHanzi": "急",
+      "pinyin": "jí",
+      "sourcePartOfSpeech": "形、动",
+      "meaning": "gấp; nóng ruột; sốt ruột"
+    },
+    {
+      "serial": 692,
+      "hanzi": "记",
+      "sourceHanzi": "记",
+      "pinyin": "jì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nhớ; ghi"
+    },
+    {
+      "serial": 693,
+      "hanzi": "季",
+      "sourceHanzi": "季",
+      "pinyin": "jì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mùa; quý"
+    },
+    {
+      "serial": 694,
+      "hanzi": "季节",
+      "sourceHanzi": "季节",
+      "pinyin": "jìjié",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mùa; mùa trong năm"
+    },
+    {
+      "serial": 695,
+      "hanzi": "加",
+      "sourceHanzi": "加",
+      "pinyin": "jiā",
+      "sourcePartOfSpeech": "动",
+      "meaning": "thêm; cộng"
+    },
+    {
+      "serial": 696,
+      "hanzi": "假期",
+      "sourceHanzi": "假期",
+      "pinyin": "jiàqī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "kỳ nghỉ"
+    },
+    {
+      "serial": 697,
+      "hanzi": "坚持",
+      "sourceHanzi": "坚持",
+      "pinyin": "jiānchí",
+      "sourcePartOfSpeech": "动",
+      "meaning": "kiên trì; kiên quyết giữ"
+    },
+    {
+      "serial": 698,
+      "hanzi": "检查",
+      "sourceHanzi": "检查",
+      "pinyin": "jiǎnchá",
+      "sourcePartOfSpeech": "动",
+      "meaning": "kiểm tra"
+    },
+    {
+      "serial": 699,
+      "hanzi": "检票",
+      "sourceHanzi": "检票",
+      "pinyin": "jiǎnpiào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "kiểm tra vé"
+    },
+    {
+      "serial": 700,
+      "hanzi": "简单",
+      "sourceHanzi": "简单",
+      "pinyin": "jiǎndān",
+      "sourcePartOfSpeech": "形",
+      "meaning": "đơn giản"
+    },
+    {
+      "serial": 701,
+      "hanzi": "见面",
+      "sourceHanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "gặp mặt"
+    },
+    {
+      "serial": 702,
+      "hanzi": "健康",
+      "sourceHanzi": "健康",
+      "pinyin": "jiànkāng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "khỏe mạnh; lành mạnh"
+    },
+    {
+      "serial": 703,
+      "hanzi": "讲",
+      "sourceHanzi": "讲",
+      "pinyin": "jiǎng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nói; kể; giảng"
+    },
+    {
+      "serial": 704,
+      "hanzi": "角",
+      "sourceHanzi": "角",
+      "pinyin": "jiǎo",
+      "sourcePartOfSpeech": "量",
+      "meaning": "hào (một phần mười nhân dân tệ)"
+    },
+    {
+      "serial": 705,
+      "hanzi": "脚",
+      "sourceHanzi": "脚",
+      "pinyin": "jiǎo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "chân; bàn chân"
+    },
+    {
+      "serial": 706,
+      "hanzi": "接",
+      "sourceHanzi": "接",
+      "pinyin": "jiē",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đón; nhận; tiếp"
+    },
+    {
+      "serial": 707,
+      "hanzi": "街",
+      "sourceHanzi": "街",
+      "pinyin": "jiē",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phố; đường phố"
+    },
+    {
+      "serial": 708,
+      "hanzi": "节",
+      "sourceHanzi": "节",
+      "pinyin": "jié",
+      "sourcePartOfSpeech": "量、名、（动）",
+      "meaning": "tiết; đốt; ngày lễ"
+    },
+    {
+      "serial": 709,
+      "hanzi": "节目",
+      "sourceHanzi": "节目",
+      "pinyin": "jiémù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "tiết mục; chương trình"
+    },
+    {
+      "serial": 710,
+      "hanzi": "节日",
+      "sourceHanzi": "节日",
+      "pinyin": "jiérì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ngày lễ"
+    },
+    {
+      "serial": 711,
+      "hanzi": "结婚",
+      "sourceHanzi": "结婚",
+      "pinyin": "jiéhūn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "kết hôn"
+    },
+    {
+      "serial": 712,
+      "hanzi": "结束",
+      "sourceHanzi": "结束",
+      "pinyin": "jiéshù",
+      "sourcePartOfSpeech": "动",
+      "meaning": "kết thúc"
+    },
+    {
+      "serial": 713,
+      "hanzi": "姐妹",
+      "sourceHanzi": "姐妹",
+      "pinyin": "jiěmèi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "chị em gái"
+    },
+    {
+      "serial": 714,
+      "hanzi": "解决",
+      "sourceHanzi": "解决",
+      "pinyin": "jiějué",
+      "sourcePartOfSpeech": "动",
+      "meaning": "giải quyết"
+    },
+    {
+      "serial": 715,
+      "hanzi": "借",
+      "sourceHanzi": "借",
+      "pinyin": "jiè",
+      "sourcePartOfSpeech": "动",
+      "meaning": "mượn; cho mượn"
+    },
+    {
+      "serial": 716,
+      "hanzi": "斤",
+      "sourceHanzi": "斤",
+      "pinyin": "jīn",
+      "sourcePartOfSpeech": "量",
+      "meaning": "cân Trung Quốc (500 gam)"
+    },
+    {
+      "serial": 717,
+      "hanzi": "经过",
+      "sourceHanzi": "经过",
+      "pinyin": "jīngguò",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "đi qua; trải qua; quá trình"
+    },
+    {
+      "serial": 718,
+      "hanzi": "经理",
+      "sourceHanzi": "经理",
+      "pinyin": "jīnglǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "giám đốc; người quản lý"
+    },
+    {
+      "serial": 719,
+      "hanzi": "久",
+      "sourceHanzi": "久",
+      "pinyin": "jiǔ",
+      "sourcePartOfSpeech": "形",
+      "meaning": "lâu"
+    },
+    {
+      "serial": 720,
+      "hanzi": "酒",
+      "sourceHanzi": "酒",
+      "pinyin": "jiǔ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "rượu; đồ uống có cồn"
+    },
+    {
+      "serial": 721,
+      "hanzi": "旧",
+      "sourceHanzi": "旧",
+      "pinyin": "jiù",
+      "sourcePartOfSpeech": "形",
+      "meaning": "cũ"
+    },
+    {
+      "serial": 722,
+      "hanzi": "句",
+      "sourceHanzi": "句",
+      "pinyin": "jù",
+      "sourcePartOfSpeech": "量",
+      "meaning": "câu (lượng từ cho lời nói hoặc câu văn)"
+    },
+    {
+      "serial": 723,
+      "hanzi": "句子",
+      "sourceHanzi": "句子",
+      "pinyin": "jùzi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "câu; câu văn"
+    },
+    {
+      "serial": 724,
+      "hanzi": "决定",
+      "sourceHanzi": "决定",
+      "pinyin": "juédìng",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "quyết định; sự quyết định"
+    },
+    {
+      "serial": 725,
+      "hanzi": "卡",
+      "sourceHanzi": "卡",
+      "pinyin": "kǎ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thẻ"
+    },
+    {
+      "serial": 726,
+      "hanzi": "开花",
+      "sourceHanzi": "开花",
+      "pinyin": "kāihuā",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nở hoa"
+    },
+    {
+      "serial": 727,
+      "hanzi": "开会",
+      "sourceHanzi": "开会",
+      "pinyin": "kāihuì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "họp; dự họp"
+    },
+    {
+      "serial": 728,
+      "hanzi": "开机",
+      "sourceHanzi": "开机",
+      "pinyin": "kāijī",
+      "sourcePartOfSpeech": "动",
+      "meaning": "bật máy; khởi động máy"
+    },
+    {
+      "serial": 729,
+      "hanzi": "开心",
+      "sourceHanzi": "开心",
+      "pinyin": "kāixīn",
+      "sourcePartOfSpeech": "形",
+      "meaning": "vui vẻ; vui lòng"
+    },
+    {
+      "serial": 730,
+      "hanzi": "看来",
+      "sourceHanzi": "看来",
+      "pinyin": "kànlái",
+      "sourcePartOfSpeech": "动",
+      "meaning": "xem ra; có vẻ"
+    },
+    {
+      "serial": 731,
+      "hanzi": "可",
+      "sourceHanzi": "可",
+      "pinyin": "kě",
+      "sourcePartOfSpeech": "连、（副）",
+      "meaning": "nhưng; thế nhưng"
+    },
+    {
+      "serial": 732,
+      "hanzi": "可爱",
+      "sourceHanzi": "可爱",
+      "pinyin": "kě’ài",
+      "sourcePartOfSpeech": "形",
+      "meaning": "đáng yêu"
+    },
+    {
+      "serial": 733,
+      "hanzi": "可是",
+      "sourceHanzi": "可是",
+      "pinyin": "kěshì",
+      "sourcePartOfSpeech": "连",
+      "meaning": "nhưng; thế nhưng"
+    },
+    {
+      "serial": 734,
+      "hanzi": "渴",
+      "sourceHanzi": "渴",
+      "pinyin": "kě",
+      "sourcePartOfSpeech": "形",
+      "meaning": "khát"
+    },
+    {
+      "serial": 735,
+      "hanzi": "刻",
+      "sourceHanzi": "刻",
+      "pinyin": "kè",
+      "sourcePartOfSpeech": "量、（动）",
+      "meaning": "khắc; mười lăm phút"
+    },
+    {
+      "serial": 736,
+      "hanzi": "客人",
+      "sourceHanzi": "客人",
+      "pinyin": "kèrén",
+      "sourcePartOfSpeech": "名",
+      "meaning": "khách; khách đến thăm"
+    },
+    {
+      "serial": 737,
+      "hanzi": "课本",
+      "sourceHanzi": "课本",
+      "pinyin": "kèběn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "sách giáo khoa"
+    },
+    {
+      "serial": 738,
+      "hanzi": "课文",
+      "sourceHanzi": "课文",
+      "pinyin": "kèwén",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bài khóa; bài đọc trong sách"
+    },
+    {
+      "serial": 739,
+      "hanzi": "空调",
+      "sourceHanzi": "空调",
+      "pinyin": "kōngtiáo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "máy điều hòa"
+    },
+    {
+      "serial": 740,
+      "hanzi": "哭",
+      "sourceHanzi": "哭",
+      "pinyin": "kū",
+      "sourcePartOfSpeech": "动",
+      "meaning": "khóc"
+    },
+    {
+      "serial": 741,
+      "hanzi": "筷子",
+      "sourceHanzi": "筷子",
+      "pinyin": "kuàizi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đũa"
+    },
+    {
+      "serial": 742,
+      "hanzi": "矿泉水",
+      "sourceHanzi": "矿泉水",
+      "pinyin": "kuàngquánshuǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "nước khoáng"
+    },
+    {
+      "serial": 743,
+      "hanzi": "来自",
+      "sourceHanzi": "来自",
+      "pinyin": "láizì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đến từ; bắt nguồn từ"
+    },
+    {
+      "serial": 744,
+      "hanzi": "蓝",
+      "sourceHanzi": "蓝",
+      "pinyin": "lán",
+      "sourcePartOfSpeech": "形",
+      "meaning": "xanh lam; xanh da trời"
+    },
+    {
+      "serial": 745,
+      "hanzi": "老",
+      "sourceHanzi": "老",
+      "pinyin": "lǎo",
+      "sourcePartOfSpeech": "形、前缀、（副）",
+      "meaning": "già; cũ; lão (tiền tố xưng hô thân mật)"
+    },
+    {
+      "serial": 746,
+      "hanzi": "老人",
+      "sourceHanzi": "老人",
+      "pinyin": "lǎorén",
+      "sourcePartOfSpeech": "名",
+      "meaning": "người già; người cao tuổi"
+    },
+    {
+      "serial": 747,
+      "hanzi": "离开",
+      "sourceHanzi": "离开",
+      "pinyin": "líkāi",
+      "sourcePartOfSpeech": "动",
+      "meaning": "rời; rời khỏi"
+    },
+    {
+      "serial": 748,
+      "hanzi": "礼物",
+      "sourceHanzi": "礼物",
+      "pinyin": "lǐwù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "quà; quà tặng"
+    },
+    {
+      "serial": 749,
+      "hanzi": "历史",
+      "sourceHanzi": "历史",
+      "pinyin": "lìshǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "lịch sử"
+    },
+    {
+      "serial": 750,
+      "hanzi": "脸",
+      "sourceHanzi": "脸",
+      "pinyin": "liǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mặt; khuôn mặt"
+    },
+    {
+      "serial": 751,
+      "hanzi": "练",
+      "sourceHanzi": "练",
+      "pinyin": "liàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "luyện; tập"
+    },
+    {
+      "serial": 752,
+      "hanzi": "练习",
+      "sourceHanzi": "练习",
+      "pinyin": "liànxí",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "luyện tập; bài tập"
+    },
+    {
+      "serial": 753,
+      "hanzi": "凉快",
+      "sourceHanzi": "凉快",
+      "pinyin": "liángkuai",
+      "sourcePartOfSpeech": "形",
+      "meaning": "mát mẻ"
+    },
+    {
+      "serial": 754,
+      "hanzi": "辆",
+      "sourceHanzi": "辆",
+      "pinyin": "liàng",
+      "sourcePartOfSpeech": "量",
+      "meaning": "chiếc (lượng từ cho xe)"
+    },
+    {
+      "serial": 755,
+      "hanzi": "聊",
+      "sourceHanzi": "聊",
+      "pinyin": "liáo",
+      "sourcePartOfSpeech": "动",
+      "meaning": "trò chuyện; nói chuyện"
+    },
+    {
+      "serial": 756,
+      "hanzi": "聊天儿",
+      "sourceHanzi": "聊天儿",
+      "pinyin": "liáotiānr",
+      "sourcePartOfSpeech": "动",
+      "meaning": "trò chuyện; tán gẫu"
+    },
+    {
+      "serial": 757,
+      "hanzi": "了解",
+      "sourceHanzi": "了解",
+      "pinyin": "liǎojiě",
+      "sourcePartOfSpeech": "动",
+      "meaning": "hiểu; tìm hiểu"
+    },
+    {
+      "serial": 758,
+      "hanzi": "邻居",
+      "sourceHanzi": "邻居",
+      "pinyin": "línjū",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hàng xóm"
+    },
+    {
+      "serial": 759,
+      "hanzi": "留学",
+      "sourceHanzi": "留学",
+      "pinyin": "liúxué",
+      "sourcePartOfSpeech": "动",
+      "meaning": "du học"
+    },
+    {
+      "serial": 760,
+      "hanzi": "留学生",
+      "sourceHanzi": "留学生",
+      "pinyin": "liúxuéshēng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "du học sinh"
+    },
+    {
+      "serial": 761,
+      "hanzi": "楼梯",
+      "sourceHanzi": "楼梯",
+      "pinyin": "lóutī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cầu thang"
+    },
+    {
+      "serial": 762,
+      "hanzi": "路边",
+      "sourceHanzi": "路边",
+      "pinyin": "lùbiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ven đường; bên đường"
+    },
+    {
+      "serial": 763,
+      "hanzi": "路口",
+      "sourceHanzi": "路口",
+      "pinyin": "lùkǒu",
+      "sourcePartOfSpeech": "名",
+      "meaning": "giao lộ; ngã rẽ"
+    },
+    {
+      "serial": 764,
+      "hanzi": "马",
+      "sourceHanzi": "马",
+      "pinyin": "mǎ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ngựa"
+    },
+    {
+      "serial": 765,
+      "hanzi": "马路",
+      "sourceHanzi": "马路",
+      "pinyin": "mǎlù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đường; đường lớn"
+    },
+    {
+      "serial": 766,
+      "hanzi": "马上",
+      "sourceHanzi": "马上",
+      "pinyin": "mǎshàng",
+      "sourcePartOfSpeech": "副",
+      "meaning": "ngay; lập tức"
+    },
+    {
+      "serial": 767,
+      "hanzi": "满意",
+      "sourceHanzi": "满意",
+      "pinyin": "mǎnyì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "hài lòng"
+    },
+    {
+      "serial": 768,
+      "hanzi": "毛",
+      "sourceHanzi": "毛",
+      "pinyin": "máo",
+      "sourcePartOfSpeech": "量、（名）",
+      "meaning": "hào (đơn vị tiền, bằng một phần mười nhân dân tệ)"
+    },
+    {
+      "serial": 769,
+      "hanzi": "米",
+      "sourceHanzi": "米",
+      "pinyin": "mǐ",
+      "sourcePartOfSpeech": "量",
+      "meaning": "mét"
+    },
+    {
+      "serial": 770,
+      "hanzi": "面前",
+      "sourceHanzi": "面前",
+      "pinyin": "miànqián",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trước mặt"
+    },
+    {
+      "serial": 771,
+      "hanzi": "名单",
+      "sourceHanzi": "名单",
+      "pinyin": "míngdān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "danh sách"
+    },
+    {
+      "serial": 772,
+      "hanzi": "名人",
+      "sourceHanzi": "名人",
+      "pinyin": "míngrén",
+      "sourcePartOfSpeech": "名",
+      "meaning": "người nổi tiếng"
+    },
+    {
+      "serial": 773,
+      "hanzi": "明白",
+      "sourceHanzi": "明白",
+      "pinyin": "míngbai",
+      "sourcePartOfSpeech": "形、动",
+      "meaning": "hiểu; rõ"
+    },
+    {
+      "serial": 774,
+      "hanzi": "男人",
+      "sourceHanzi": "男人",
+      "pinyin": "nánrén",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đàn ông; nam giới"
+    },
+    {
+      "serial": 775,
+      "hanzi": "男生",
+      "sourceHanzi": "男生",
+      "pinyin": "nánshēng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "nam sinh; con trai"
+    },
+    {
+      "serial": 776,
+      "hanzi": "南",
+      "sourceHanzi": "南",
+      "pinyin": "nán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phía nam"
+    },
+    {
+      "serial": 777,
+      "hanzi": "南方",
+      "sourceHanzi": "南方",
+      "pinyin": "nánfāng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "miền nam"
+    },
+    {
+      "serial": 778,
+      "hanzi": "难",
+      "sourceHanzi": "难",
+      "pinyin": "nán",
+      "sourcePartOfSpeech": "形、（动）",
+      "meaning": "khó"
+    },
+    {
+      "serial": 779,
+      "hanzi": "难过",
+      "sourceHanzi": "难过",
+      "pinyin": "nánguò",
+      "sourcePartOfSpeech": "形",
+      "meaning": "buồn; đau lòng"
+    },
+    {
+      "serial": 780,
+      "hanzi": "难看",
+      "sourceHanzi": "难看",
+      "pinyin": "nánkàn",
+      "sourcePartOfSpeech": "形",
+      "meaning": "xấu; khó coi"
+    },
+    {
+      "serial": 781,
+      "hanzi": "难题",
+      "sourceHanzi": "难题",
+      "pinyin": "nántí",
+      "sourcePartOfSpeech": "名",
+      "meaning": "câu hỏi khó; vấn đề khó"
+    },
+    {
+      "serial": 782,
+      "hanzi": "难听",
+      "sourceHanzi": "难听",
+      "pinyin": "nántīng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "khó nghe; nghe không hay"
+    },
+    {
+      "serial": 783,
+      "hanzi": "年级",
+      "sourceHanzi": "年级",
+      "pinyin": "niánjí",
+      "sourcePartOfSpeech": "名",
+      "meaning": "khối lớp; năm học"
+    },
+    {
+      "serial": 784,
+      "hanzi": "年轻",
+      "sourceHanzi": "年轻",
+      "pinyin": "niánqīng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "trẻ; trẻ tuổi"
+    },
+    {
+      "serial": 785,
+      "hanzi": "牛",
+      "sourceHanzi": "牛",
+      "pinyin": "niú",
+      "sourcePartOfSpeech": "名、（形）",
+      "meaning": "bò; con bò"
+    },
+    {
+      "serial": 786,
+      "hanzi": "努力",
+      "sourceHanzi": "努力",
+      "pinyin": "nǔlì",
+      "sourcePartOfSpeech": "动、形",
+      "meaning": "cố gắng; nỗ lực; chăm chỉ"
+    },
+    {
+      "serial": 787,
+      "hanzi": "女人",
+      "sourceHanzi": "女人",
+      "pinyin": "nǚrén",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phụ nữ; nữ giới"
+    },
+    {
+      "serial": 788,
+      "hanzi": "女生",
+      "sourceHanzi": "女生",
+      "pinyin": "nǚshēng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "nữ sinh; con gái"
+    },
+    {
+      "serial": 789,
+      "hanzi": "爬",
+      "sourceHanzi": "爬",
+      "pinyin": "pá",
+      "sourcePartOfSpeech": "动",
+      "meaning": "bò; trèo; leo"
+    },
+    {
+      "serial": 790,
+      "hanzi": "怕",
+      "sourceHanzi": "怕",
+      "pinyin": "pà",
+      "sourcePartOfSpeech": "动、（副）",
+      "meaning": "sợ"
+    },
+    {
+      "serial": 791,
+      "hanzi": "拍照",
+      "sourceHanzi": "拍照",
+      "pinyin": "pāizhào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chụp ảnh"
+    },
+    {
+      "serial": 792,
+      "hanzi": "盘子",
+      "sourceHanzi": "盘子",
+      "pinyin": "pánzi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đĩa"
+    },
+    {
+      "serial": 793,
+      "hanzi": "胖",
+      "sourceHanzi": "胖",
+      "pinyin": "pàng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "béo; mập"
+    },
+    {
+      "serial": 794,
+      "hanzi": "啤酒",
+      "sourceHanzi": "啤酒",
+      "pinyin": "píjiǔ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bia"
+    },
+    {
+      "serial": 795,
+      "hanzi": "平时",
+      "sourceHanzi": "平时",
+      "pinyin": "píngshí",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bình thường; thường ngày"
+    },
+    {
+      "serial": 796,
+      "hanzi": "瓶子",
+      "sourceHanzi": "瓶子",
+      "pinyin": "píngzi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "chai; lọ"
+    },
+    {
+      "serial": 797,
+      "hanzi": "其实",
+      "sourceHanzi": "其实",
+      "pinyin": "qíshí",
+      "sourcePartOfSpeech": "副",
+      "meaning": "thực ra"
+    },
+    {
+      "serial": 798,
+      "hanzi": "其他",
+      "sourceHanzi": "其他",
+      "pinyin": "qítā",
+      "sourcePartOfSpeech": "代",
+      "meaning": "khác; những cái khác"
+    },
+    {
+      "serial": 799,
+      "hanzi": "奇怪",
+      "sourceHanzi": "奇怪",
+      "pinyin": "qíguài",
+      "sourcePartOfSpeech": "形",
+      "meaning": "lạ; kỳ lạ"
+    },
+    {
+      "serial": 800,
+      "hanzi": "骑",
+      "sourceHanzi": "骑",
+      "pinyin": "qí",
+      "sourcePartOfSpeech": "动",
+      "meaning": "cưỡi; đi xe (xe đạp, xe máy)"
+    },
+    {
+      "serial": 801,
+      "hanzi": "起",
+      "sourceHanzi": "起",
+      "pinyin": "qǐ",
+      "sourcePartOfSpeech": "动、（量）",
+      "meaning": "dậy; đứng lên; nổi lên"
+    },
+    {
+      "serial": 802,
+      "hanzi": "起飞",
+      "sourceHanzi": "起飞",
+      "pinyin": "qǐfēi",
+      "sourcePartOfSpeech": "动",
+      "meaning": "cất cánh"
+    },
+    {
+      "serial": 803,
+      "hanzi": "汽车",
+      "sourceHanzi": "汽车",
+      "pinyin": "qìchē",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ô tô"
+    },
+    {
+      "serial": 804,
+      "hanzi": "铅笔",
+      "sourceHanzi": "铅笔",
+      "pinyin": "qiānbǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bút chì"
+    },
+    {
+      "serial": 805,
+      "hanzi": "前年",
+      "sourceHanzi": "前年",
+      "pinyin": "qiánnián",
+      "sourcePartOfSpeech": "名",
+      "meaning": "năm kia"
+    },
+    {
+      "serial": 806,
+      "hanzi": "前天",
+      "sourceHanzi": "前天",
+      "pinyin": "qiántiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hôm kia"
+    },
+    {
+      "serial": 807,
+      "hanzi": "清楚",
+      "sourceHanzi": "清楚",
+      "pinyin": "qīngchu",
+      "sourcePartOfSpeech": "形、动",
+      "meaning": "rõ; hiểu rõ"
+    },
+    {
+      "serial": 808,
+      "hanzi": "请假",
+      "sourceHanzi": "请假",
+      "pinyin": "qǐngjià",
+      "sourcePartOfSpeech": "动",
+      "meaning": "xin nghỉ phép"
+    },
+    {
+      "serial": 809,
+      "hanzi": "请客",
+      "sourceHanzi": "请客",
+      "pinyin": "qǐngkè",
+      "sourcePartOfSpeech": "动",
+      "meaning": "mời khách; đãi khách"
+    },
+    {
+      "serial": 810,
+      "hanzi": "秋天",
+      "sourceHanzi": "秋天",
+      "pinyin": "qiūtiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mùa thu"
+    },
+    {
+      "serial": 811,
+      "hanzi": "球场",
+      "sourceHanzi": "球场",
+      "pinyin": "qiúchǎng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "sân bóng"
+    },
+    {
+      "serial": 812,
+      "hanzi": "裙子",
+      "sourceHanzi": "裙子",
+      "pinyin": "qúnzi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "váy; chân váy"
+    },
+    {
+      "serial": 813,
+      "hanzi": "然后",
+      "sourceHanzi": "然后",
+      "pinyin": "ránhòu",
+      "sourcePartOfSpeech": "连",
+      "meaning": "sau đó; rồi"
+    },
+    {
+      "serial": 814,
+      "hanzi": "热情",
+      "sourceHanzi": "热情",
+      "pinyin": "rèqíng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "nhiệt tình; niềm nở"
+    },
+    {
+      "serial": 815,
+      "hanzi": "认得",
+      "sourceHanzi": "认得",
+      "pinyin": "rènde",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nhận ra; biết (người hoặc chữ)"
+    },
+    {
+      "serial": 816,
+      "hanzi": "认为",
+      "sourceHanzi": "认为",
+      "pinyin": "rènwéi",
+      "sourcePartOfSpeech": "动",
+      "meaning": "cho rằng; nghĩ rằng"
+    },
+    {
+      "serial": 817,
+      "hanzi": "认真",
+      "sourceHanzi": "认真",
+      "pinyin": "rènzhēn",
+      "sourcePartOfSpeech": "形",
+      "meaning": "nghiêm túc; chăm chú"
+    },
+    {
+      "serial": 818,
+      "hanzi": "容易",
+      "sourceHanzi": "容易",
+      "pinyin": "róngyì",
+      "sourcePartOfSpeech": "形",
+      "meaning": "dễ; dễ dàng"
+    },
+    {
+      "serial": 819,
+      "hanzi": "如果",
+      "sourceHanzi": "如果",
+      "pinyin": "rúguǒ",
+      "sourcePartOfSpeech": "连",
+      "meaning": "nếu"
+    },
+    {
+      "serial": 820,
+      "hanzi": "伞",
+      "sourceHanzi": "伞",
+      "pinyin": "sǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ô; dù"
+    },
+    {
+      "serial": 821,
+      "hanzi": "扫",
+      "sourceHanzi": "扫",
+      "pinyin": "sǎo",
+      "sourcePartOfSpeech": "动",
+      "meaning": "quét"
+    },
+    {
+      "serial": 822,
+      "hanzi": "沙发",
+      "sourceHanzi": "沙发",
+      "pinyin": "shāfā",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ghế sofa"
+    },
+    {
+      "serial": 823,
+      "hanzi": "山",
+      "sourceHanzi": "山",
+      "pinyin": "shān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "núi"
+    },
+    {
+      "serial": 824,
+      "hanzi": "上衣",
+      "sourceHanzi": "上衣",
+      "pinyin": "shàngyī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "áo; áo mặc phần trên"
+    },
+    {
+      "serial": 825,
+      "hanzi": "勺子",
+      "sourceHanzi": "勺子",
+      "pinyin": "sháozi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thìa; muỗng"
+    },
+    {
+      "serial": 826,
+      "hanzi": "身边",
+      "sourceHanzi": "身边",
+      "pinyin": "shēnbiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bên cạnh; bên mình"
+    },
+    {
+      "serial": 827,
+      "hanzi": "身高",
+      "sourceHanzi": "身高",
+      "pinyin": "shēngāo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "chiều cao (cơ thể)"
+    },
+    {
+      "serial": 828,
+      "hanzi": "生活",
+      "sourceHanzi": "生活",
+      "pinyin": "shēnghuó",
+      "sourcePartOfSpeech": "名、动",
+      "meaning": "cuộc sống; sinh sống"
+    },
+    {
+      "serial": 829,
+      "hanzi": "生气",
+      "sourceHanzi": "生气",
+      "pinyin": "shēngqì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tức giận; giận"
+    },
+    {
+      "serial": 830,
+      "hanzi": "声",
+      "sourceHanzi": "声",
+      "pinyin": "shēng",
+      "sourcePartOfSpeech": "名、量",
+      "meaning": "tiếng; tiếng kêu; lượt phát tiếng"
+    },
+    {
+      "serial": 831,
+      "hanzi": "声音",
+      "sourceHanzi": "声音",
+      "pinyin": "shēngyīn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "âm thanh; giọng nói"
+    },
+    {
+      "serial": 832,
+      "hanzi": "世界",
+      "sourceHanzi": "世界",
+      "pinyin": "shìjiè",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thế giới"
+    },
+    {
+      "serial": 833,
+      "hanzi": "市",
+      "sourceHanzi": "市",
+      "pinyin": "shì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thành phố; đô thị"
+    },
+    {
+      "serial": 834,
+      "hanzi": "试",
+      "sourceHanzi": "试",
+      "pinyin": "shì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "thử"
+    },
+    {
+      "serial": 835,
+      "hanzi": "室",
+      "sourceHanzi": "室",
+      "pinyin": "shì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phòng; buồng"
+    },
+    {
+      "serial": 836,
+      "hanzi": "收",
+      "sourceHanzi": "收",
+      "pinyin": "shōu",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nhận; thu; cất"
+    },
+    {
+      "serial": 837,
+      "hanzi": "收到",
+      "sourceHanzi": "收到",
+      "pinyin": "shōudào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nhận được"
+    },
+    {
+      "serial": 838,
+      "hanzi": "受",
+      "sourceHanzi": "受",
+      "pinyin": "shòu",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chịu; nhận"
+    },
+    {
+      "serial": 839,
+      "hanzi": "受到",
+      "sourceHanzi": "受到",
+      "pinyin": "shòudào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chịu; nhận được; được (tác động)"
+    },
+    {
+      "serial": 840,
+      "hanzi": "瘦",
+      "sourceHanzi": "瘦",
+      "pinyin": "shòu",
+      "sourcePartOfSpeech": "形",
+      "meaning": "gầy; ốm"
+    },
+    {
+      "serial": 841,
+      "hanzi": "叔叔",
+      "sourceHanzi": "叔叔",
+      "pinyin": "shūshu",
+      "sourcePartOfSpeech": "名",
+      "meaning": "chú; bác trai"
+    },
+    {
+      "serial": 842,
+      "hanzi": "树",
+      "sourceHanzi": "树",
+      "pinyin": "shù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cây"
+    },
+    {
+      "serial": 843,
+      "hanzi": "数学",
+      "sourceHanzi": "数学",
+      "pinyin": "shùxué",
+      "sourcePartOfSpeech": "名",
+      "meaning": "toán học"
+    },
+    {
+      "serial": 844,
+      "hanzi": "刷",
+      "sourceHanzi": "刷",
+      "pinyin": "shuā",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chải; cọ; quét"
+    },
+    {
+      "serial": 845,
+      "hanzi": "双",
+      "sourceHanzi": "双",
+      "pinyin": "shuāng",
+      "sourcePartOfSpeech": "量",
+      "meaning": "đôi; cặp (lượng từ)"
+    },
+    {
+      "serial": 846,
+      "hanzi": "水平",
+      "sourceHanzi": "水平",
+      "pinyin": "shuǐpíng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trình độ; mức độ"
+    },
+    {
+      "serial": 847,
+      "hanzi": "司机",
+      "sourceHanzi": "司机",
+      "pinyin": "sījī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "tài xế; lái xe"
+    },
+    {
+      "serial": 848,
+      "hanzi": "四季",
+      "sourceHanzi": "四季",
+      "pinyin": "sìjì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bốn mùa"
+    },
+    {
+      "serial": 849,
+      "hanzi": "太阳",
+      "sourceHanzi": "太阳",
+      "pinyin": "tàiyáng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mặt trời"
+    },
+    {
+      "serial": 850,
+      "hanzi": "糖",
+      "sourceHanzi": "糖",
+      "pinyin": "táng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đường; kẹo"
+    },
+    {
+      "serial": 851,
+      "hanzi": "特别",
+      "sourceHanzi": "特别",
+      "pinyin": "tèbié",
+      "sourcePartOfSpeech": "形、副",
+      "meaning": "đặc biệt; rất; hết sức"
+    },
+    {
+      "serial": 852,
+      "hanzi": "提高",
+      "sourceHanzi": "提高",
+      "pinyin": "tígāo",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nâng cao; tăng lên"
+    },
+    {
+      "serial": 853,
+      "hanzi": "体育",
+      "sourceHanzi": "体育",
+      "pinyin": "tǐyù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thể dục; thể thao"
+    },
+    {
+      "serial": 854,
+      "hanzi": "体育馆",
+      "sourceHanzi": "体育馆",
+      "pinyin": "tǐyùguǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "nhà thi đấu; nhà thể thao"
+    },
+    {
+      "serial": 855,
+      "hanzi": "甜",
+      "sourceHanzi": "甜",
+      "pinyin": "tián",
+      "sourcePartOfSpeech": "形",
+      "meaning": "ngọt"
+    },
+    {
+      "serial": 856,
+      "hanzi": "跳",
+      "sourceHanzi": "跳",
+      "pinyin": "tiào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nhảy"
+    },
+    {
+      "serial": 857,
+      "hanzi": "听说",
+      "sourceHanzi": "听说",
+      "pinyin": "tīngshuō",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nghe nói"
+    },
+    {
+      "serial": 858,
+      "hanzi": "挺",
+      "sourceHanzi": "挺",
+      "pinyin": "tǐng",
+      "sourcePartOfSpeech": "副、（动）",
+      "meaning": "khá; rất (nhấn mạnh mức độ)"
+    },
+    {
+      "serial": 859,
+      "hanzi": "同事",
+      "sourceHanzi": "同事",
+      "pinyin": "tóngshì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đồng nghiệp"
+    },
+    {
+      "serial": 860,
+      "hanzi": "同意",
+      "sourceHanzi": "同意",
+      "pinyin": "tóngyì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đồng ý"
+    },
+    {
+      "serial": 861,
+      "hanzi": "头发",
+      "sourceHanzi": "头发",
+      "pinyin": "tóufa",
+      "sourcePartOfSpeech": "名",
+      "meaning": "tóc"
+    },
+    {
+      "serial": 862,
+      "hanzi": "突然",
+      "sourceHanzi": "突然",
+      "pinyin": "tūrán",
+      "sourcePartOfSpeech": "形",
+      "meaning": "đột nhiên; bất ngờ"
+    },
+    {
+      "serial": 863,
+      "hanzi": "图书馆",
+      "sourceHanzi": "图书馆",
+      "pinyin": "túshūguǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thư viện"
+    },
+    {
+      "serial": 864,
+      "hanzi": "腿",
+      "sourceHanzi": "腿",
+      "pinyin": "tuǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "chân; cẳng chân"
+    },
+    {
+      "serial": 865,
+      "hanzi": "外地",
+      "sourceHanzi": "外地",
+      "pinyin": "wàidì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "nơi khác; địa phương khác"
+    },
+    {
+      "serial": 866,
+      "hanzi": "外卖",
+      "sourceHanzi": "外卖",
+      "pinyin": "wàimài",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "đồ ăn giao tận nơi; bán mang đi"
+    },
+    {
+      "serial": 867,
+      "hanzi": "外语",
+      "sourceHanzi": "外语",
+      "pinyin": "wàiyǔ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ngoại ngữ"
+    },
+    {
+      "serial": 868,
+      "hanzi": "完成",
+      "sourceHanzi": "完成",
+      "pinyin": "wánchéng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "hoàn thành"
+    },
+    {
+      "serial": 869,
+      "hanzi": "晚点",
+      "sourceHanzi": "晚点",
+      "pinyin": "wǎndiǎn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đến muộn; trễ giờ (tàu, xe, chuyến bay)"
+    },
+    {
+      "serial": 870,
+      "hanzi": "晚会",
+      "sourceHanzi": "晚会",
+      "pinyin": "wǎnhuì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "liên hoan buổi tối; đêm hội"
+    },
+    {
+      "serial": 871,
+      "hanzi": "碗",
+      "sourceHanzi": "碗",
+      "pinyin": "wǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bát; chén"
+    },
+    {
+      "serial": 872,
+      "hanzi": "网球",
+      "sourceHanzi": "网球",
+      "pinyin": "wǎngqiú",
+      "sourcePartOfSpeech": "名",
+      "meaning": "quần vợt; tennis"
+    },
+    {
+      "serial": 873,
+      "hanzi": "网站",
+      "sourceHanzi": "网站",
+      "pinyin": "wǎngzhàn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trang web"
+    },
+    {
+      "serial": 874,
+      "hanzi": "忘记",
+      "sourceHanzi": "忘记",
+      "pinyin": "wàngjì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "quên"
+    },
+    {
+      "serial": 875,
+      "hanzi": "卫生间",
+      "sourceHanzi": "卫生间",
+      "pinyin": "wèishēngjiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "nhà vệ sinh"
+    },
+    {
+      "serial": 876,
+      "hanzi": "为",
+      "sourceHanzi": "为",
+      "pinyin": "wèi",
+      "sourcePartOfSpeech": "介",
+      "meaning": "vì; cho; thay cho"
+    },
+    {
+      "serial": 877,
+      "hanzi": "为了",
+      "sourceHanzi": "为了",
+      "pinyin": "wèile",
+      "sourcePartOfSpeech": "介",
+      "meaning": "để; vì mục đích"
+    },
+    {
+      "serial": 878,
+      "hanzi": "文化",
+      "sourceHanzi": "文化",
+      "pinyin": "wénhuà",
+      "sourcePartOfSpeech": "名",
+      "meaning": "văn hóa"
+    },
+    {
+      "serial": 879,
+      "hanzi": "屋子",
+      "sourceHanzi": "屋子",
+      "pinyin": "wūzi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phòng; căn nhà"
+    },
+    {
+      "serial": 880,
+      "hanzi": "西",
+      "sourceHanzi": "西",
+      "pinyin": "xī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phía tây"
+    },
+    {
+      "serial": 881,
+      "hanzi": "西北",
+      "sourceHanzi": "西北",
+      "pinyin": "xīběi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phía tây bắc"
+    },
+    {
+      "serial": 882,
+      "hanzi": "西方",
+      "sourceHanzi": "西方",
+      "pinyin": "xīfāng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phương tây; phía tây"
+    },
+    {
+      "serial": 883,
+      "hanzi": "西瓜",
+      "sourceHanzi": "西瓜",
+      "pinyin": "xīguā",
+      "sourcePartOfSpeech": "名",
+      "meaning": "dưa hấu"
+    },
+    {
+      "serial": 884,
+      "hanzi": "西南",
+      "sourceHanzi": "西南",
+      "pinyin": "xīnán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "phía tây nam"
+    },
+    {
+      "serial": 885,
+      "hanzi": "习惯",
+      "sourceHanzi": "习惯",
+      "pinyin": "xíguàn",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "quen; thói quen"
+    },
+    {
+      "serial": 886,
+      "hanzi": "洗衣机",
+      "sourceHanzi": "洗衣机",
+      "pinyin": "xǐyījī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "máy giặt"
+    },
+    {
+      "serial": 887,
+      "hanzi": "洗澡",
+      "sourceHanzi": "洗澡",
+      "pinyin": "xǐzǎo",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tắm"
+    },
+    {
+      "serial": 888,
+      "hanzi": "喜爱",
+      "sourceHanzi": "喜爱",
+      "pinyin": "xǐ’ài",
+      "sourcePartOfSpeech": "动",
+      "meaning": "yêu thích"
+    },
+    {
+      "serial": 889,
+      "hanzi": "夏天",
+      "sourceHanzi": "夏天",
+      "pinyin": "xiàtiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mùa hè"
+    },
+    {
+      "serial": 890,
+      "hanzi": "先",
+      "sourceHanzi": "先",
+      "pinyin": "xiān",
+      "sourcePartOfSpeech": "副",
+      "meaning": "trước; trước tiên"
+    },
+    {
+      "serial": 891,
+      "hanzi": "相信",
+      "sourceHanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tin; tin tưởng"
+    },
+    {
+      "serial": 892,
+      "hanzi": "香蕉",
+      "sourceHanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "sourcePartOfSpeech": "名",
+      "meaning": "chuối"
+    },
+    {
+      "serial": 893,
+      "hanzi": "箱子",
+      "sourceHanzi": "箱子",
+      "pinyin": "xiāngzi",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hòm; hộp; va li"
+    },
+    {
+      "serial": 894,
+      "hanzi": "向",
+      "sourceHanzi": "向",
+      "pinyin": "xiàng",
+      "sourcePartOfSpeech": "动、介",
+      "meaning": "hướng về; về phía"
+    },
+    {
+      "serial": 895,
+      "hanzi": "相机",
+      "sourceHanzi": "相机",
+      "pinyin": "xiàngjī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "máy ảnh"
+    },
+    {
+      "serial": 896,
+      "hanzi": "像",
+      "sourceHanzi": "像",
+      "pinyin": "xiàng",
+      "sourcePartOfSpeech": "动、（副）、（名）",
+      "meaning": "giống; giống như"
+    },
+    {
+      "serial": 897,
+      "hanzi": "小区",
+      "sourceHanzi": "小区",
+      "pinyin": "xiǎoqū",
+      "sourcePartOfSpeech": "名",
+      "meaning": "khu dân cư"
+    },
+    {
+      "serial": 898,
+      "hanzi": "小心",
+      "sourceHanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "sourcePartOfSpeech": "动、形",
+      "meaning": "cẩn thận; coi chừng"
+    },
+    {
+      "serial": 899,
+      "hanzi": "校园",
+      "sourceHanzi": "校园",
+      "pinyin": "xiàoyuán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "khuôn viên trường"
+    },
+    {
+      "serial": 900,
+      "hanzi": "校长",
+      "sourceHanzi": "校长",
+      "pinyin": "xiàozhǎng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hiệu trưởng"
+    },
+    {
+      "serial": 901,
+      "hanzi": "鞋",
+      "sourceHanzi": "鞋",
+      "pinyin": "xié",
+      "sourcePartOfSpeech": "名",
+      "meaning": "giày"
+    },
+    {
+      "serial": 902,
+      "hanzi": "心里",
+      "sourceHanzi": "心里",
+      "pinyin": "xīnlǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trong lòng; trong tâm trí"
+    },
+    {
+      "serial": 903,
+      "hanzi": "新年",
+      "sourceHanzi": "新年",
+      "pinyin": "xīnnián",
+      "sourcePartOfSpeech": "名",
+      "meaning": "năm mới"
+    },
+    {
+      "serial": 904,
+      "hanzi": "新闻",
+      "sourceHanzi": "新闻",
+      "pinyin": "xīnwén",
+      "sourcePartOfSpeech": "名",
+      "meaning": "tin tức; thời sự"
+    },
+    {
+      "serial": 905,
+      "hanzi": "新鲜",
+      "sourceHanzi": "新鲜",
+      "pinyin": "xīnxiān",
+      "sourcePartOfSpeech": "形",
+      "meaning": "tươi; mới mẻ"
+    },
+    {
+      "serial": 906,
+      "hanzi": "信",
+      "sourceHanzi": "信",
+      "pinyin": "xìn",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "tin; thư"
+    },
+    {
+      "serial": 907,
+      "hanzi": "信用卡",
+      "sourceHanzi": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thẻ tín dụng"
+    },
+    {
+      "serial": 908,
+      "hanzi": "行",
+      "sourceHanzi": "行",
+      "pinyin": "xíng",
+      "sourcePartOfSpeech": "动、形",
+      "meaning": "được; ổn; có thể"
+    },
+    {
+      "serial": 909,
+      "hanzi": "行李",
+      "sourceHanzi": "行李",
+      "pinyin": "xíngli",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hành lý"
+    },
+    {
+      "serial": 910,
+      "hanzi": "兴趣",
+      "sourceHanzi": "兴趣",
+      "pinyin": "xìngqù",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hứng thú; sở thích"
+    },
+    {
+      "serial": 911,
+      "hanzi": "休假",
+      "sourceHanzi": "休假",
+      "pinyin": "xiūjià",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nghỉ phép"
+    },
+    {
+      "serial": 912,
+      "hanzi": "需要",
+      "sourceHanzi": "需要",
+      "pinyin": "xūyào",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "cần; nhu cầu"
+    },
+    {
+      "serial": 913,
+      "hanzi": "选",
+      "sourceHanzi": "选",
+      "pinyin": "xuǎn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chọn"
+    },
+    {
+      "serial": 914,
+      "hanzi": "选择",
+      "sourceHanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "sourcePartOfSpeech": "动",
+      "meaning": "lựa chọn"
+    },
+    {
+      "serial": 915,
+      "hanzi": "学期",
+      "sourceHanzi": "学期",
+      "pinyin": "xuéqī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "học kỳ"
+    },
+    {
+      "serial": 916,
+      "hanzi": "牙",
+      "sourceHanzi": "牙",
+      "pinyin": "yá",
+      "sourcePartOfSpeech": "名",
+      "meaning": "răng"
+    },
+    {
+      "serial": 917,
+      "hanzi": "牙刷",
+      "sourceHanzi": "牙刷",
+      "pinyin": "yáshuā",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bàn chải đánh răng"
+    },
+    {
+      "serial": 918,
+      "hanzi": "羊",
+      "sourceHanzi": "羊",
+      "pinyin": "yáng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cừu; dê"
+    },
+    {
+      "serial": 919,
+      "hanzi": "养",
+      "sourceHanzi": "养",
+      "pinyin": "yǎng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nuôi; chăm nuôi"
+    },
+    {
+      "serial": 920,
+      "hanzi": "要求",
+      "sourceHanzi": "要求",
+      "pinyin": "yāoqiú",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "yêu cầu; đòi hỏi"
+    },
+    {
+      "serial": 921,
+      "hanzi": "页",
+      "sourceHanzi": "页",
+      "pinyin": "yè",
+      "sourcePartOfSpeech": "量",
+      "meaning": "trang (lượng từ)"
+    },
+    {
+      "serial": 922,
+      "hanzi": "一般",
+      "sourceHanzi": "一般",
+      "pinyin": "yìbān",
+      "sourcePartOfSpeech": "形",
+      "meaning": "bình thường; thông thường; chung"
+    },
+    {
+      "serial": 923,
+      "hanzi": "一边",
+      "sourceHanzi": "一边",
+      "pinyin": "yìbiān",
+      "sourcePartOfSpeech": "副",
+      "meaning": "vừa... vừa... (làm hai việc đồng thời)"
+    },
+    {
+      "serial": 924,
+      "hanzi": "一定",
+      "sourceHanzi": "一定",
+      "pinyin": "yídìng",
+      "sourcePartOfSpeech": "形、副",
+      "meaning": "nhất định; chắc chắn"
+    },
+    {
+      "serial": 925,
+      "hanzi": "一共",
+      "sourceHanzi": "一共",
+      "pinyin": "yígòng",
+      "sourcePartOfSpeech": "副",
+      "meaning": "tổng cộng"
+    },
+    {
+      "serial": 926,
+      "hanzi": "一块儿",
+      "sourceHanzi": "一块儿",
+      "pinyin": "yíkuàir",
+      "sourcePartOfSpeech": "名、副",
+      "meaning": "cùng nhau; một chỗ"
+    },
+    {
+      "serial": 927,
+      "hanzi": "一样",
+      "sourceHanzi": "一样",
+      "pinyin": "yíyàng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "giống nhau"
+    },
+    {
+      "serial": 928,
+      "hanzi": "一直",
+      "sourceHanzi": "一直",
+      "pinyin": "yìzhí",
+      "sourcePartOfSpeech": "副",
+      "meaning": "luôn; suốt; liên tục"
+    },
+    {
+      "serial": 929,
+      "hanzi": "以后",
+      "sourceHanzi": "以后",
+      "pinyin": "yǐhòu",
+      "sourcePartOfSpeech": "名",
+      "meaning": "sau này; về sau; sau khi"
+    },
+    {
+      "serial": 930,
+      "hanzi": "以前",
+      "sourceHanzi": "以前",
+      "pinyin": "yǐqián",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trước đây; trước khi"
+    },
+    {
+      "serial": 931,
+      "hanzi": "以上",
+      "sourceHanzi": "以上",
+      "pinyin": "yǐshàng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trở lên; phía trên"
+    },
+    {
+      "serial": 932,
+      "hanzi": "以外",
+      "sourceHanzi": "以外",
+      "pinyin": "yǐwài",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ngoài; bên ngoài"
+    },
+    {
+      "serial": 933,
+      "hanzi": "以为",
+      "sourceHanzi": "以为",
+      "pinyin": "yǐwéi",
+      "sourcePartOfSpeech": "动",
+      "meaning": "tưởng rằng"
+    },
+    {
+      "serial": 934,
+      "hanzi": "以下",
+      "sourceHanzi": "以下",
+      "pinyin": "yǐxià",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trở xuống; phía dưới"
+    },
+    {
+      "serial": 935,
+      "hanzi": "音乐",
+      "sourceHanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "sourcePartOfSpeech": "名",
+      "meaning": "âm nhạc"
+    },
+    {
+      "serial": 936,
+      "hanzi": "银行",
+      "sourceHanzi": "银行",
+      "pinyin": "yínháng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ngân hàng"
+    },
+    {
+      "serial": 937,
+      "hanzi": "银行卡",
+      "sourceHanzi": "银行卡",
+      "pinyin": "yínhángkǎ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thẻ ngân hàng"
+    },
+    {
+      "serial": 938,
+      "hanzi": "饮料",
+      "sourceHanzi": "饮料",
+      "pinyin": "yǐnliào",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đồ uống"
+    },
+    {
+      "serial": 939,
+      "hanzi": "应该",
+      "sourceHanzi": "应该",
+      "pinyin": "yīnggāi",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nên; cần phải"
+    },
+    {
+      "serial": 940,
+      "hanzi": "影响",
+      "sourceHanzi": "影响",
+      "pinyin": "yǐngxiǎng",
+      "sourcePartOfSpeech": "动、名",
+      "meaning": "ảnh hưởng; sự ảnh hưởng"
+    },
+    {
+      "serial": 941,
+      "hanzi": "用",
+      "sourceHanzi": "用",
+      "pinyin": "yòng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "dùng; sử dụng"
+    },
+    {
+      "serial": 942,
+      "hanzi": "邮件",
+      "sourceHanzi": "邮件",
+      "pinyin": "yóujiàn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "thư; thư điện tử; bưu phẩm"
+    },
+    {
+      "serial": 943,
+      "hanzi": "邮箱",
+      "sourceHanzi": "邮箱",
+      "pinyin": "yóuxiāng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "hộp thư; hộp thư điện tử"
+    },
+    {
+      "serial": 944,
+      "hanzi": "游客",
+      "sourceHanzi": "游客",
+      "pinyin": "yóukè",
+      "sourcePartOfSpeech": "名",
+      "meaning": "du khách"
+    },
+    {
+      "serial": 945,
+      "hanzi": "游戏",
+      "sourceHanzi": "游戏",
+      "pinyin": "yóuxì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "trò chơi"
+    },
+    {
+      "serial": 946,
+      "hanzi": "有关",
+      "sourceHanzi": "有关",
+      "pinyin": "yǒuguān",
+      "sourcePartOfSpeech": "动、介",
+      "meaning": "có liên quan; về"
+    },
+    {
+      "serial": 947,
+      "hanzi": "有名",
+      "sourceHanzi": "有名",
+      "pinyin": "yǒumíng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "nổi tiếng"
+    },
+    {
+      "serial": 948,
+      "hanzi": "有用",
+      "sourceHanzi": "有用",
+      "pinyin": "yǒuyòng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "có ích; hữu dụng"
+    },
+    {
+      "serial": 949,
+      "hanzi": "又",
+      "sourceHanzi": "又",
+      "pinyin": "yòu",
+      "sourcePartOfSpeech": "副",
+      "meaning": "lại; vừa... vừa..."
+    },
+    {
+      "serial": 950,
+      "hanzi": "羽毛球",
+      "sourceHanzi": "羽毛球",
+      "pinyin": "yǔmáoqiú",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cầu lông"
+    },
+    {
+      "serial": 951,
+      "hanzi": "雨衣",
+      "sourceHanzi": "雨衣",
+      "pinyin": "yǔyī",
+      "sourcePartOfSpeech": "名",
+      "meaning": "áo mưa"
+    },
+    {
+      "serial": 952,
+      "hanzi": "语言",
+      "sourceHanzi": "语言",
+      "pinyin": "yǔyán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ngôn ngữ"
+    },
+    {
+      "serial": 953,
+      "hanzi": "遇到",
+      "sourceHanzi": "遇到",
+      "pinyin": "yùdào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "gặp phải; gặp được"
+    },
+    {
+      "serial": 954,
+      "hanzi": "遇见",
+      "sourceHanzi": "遇见",
+      "pinyin": "yùjiàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "gặp; gặp gỡ"
+    },
+    {
+      "serial": 955,
+      "hanzi": "园",
+      "sourceHanzi": "园",
+      "pinyin": "yuán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "vườn; công viên"
+    },
+    {
+      "serial": 956,
+      "hanzi": "员",
+      "sourceHanzi": "员",
+      "pinyin": "yuán",
+      "sourcePartOfSpeech": "后缀",
+      "meaning": "viên; người (hậu tố chỉ người)"
+    },
+    {
+      "serial": 957,
+      "hanzi": "愿意",
+      "sourceHanzi": "愿意",
+      "pinyin": "yuànyì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "sẵn lòng; bằng lòng"
+    },
+    {
+      "serial": 958,
+      "hanzi": "月亮",
+      "sourceHanzi": "月亮",
+      "pinyin": "yuèliang",
+      "sourcePartOfSpeech": "名",
+      "meaning": "mặt trăng"
+    },
+    {
+      "serial": 959,
+      "hanzi": "越",
+      "sourceHanzi": "越",
+      "pinyin": "yuè",
+      "sourcePartOfSpeech": "副",
+      "meaning": "càng (chỉ mức độ tăng)"
+    },
+    {
+      "serial": 960,
+      "hanzi": "运动会",
+      "sourceHanzi": "运动会",
+      "pinyin": "yùndònghuì",
+      "sourcePartOfSpeech": "名",
+      "meaning": "đại hội thể thao"
+    },
+    {
+      "serial": 961,
+      "hanzi": "运动员",
+      "sourceHanzi": "运动员",
+      "pinyin": "yùndòngyuán",
+      "sourcePartOfSpeech": "名",
+      "meaning": "vận động viên"
+    },
+    {
+      "serial": 962,
+      "hanzi": "咱们",
+      "sourceHanzi": "咱们",
+      "pinyin": "zánmen",
+      "sourcePartOfSpeech": "代",
+      "meaning": "chúng ta; chúng mình (gồm người nghe)"
+    },
+    {
+      "serial": 963,
+      "hanzi": "脏",
+      "sourceHanzi": "脏",
+      "pinyin": "zāng",
+      "sourcePartOfSpeech": "形",
+      "meaning": "bẩn; dơ"
+    },
+    {
+      "serial": 964,
+      "hanzi": "怎么办",
+      "sourceHanzi": "怎么办",
+      "pinyin": "zěnme bàn",
+      "sourcePartOfSpeech": "",
+      "meaning": "làm thế nào; làm sao đây"
+    },
+    {
+      "serial": 965,
+      "hanzi": "怎样",
+      "sourceHanzi": "怎样",
+      "pinyin": "zěnyàng",
+      "sourcePartOfSpeech": "代",
+      "meaning": "như thế nào; ra sao"
+    },
+    {
+      "serial": 966,
+      "hanzi": "站",
+      "sourceHanzi": "站2",
+      "pinyin": "zhàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "đứng"
+    },
+    {
+      "serial": 967,
+      "hanzi": "张",
+      "sourceHanzi": "张",
+      "pinyin": "zhāng",
+      "sourcePartOfSpeech": "动、量",
+      "meaning": "giương; mở; tờ (lượng từ cho giấy, ảnh)"
+    },
+    {
+      "serial": 968,
+      "hanzi": "长",
+      "sourceHanzi": "长",
+      "pinyin": "zhǎng",
+      "sourcePartOfSpeech": "动、后缀",
+      "meaning": "lớn lên; mọc; trưởng (hậu tố chức danh)"
+    },
+    {
+      "serial": 969,
+      "hanzi": "着急",
+      "sourceHanzi": "着急",
+      "pinyin": "zháojí",
+      "sourcePartOfSpeech": "形",
+      "meaning": "lo lắng; sốt ruột"
+    },
+    {
+      "serial": 970,
+      "hanzi": "照",
+      "sourceHanzi": "照",
+      "pinyin": "zhào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chiếu; chụp; soi; theo"
+    },
+    {
+      "serial": 971,
+      "hanzi": "照顾",
+      "sourceHanzi": "照顾",
+      "pinyin": "zhàogù",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chăm sóc"
+    },
+    {
+      "serial": 972,
+      "hanzi": "照片",
+      "sourceHanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ảnh; tấm ảnh"
+    },
+    {
+      "serial": 973,
+      "hanzi": "照相",
+      "sourceHanzi": "照相",
+      "pinyin": "zhàoxiàng",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chụp ảnh"
+    },
+    {
+      "serial": 974,
+      "hanzi": "直到",
+      "sourceHanzi": "直到",
+      "pinyin": "zhídào",
+      "sourcePartOfSpeech": "动",
+      "meaning": "cho đến; mãi đến"
+    },
+    {
+      "serial": 975,
+      "hanzi": "只",
+      "sourceHanzi": "只",
+      "pinyin": "zhǐ",
+      "sourcePartOfSpeech": "副",
+      "meaning": "chỉ"
+    },
+    {
+      "serial": 976,
+      "hanzi": "只能",
+      "sourceHanzi": "只能",
+      "pinyin": "zhǐ néng",
+      "sourcePartOfSpeech": "",
+      "meaning": "chỉ có thể; chỉ đành"
+    },
+    {
+      "serial": 977,
+      "hanzi": "只是",
+      "sourceHanzi": "只是",
+      "pinyin": "zhǐshì",
+      "sourcePartOfSpeech": "副、连",
+      "meaning": "chỉ là; có điều"
+    },
+    {
+      "serial": 978,
+      "hanzi": "只要",
+      "sourceHanzi": "只要",
+      "pinyin": "zhǐyào",
+      "sourcePartOfSpeech": "连",
+      "meaning": "chỉ cần"
+    },
+    {
+      "serial": 979,
+      "hanzi": "只有",
+      "sourceHanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "sourcePartOfSpeech": "连",
+      "meaning": "chỉ có"
+    },
+    {
+      "serial": 980,
+      "hanzi": "纸",
+      "sourceHanzi": "纸",
+      "pinyin": "zhǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "giấy"
+    },
+    {
+      "serial": 981,
+      "hanzi": "中",
+      "sourceHanzi": "中",
+      "pinyin": "zhōng",
+      "sourcePartOfSpeech": "名",
+      "meaning": "giữa; trong; trung"
+    },
+    {
+      "serial": 982,
+      "hanzi": "中间",
+      "sourceHanzi": "中间",
+      "pinyin": "zhōngjiān",
+      "sourcePartOfSpeech": "名",
+      "meaning": "ở giữa; khoảng giữa"
+    },
+    {
+      "serial": 983,
+      "hanzi": "终于",
+      "sourceHanzi": "终于",
+      "pinyin": "zhōngyú",
+      "sourcePartOfSpeech": "副",
+      "meaning": "cuối cùng (sau chờ đợi hoặc nỗ lực)"
+    },
+    {
+      "serial": 984,
+      "hanzi": "种",
+      "sourceHanzi": "种",
+      "pinyin": "zhǒng",
+      "sourcePartOfSpeech": "量",
+      "meaning": "loại; giống (lượng từ)"
+    },
+    {
+      "serial": 985,
+      "hanzi": "重要",
+      "sourceHanzi": "重要",
+      "pinyin": "zhòngyào",
+      "sourcePartOfSpeech": "形",
+      "meaning": "quan trọng"
+    },
+    {
+      "serial": 986,
+      "hanzi": "周末",
+      "sourceHanzi": "周末",
+      "pinyin": "zhōumò",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cuối tuần"
+    },
+    {
+      "serial": 987,
+      "hanzi": "主要",
+      "sourceHanzi": "主要",
+      "pinyin": "zhǔyào",
+      "sourcePartOfSpeech": "形",
+      "meaning": "chủ yếu; chính"
+    },
+    {
+      "serial": 988,
+      "hanzi": "住院",
+      "sourceHanzi": "住院",
+      "pinyin": "zhùyuàn",
+      "sourcePartOfSpeech": "动",
+      "meaning": "nằm viện; nhập viện"
+    },
+    {
+      "serial": 989,
+      "hanzi": "注意",
+      "sourceHanzi": "注意",
+      "pinyin": "zhùyì",
+      "sourcePartOfSpeech": "动",
+      "meaning": "chú ý"
+    },
+    {
+      "serial": 990,
+      "hanzi": "子",
+      "sourceHanzi": "子",
+      "pinyin": "zi",
+      "sourcePartOfSpeech": "后缀",
+      "meaning": "hậu tố tạo danh từ, như trong 桌子"
+    },
+    {
+      "serial": 991,
+      "hanzi": "自行车",
+      "sourceHanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "sourcePartOfSpeech": "名",
+      "meaning": "xe đạp"
+    },
+    {
+      "serial": 992,
+      "hanzi": "字典",
+      "sourceHanzi": "字典",
+      "pinyin": "zìdiǎn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "từ điển chữ Hán"
+    },
+    {
+      "serial": 993,
+      "hanzi": "总",
+      "sourceHanzi": "总",
+      "pinyin": "zǒng",
+      "sourcePartOfSpeech": "副、（动、形）",
+      "meaning": "luôn; cứ; dù sao"
+    },
+    {
+      "serial": 994,
+      "hanzi": "总是",
+      "sourceHanzi": "总是",
+      "pinyin": "zǒngshì",
+      "sourcePartOfSpeech": "副",
+      "meaning": "luôn luôn"
+    },
+    {
+      "serial": 995,
+      "hanzi": "嘴",
+      "sourceHanzi": "嘴",
+      "pinyin": "zuǐ",
+      "sourcePartOfSpeech": "名",
+      "meaning": "miệng"
+    },
+    {
+      "serial": 996,
+      "hanzi": "最好",
+      "sourceHanzi": "最好",
+      "pinyin": "zuìhǎo",
+      "sourcePartOfSpeech": "副",
+      "meaning": "tốt nhất; nên"
+    },
+    {
+      "serial": 997,
+      "hanzi": "最后",
+      "sourceHanzi": "最后",
+      "pinyin": "zuìhòu",
+      "sourcePartOfSpeech": "名",
+      "meaning": "cuối cùng; sau cùng"
+    },
+    {
+      "serial": 998,
+      "hanzi": "最近",
+      "sourceHanzi": "最近",
+      "pinyin": "zuìjìn",
+      "sourcePartOfSpeech": "名",
+      "meaning": "gần đây; thời gian gần nhất"
+    },
+    {
+      "serial": 999,
+      "hanzi": "作业",
+      "sourceHanzi": "作业",
+      "pinyin": "zuòyè",
+      "sourcePartOfSpeech": "名",
+      "meaning": "bài tập về nhà"
+    },
+    {
+      "serial": 1000,
+      "hanzi": "做客",
+      "sourceHanzi": "做客",
+      "pinyin": "zuòkè",
+      "sourcePartOfSpeech": "动",
+      "meaning": "làm khách; đến chơi nhà"
+    }
+  ]
+}

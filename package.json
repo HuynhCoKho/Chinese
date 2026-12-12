@@ -6,7 +6,8 @@
   "scripts": {
     "test": "node --test tests/*.test.cjs",
     "check:public": "node scripts/check-public.cjs",
-    "export:hsk2": "node scripts/export-hsk2.cjs"
+    "export:hsk2": "node scripts/export-hsk2.cjs",
+    "export:hsk3": "node scripts/export-hsk3.cjs"
   },
   "engines": { "node": ">=22" }
 }

@@ -12,6 +12,17 @@ Mật khẩu được gửi tới backend Google hiện có khi đăng nhập/đ
 
 Origin cho phép là `https://huynhcokho.github.io`. Chính sách origin của trình duyệt áp dụng cho cả tên miền, không tách từng đường dẫn repository. Chỉ xuất bản mã đáng tin cậy lên các trang cùng tên miền này.
 
+## Thêm nội dung HSK3
+
+Chạy `npm run export:hsk3` để tạo năm tệp trong `E:/Xingchi/exports/Chinese-HSK3-90-ngay`. Dữ liệu nguồn là `data/hsk3-90.json`; danh sách đối chiếu 500 mục từ cấp 3 ở `data/hsk3-reference.json`.
+
+1. Sao lưu đúng hai vùng `Courses!A1:D1000` và `Curriculum!A1:H1000` qua giao diện Google Sheets vào thư mục backup ngày trên ổ E. Kiểm tra tiêu đề, số hàng, mã khóa, trạng thái hoạt động và SHA-256 trước khi ghi. TSV sao chép từ Sheet có thể bao ô trong dấu nháy; dùng bộ đọc TSV hỗ trợ ô quoted khi so sánh.
+2. Đọc bản mới nhất, chỉ nối các cặp `hsk3-90`/ngày chưa tồn tại. Khi có đủ ba khóa cũ và 120 bài, vùng nối bắt đầu tại hàng 122, nhưng phải xác minh lại thực tế trước mỗi lần nhập. Không ghi đè hàng cũ; không dựa vào số hàng trong tài liệu để bỏ qua bước đọc.
+3. Đọc lại toàn bộ 90 hàng, so sánh từng ô với `Curriculum-HSK3-rows.tsv`, xác nhận ngày 1–90 duy nhất và JSON không bị cắt. Chỉ sau đó thêm hàng `Courses-HSK3-row.tsv` để bật khóa. Bốn mã khóa phải có đúng một hàng mỗi mã; 120 bài cũ và metadata khóa cũ phải khớp backup.
+4. Tạo bản `Index.html` độc lập theo quy trình dưới đây, chỉ thay giao diện Apps Script và giữ nguyên backend/cấu hình riêng. Phát hành cả hai deployment hiện có, sau đó Pages; kiểm tra dropdown, bài học đầu/giữa/cuối, đề 70 câu/78 phút và đọc lại kết quả lưu trên tài khoản kiểm thử hiện có.
+
+HSK3 dùng schema tám cột hiện tại, không cần thay cấu hình hoặc quyền truy cập Sheet. Phần viết câu dùng mô tả tình huống thay tranh của đề thật và chấm theo các đáp án mẫu đã biên soạn; xem giới hạn trong [hướng dẫn HSK3](hsk3-90.md).
+
 ## Backend Google
 
 `apps-script/Code.gs` là bản nguồn mẫu đã bỏ ID riêng. Khi cài mới, đặt Script Property tên `SHEET_ID` trong giao diện quản trị Google Apps Script; không viết giá trị đó vào file hoặc GitHub Actions.

@@ -176,3 +176,21 @@ test('a mock loaded outside the quiz view waits for an explicit start and refres
   assert.equal(h.element('quizTimer').textContent,'Còn lại 54:00');
   h.eval('openLesson(1)');h.tick(3600000);assert.equal(h.calls.length,0,'changing lessons cancels the previous attempt');
 });
+
+test('HSK3 guided writing uses text inputs and the 78-minute label and deadline',()=>{
+  const h=harness(),d=data();d.courseId='hsk3-90';d.courses=[{id:d.courseId,name:'HSK3'}];
+  d.curriculum=[{day:88,title:'Đề luyện',content:{kind:'mock',quiz:[{kind:'reading',prompt:'Chọn nghĩa',options:['a','b'],answer:0,explanation:'a'}],exercises:[{prompt:'Viết câu theo gợi ý: Tôi học tiếng Trung mỗi ngày.',answer:'我每天学习汉语。',alternatives:['每天我学习汉语。'],pinyin:'Wǒ měitiān xuéxí Hànyǔ.',explanation:'Thời gian đứng trước động từ.'},{prompt:'điền đúng một chữ Hán: 我___学习 (đang).',answer:'在',pinyin:'zài',explanation:'在 chỉ tiếp diễn.'}]}}];
+  h.setData(d);h.eval('currentDay=88;renderQuiz()');
+  assert.equal(h.element('quizStart').textContent,'Bắt đầu đề · 78 phút');
+  assert.equal(h.element('quizTimer').textContent,'Chưa bắt đầu · 78 phút');
+  assert.match(h.element('quizQuestions').innerHTML,/Nhập câu tiếng Trung/);
+  assert.match(h.element('quizQuestions').innerHTML,/đáp án mẫu/);
+  assert.equal((h.element('quizQuestions').innerHTML.match(/type="text"/g)||[]).length,2);
+  h.eval('startQuiz()');assert.equal(h.element('quizTimer').textContent,'Còn lại 78:00');
+  h.selected.set(0,0);h.element('quizAnswer1').value='每天我学习汉语。';h.element('quizAnswer2').value='在';h.eval('submitQuiz()');
+  assert.equal(h.calls[0].args[1].score,100);assert.match(h.calls[0].args[1].details,/viết 2\/2/);
+  assert.match(h.element('quizResult').innerHTML,/每天我学习汉语/);
+  const expired=harness();expired.setData(d);expired.eval('currentDay=88;renderQuiz();startQuiz()');
+  expired.tick(4679000);assert.equal(expired.calls.length,0);assert.equal(expired.element('quizTimer').textContent,'Còn lại 00:01');
+  expired.tick(2000);assert.equal(expired.calls.length,1);assert.match(expired.element('quizResult').innerHTML,/Hết thời gian/);
+});
