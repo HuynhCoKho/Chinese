@@ -1,0 +1,1162 @@
+[
+  {
+    "day": 1,
+    "title": "Chào hỏi và xin phép làm phiền",
+    "goal": "Mở lời lịch sự, hỏi xem ghế còn trống và cảm ơn khi được mời ngồi.",
+    "words": [
+      [
+        "您好",
+        "nín hǎo",
+        "xin chào (lịch sự)"
+      ],
+      [
+        "请问",
+        "qǐngwèn",
+        "xin hỏi"
+      ],
+      [
+        "这里",
+        "zhèlǐ",
+        "ở đây"
+      ],
+      [
+        "坐",
+        "zuò",
+        "ngồi"
+      ],
+      [
+        "谢谢",
+        "xièxie",
+        "cảm ơn"
+      ]
+    ],
+    "pattern": "请问，…吗？ Mở lời bằng “xin hỏi” rồi đặt một câu hỏi có thể đáp có hoặc không.",
+    "tip": "您 là cách gọi lịch sự với người lạ. Khi được cảm ơn, có thể đáp 不客气 (bú kèqi), nghĩa là “không có gì”.",
+    "dialogue": [
+      [
+        "您好！请问，这里有人坐吗？",
+        "Nín hǎo! Qǐngwèn, zhèlǐ yǒu rén zuò ma?",
+        "Chào anh! Cho tôi hỏi, chỗ này có ai ngồi chưa?"
+      ],
+      [
+        "没有，请坐。",
+        "Méiyǒu, qǐng zuò.",
+        "Chưa, mời bạn ngồi."
+      ],
+      [
+        "谢谢您！",
+        "Xièxie nín!",
+        "Cảm ơn anh!"
+      ],
+      [
+        "不客气。",
+        "Bú kèqi.",
+        "Không có gì."
+      ]
+    ],
+    "mission": "Ở phòng chờ, hãy chào một cô lớn tuổi, chỉ hai ghế bên cạnh, hỏi xem có ai ngồi chưa rồi cảm ơn cô.",
+    "model": 1
+  },
+  {
+    "day": 2,
+    "title": "Xin nói chậm và nhắc lại",
+    "goal": "Báo rằng mình nghe chưa rõ, xin nhắc lại và xác nhận đúng địa điểm.",
+    "words": [
+      [
+        "不好意思",
+        "bù hǎoyìsi",
+        "xin lỗi, làm phiền"
+      ],
+      [
+        "没听清",
+        "méi tīngqīng",
+        "chưa nghe rõ"
+      ],
+      [
+        "再",
+        "zài",
+        "lại, thêm lần nữa"
+      ],
+      [
+        "一遍",
+        "yí biàn",
+        "một lượt từ đầu đến cuối"
+      ],
+      [
+        "慢一点",
+        "màn yìdiǎn",
+        "chậm hơn một chút"
+      ]
+    ],
+    "pattern": "能再…一遍吗？ Dùng 再 trước động từ và 一遍 sau động từ để nhờ ai làm lại một lượt.",
+    "tip": "没听清 là nghe không rõ âm. Nếu đã nghe rõ mà chưa hiểu nghĩa, hãy nói 没听懂 (méi tīngdǒng).",
+    "dialogue": [
+      [
+        "不好意思，我没听清。能再说一遍吗？",
+        "Bù hǎoyìsi, wǒ méi tīngqīng. Néng zài shuō yí biàn ma?",
+        "Xin lỗi, tôi nghe chưa rõ. Anh nhắc lại được không?"
+      ],
+      [
+        "好的，在三楼。",
+        "Hǎo de, zài sān lóu.",
+        "Được, ở tầng ba."
+      ],
+      [
+        "请说慢一点。是三楼吗？",
+        "Qǐng shuō màn yìdiǎn. Shì sān lóu ma?",
+        "Anh nói chậm một chút nhé. Là tầng ba phải không?"
+      ],
+      [
+        "对，三楼。",
+        "Duì, sān lóu.",
+        "Đúng rồi, tầng ba."
+      ]
+    ],
+    "mission": "Anh nhân viên nói quá nhanh. Hãy xin nhắc chậm hơn và xác nhận có phải tầng năm không.",
+    "model": 1
+  },
+  {
+    "day": 3,
+    "title": "Hỏi giờ và số xe",
+    "goal": "Hỏi giờ xuất phát, phân biệt số tuyến xe với giờ và xác nhận buổi trong ngày.",
+    "words": [
+      [
+        "几路车",
+        "jǐ lù chē",
+        "xe buýt tuyến số mấy"
+      ],
+      [
+        "六路车",
+        "liù lù chē",
+        "xe buýt tuyến số 6"
+      ],
+      [
+        "几点",
+        "jǐ diǎn",
+        "mấy giờ"
+      ],
+      [
+        "发车",
+        "fāchē",
+        "khởi hành (xe)"
+      ],
+      [
+        "下午",
+        "xiàwǔ",
+        "buổi chiều"
+      ]
+    ],
+    "pattern": "…几点发车？ Đặt tên chuyến xe trước 几点 để hỏi giờ xuất phát.",
+    "tip": "Đọc số từ một đến mười theo nhịp 一二三四五 (yī, èr, sān, sì, wǔ), 六七八九十 (liù, qī, bā, jiǔ, shí). 半 (bàn) sau giờ nghĩa là rưỡi.",
+    "dialogue": [
+      [
+        "请问，去机场坐几路车？",
+        "Qǐngwèn, qù jīchǎng zuò jǐ lù chē?",
+        "Xin hỏi, đi sân bay thì bắt xe buýt số mấy?"
+      ],
+      [
+        "坐六路车。",
+        "Zuò liù lù chē.",
+        "Đi xe số 6."
+      ],
+      [
+        "六路车几点发车？",
+        "Liù lù chē jǐ diǎn fāchē?",
+        "Xe số 6 khởi hành lúc mấy giờ?"
+      ],
+      [
+        "下午三点半。",
+        "Xiàwǔ sān diǎn bàn.",
+        "Ba giờ rưỡi chiều."
+      ]
+    ],
+    "mission": "Hỏi giờ xe buýt số 8 khởi hành, rồi nhắc lại để xác nhận giờ nghe được là bốn rưỡi chiều.",
+    "model": 3
+  },
+  {
+    "day": 4,
+    "title": "Nhờ viết và chỉ trên bản đồ",
+    "goal": "Xin người địa phương viết tên một nơi và đánh dấu vị trí để mình tìm lại được.",
+    "words": [
+      [
+        "帮",
+        "bāng",
+        "giúp"
+      ],
+      [
+        "写下来",
+        "xiě xiàlai",
+        "viết lại để lưu"
+      ],
+      [
+        "名字",
+        "míngzi",
+        "tên"
+      ],
+      [
+        "地图",
+        "dìtú",
+        "bản đồ"
+      ],
+      [
+        "指一下",
+        "zhǐ yíxià",
+        "chỉ giúp một chút"
+      ]
+    ],
+    "pattern": "能帮我把…写下来吗？ Đặt thông tin muốn ghi sau 把 rồi nhờ người nghe viết lại.",
+    "tip": "Khi chưa đọc được chữ Hán, hãy đưa bản đồ và nói 在地图上 (zài dìtú shang), nghĩa là “trên bản đồ”.",
+    "dialogue": [
+      [
+        "能帮我把这一站的名字写下来吗？",
+        "Néng bāng wǒ bǎ zhè yí zhàn de míngzi xiě xiàlai ma?",
+        "Anh viết giúp tôi tên trạm này được không?"
+      ],
+      [
+        "可以，叫“东门”。",
+        "Kěyǐ, jiào “Dōngmén”.",
+        "Được, tên là Đông Môn."
+      ],
+      [
+        "能在地图上指一下吗？",
+        "Néng zài dìtú shang zhǐ yíxià ma?",
+        "Anh chỉ giúp trên bản đồ được không?"
+      ],
+      [
+        "就在这里。",
+        "Jiù zài zhèlǐ.",
+        "Ngay đây."
+      ]
+    ],
+    "mission": "Hãy nhờ một người ghi tên khách sạn, sau đó đưa bản đồ và xin chỉ vị trí khách sạn.",
+    "model": 1
+  },
+  {
+    "day": 5,
+    "title": "Giới thiệu mình với bạn đồng hành",
+    "goal": "Nói tên, quê hương và cho biết đây có phải lần đầu đến một thành phố không.",
+    "words": [
+      [
+        "叫",
+        "jiào",
+        "tên là"
+      ],
+      [
+        "来自",
+        "láizì",
+        "đến từ"
+      ],
+      [
+        "越南",
+        "Yuènán",
+        "Việt Nam"
+      ],
+      [
+        "第一次",
+        "dì yī cì",
+        "lần đầu tiên"
+      ],
+      [
+        "旅游",
+        "lǚyóu",
+        "đi du lịch"
+      ]
+    ],
+    "pattern": "我叫…，来自…。 Giới thiệu tên sau 叫 rồi thêm quốc gia hoặc thành phố sau 来自.",
+    "tip": "Trong 第一次, 一 giữ thanh một vì đứng trong số thứ tự. Có thể thay bằng 第二次 (dì èr cì) khi quay lại lần hai.",
+    "dialogue": [
+      [
+        "你好，我叫小安，来自越南。",
+        "Nǐ hǎo, wǒ jiào Xiǎo Ān, láizì Yuènán.",
+        "Chào bạn, mình tên An, đến từ Việt Nam."
+      ],
+      [
+        "你好！你是第一次来北京吗？",
+        "Nǐ hǎo! Nǐ shì dì yī cì lái Běijīng ma?",
+        "Chào bạn! Đây là lần đầu bạn đến Bắc Kinh à?"
+      ],
+      [
+        "对，我来这里旅游。",
+        "Duì, wǒ lái zhèlǐ lǚyóu.",
+        "Đúng vậy, mình đến đây du lịch."
+      ],
+      [
+        "欢迎你！",
+        "Huānyíng nǐ!",
+        "Chào mừng bạn!"
+      ]
+    ],
+    "mission": "Dùng tên của mình để làm quen với người ngồi cạnh. Nói bạn đến từ Việt Nam và đây là lần thứ hai đến Thượng Hải.",
+    "model": 1
+  },
+  {
+    "day": 6,
+    "title": "Nhập vai tại điểm hẹn của đoàn",
+    "goal": "Tự mở lời, hỏi giờ xe đi và nhờ hướng dẫn viên ghi lại khi nghe chưa rõ.",
+    "words": [
+      [
+        "请问",
+        "qǐngwèn",
+        "xin hỏi"
+      ],
+      [
+        "几点",
+        "jǐ diǎn",
+        "mấy giờ"
+      ],
+      [
+        "发车",
+        "fāchē",
+        "khởi hành (xe)"
+      ],
+      [
+        "没听清",
+        "méi tīngqīng",
+        "chưa nghe rõ"
+      ],
+      [
+        "写下来",
+        "xiě xiàlai",
+        "viết lại để lưu"
+      ]
+    ],
+    "pattern": "我没听清，能…吗？ Nêu lý do trước, sau đó nói rõ mình cần người nghe làm gì.",
+    "tip": "Che lời của khách, nghe giờ xe đi rồi tự nhắc lại cả buổi, giờ và phút. Cuối cùng đối chiếu với câu người hướng dẫn đã viết.",
+    "dialogue": [
+      [
+        "请问，去长城的车几点发车？",
+        "Qǐngwèn, qù Chángchéng de chē jǐ diǎn fāchē?",
+        "Xin hỏi, xe đi Vạn Lý Trường Thành mấy giờ xuất phát?"
+      ],
+      [
+        "明天早上七点半。",
+        "Míngtiān zǎoshang qī diǎn bàn.",
+        "Bảy giờ rưỡi sáng mai."
+      ],
+      [
+        "我没听清，能帮我写下来吗？",
+        "Wǒ méi tīngqīng, néng bāng wǒ xiě xiàlai ma?",
+        "Tôi nghe chưa rõ, anh viết giúp tôi được không?"
+      ],
+      [
+        "好，您看，早上七点半。",
+        "Hǎo, nín kàn, zǎoshang qī diǎn bàn.",
+        "Được, anh xem này, bảy rưỡi sáng."
+      ]
+    ],
+    "mission": "Đóng vai khách đi Cố Cung. Hỏi giờ xe chạy, xin nhắc chậm, nhờ ghi lại rồi xác nhận giờ mới là tám giờ sáng.",
+    "model": 3
+  },
+  {
+    "day": 7,
+    "title": "Tìm quầy làm thủ tục bay",
+    "goal": "Nói nơi đến, hỏi đúng quầy làm thủ tục và nhận biết yêu cầu xuất trình hộ chiếu.",
+    "words": [
+      [
+        "飞往",
+        "fēiwǎng",
+        "bay đến"
+      ],
+      [
+        "值机",
+        "zhíjī",
+        "làm thủ tục lên máy bay"
+      ],
+      [
+        "柜台",
+        "guìtái",
+        "quầy"
+      ],
+      [
+        "护照",
+        "hùzhào",
+        "hộ chiếu"
+      ],
+      [
+        "出示",
+        "chūshì",
+        "xuất trình"
+      ]
+    ],
+    "pattern": "请问，飞往…的航班在哪儿值机？ Điền tên thành phố sau 飞往 để hỏi nơi làm thủ tục.",
+    "tip": "Trên biển chỉ dẫn, 值机柜台 (zhíjī guìtái) chỉ quầy làm thủ tục. Hãy đối chiếu cả điểm đến và số chuyến trên vé.",
+    "dialogue": [
+      [
+        "请问，飞往上海的航班在哪儿值机？",
+        "Qǐngwèn, fēiwǎng Shànghǎi de hángbān zài nǎr zhíjī?",
+        "Xin hỏi, chuyến bay đi Thượng Hải làm thủ tục ở đâu?"
+      ],
+      [
+        "在八号柜台。",
+        "Zài bā hào guìtái.",
+        "Ở quầy số 8."
+      ],
+      [
+        "需要护照吗？",
+        "Xūyào hùzhào ma?",
+        "Có cần hộ chiếu không?"
+      ],
+      [
+        "需要，请出示护照。",
+        "Xūyào, qǐng chūshì hùzhào.",
+        "Có, xin xuất trình hộ chiếu."
+      ]
+    ],
+    "mission": "Hãy hỏi quầy làm thủ tục đi Quảng Châu, xác nhận lại quầy số 9 rồi hỏi có cần hộ chiếu không.",
+    "model": 1
+  },
+  {
+    "day": 8,
+    "title": "Ký gửi hành lý",
+    "goal": "Nói số kiện cần gửi, hỏi về trọng lượng và xác định túi muốn mang theo.",
+    "words": [
+      [
+        "托运",
+        "tuōyùn",
+        "ký gửi"
+      ],
+      [
+        "行李",
+        "xíngli",
+        "hành lý"
+      ],
+      [
+        "一件",
+        "yí jiàn",
+        "một kiện"
+      ],
+      [
+        "超重",
+        "chāozhòng",
+        "quá cân"
+      ],
+      [
+        "随身带",
+        "suíshēn dài",
+        "mang theo người"
+      ]
+    ],
+    "pattern": "我想托运…件行李。 Dùng số lượng kèm 件 để nói có bao nhiêu kiện muốn gửi.",
+    "tip": "Hai kiện là 两件 (liǎng jiàn). Khi hỏi cân nặng, dùng 多少公斤 (duōshao gōngjīn), nghĩa là “bao nhiêu ki-lô-gam”.",
+    "dialogue": [
+      [
+        "我想托运一件行李。",
+        "Wǒ xiǎng tuōyùn yí jiàn xíngli.",
+        "Tôi muốn ký gửi một kiện hành lý."
+      ],
+      [
+        "请把箱子放上来。",
+        "Qǐng bǎ xiāngzi fàng shànglai.",
+        "Anh đặt vali lên đây nhé."
+      ],
+      [
+        "超重了吗？这个包能随身带吗？",
+        "Chāozhòng le ma? Zhège bāo néng suíshēn dài ma?",
+        "Có quá cân không? Túi này tôi mang theo người được không?"
+      ],
+      [
+        "没超重，包可以随身带。",
+        "Méi chāozhòng, bāo kěyǐ suíshēn dài.",
+        "Không quá cân, túi này có thể mang theo."
+      ]
+    ],
+    "mission": "Bạn đi cùng người thân. Hãy nói muốn gửi hai kiện và hỏi xem có thể mang ba lô nhỏ theo người không.",
+    "model": 1
+  },
+  {
+    "day": 9,
+    "title": "Qua khu kiểm tra an ninh",
+    "goal": "Hỏi lối xếp hàng và nghe hiểu chỉ dẫn đặt đồ cá nhân vào khay.",
+    "words": [
+      [
+        "安检",
+        "ānjiǎn",
+        "kiểm tra an ninh"
+      ],
+      [
+        "排队",
+        "páiduì",
+        "xếp hàng"
+      ],
+      [
+        "电脑",
+        "diànnǎo",
+        "máy tính"
+      ],
+      [
+        "拿出来",
+        "ná chūlai",
+        "lấy ra ngoài"
+      ],
+      [
+        "托盘",
+        "tuōpán",
+        "khay"
+      ]
+    ],
+    "pattern": "…需要拿出来吗？ Nêu tên vật trước 需要 để hỏi có cần lấy vật ấy ra không.",
+    "tip": "Khi nghe 这边 (zhèbiān), hãy nhìn về phía nhân viên đang chỉ. Có thể chỉ vào món đồ và hỏi 这个呢 (zhège ne) nếu chưa biết tên.",
+    "dialogue": [
+      [
+        "请问，过安检在哪儿排队？",
+        "Qǐngwèn, guò ānjiǎn zài nǎr páiduì?",
+        "Xin hỏi, xếp hàng ở đâu để qua kiểm tra an ninh?"
+      ],
+      [
+        "请在这边排队。",
+        "Qǐng zài zhèbiān páiduì.",
+        "Mời anh xếp hàng bên này."
+      ],
+      [
+        "电脑需要拿出来吗？",
+        "Diànnǎo xūyào ná chūlai ma?",
+        "Máy tính có cần lấy ra không?"
+      ],
+      [
+        "需要，请放在托盘里。",
+        "Xūyào, qǐng fàng zài tuōpán lǐ.",
+        "Có, anh đặt vào khay giúp tôi."
+      ]
+    ],
+    "mission": "Hãy hỏi chỗ xếp hàng rồi chỉ vào máy ảnh và hỏi có cần lấy ra đặt vào khay không.",
+    "model": 3
+  },
+  {
+    "day": 10,
+    "title": "Tìm cửa lên máy bay",
+    "goal": "Đọc số cửa trên thẻ lên máy bay, xác nhận hướng đi và hỏi thời điểm bắt đầu lên máy bay.",
+    "words": [
+      [
+        "登机牌",
+        "dēngjīpái",
+        "thẻ lên máy bay"
+      ],
+      [
+        "登机口",
+        "dēngjīkǒu",
+        "cửa lên máy bay"
+      ],
+      [
+        "右转",
+        "yòuzhuǎn",
+        "rẽ phải"
+      ],
+      [
+        "开始",
+        "kāishǐ",
+        "bắt đầu"
+      ],
+      [
+        "登机",
+        "dēngjī",
+        "lên máy bay"
+      ]
+    ],
+    "pattern": "…号登机口怎么走？ Điền số trước 号 để hỏi đường đến đúng cửa.",
+    "tip": "登机时间 (dēngjī shíjiān) là giờ lên máy bay. 起飞时间 (qǐfēi shíjiān) là giờ máy bay cất cánh.",
+    "dialogue": [
+      [
+        "这是我的登机牌。十二号登机口怎么走？",
+        "Zhè shì wǒ de dēngjīpái. Shí'èr hào dēngjīkǒu zěnme zǒu?",
+        "Đây là thẻ lên máy bay của tôi. Đi đến cửa 12 thế nào ạ?"
+      ],
+      [
+        "往前走，然后右转。",
+        "Wǎng qián zǒu, ránhòu yòuzhuǎn.",
+        "Đi về phía trước rồi rẽ phải."
+      ],
+      [
+        "几点开始登机？",
+        "Jǐ diǎn kāishǐ dēngjī?",
+        "Mấy giờ bắt đầu lên máy bay?"
+      ],
+      [
+        "上午十点二十分。",
+        "Shàngwǔ shí diǎn èrshí fēn.",
+        "Mười giờ hai mươi sáng."
+      ]
+    ],
+    "mission": "Hỏi đường đến cửa 16. Nhắc lại hướng rẽ phải và xác nhận giờ lên máy bay là chín giờ mười sáng.",
+    "model": 1
+  },
+  {
+    "day": 11,
+    "title": "Khi chuyến bay bị trễ",
+    "goal": "Kiểm tra tình trạng chuyến bay và hỏi lại giờ cất cánh dự kiến.",
+    "words": [
+      [
+        "航班",
+        "hángbān",
+        "chuyến bay"
+      ],
+      [
+        "延误",
+        "yánwù",
+        "bị trễ"
+      ],
+      [
+        "多久",
+        "duōjiǔ",
+        "bao lâu"
+      ],
+      [
+        "预计",
+        "yùjì",
+        "dự kiến"
+      ],
+      [
+        "起飞",
+        "qǐfēi",
+        "cất cánh"
+      ]
+    ],
+    "pattern": "要等多久？ Dùng 多久 để hỏi khoảng thời gian phải chờ. Dùng 几点 để hỏi mốc giờ.",
+    "tip": "Khi nghe 预计, hãy hiểu đây là giờ ước tính. Có thể hỏi lại bằng cách nhắc giờ kèm 对吗 (duì ma).",
+    "dialogue": [
+      [
+        "请问，我的航班延误了吗？",
+        "Qǐngwèn, wǒ de hángbān yánwù le ma?",
+        "Xin hỏi, chuyến bay của tôi bị trễ rồi à?"
+      ],
+      [
+        "是的，飞机还没到。",
+        "Shì de, fēijī hái méi dào.",
+        "Đúng vậy, máy bay vẫn chưa tới."
+      ],
+      [
+        "还要等多久？",
+        "Hái yào děng duōjiǔ?",
+        "Còn phải đợi bao lâu nữa?"
+      ],
+      [
+        "大约一小时，预计下午两点起飞。",
+        "Dàyuē yì xiǎoshí, yùjì xiàwǔ liǎng diǎn qǐfēi.",
+        "Khoảng một tiếng, dự kiến hai giờ chiều cất cánh."
+      ]
+    ],
+    "mission": "Nghe thông báo trễ chuyến, hãy hỏi phải chờ thêm bao lâu và xác nhận giờ cất cánh mới là năm giờ chiều.",
+    "model": 3
+  },
+  {
+    "day": 12,
+    "title": "Nhập vai khi đổi cửa bay",
+    "goal": "Xử lý hai thay đổi cùng lúc bằng cách hỏi cửa mới, đường đi và giờ lên máy bay.",
+    "words": [
+      [
+        "航班",
+        "hángbān",
+        "chuyến bay"
+      ],
+      [
+        "延误",
+        "yánwù",
+        "bị trễ"
+      ],
+      [
+        "登机口",
+        "dēngjīkǒu",
+        "cửa lên máy bay"
+      ],
+      [
+        "右转",
+        "yòuzhuǎn",
+        "rẽ phải"
+      ],
+      [
+        "登机",
+        "dēngjī",
+        "lên máy bay"
+      ]
+    ],
+    "pattern": "换到…号了。 Dùng 换到 để báo cửa lên máy bay đã chuyển sang số khác.",
+    "tip": "Che phần dịch và ghi lại hai con số khi nghe. Kiểm tra xem số nào là cửa mới và số nào là giờ lên máy bay.",
+    "dialogue": [
+      [
+        "我的航班延误了，还是在十二号登机口吗？",
+        "Wǒ de hángbān yánwù le, háishi zài shí'èr hào dēngjīkǒu ma?",
+        "Chuyến của tôi bị trễ, vẫn lên máy bay ở cửa 12 chứ ạ?"
+      ],
+      [
+        "换到十五号了，前面右转就到。",
+        "Huàn dào shíwǔ hào le, qiánmiàn yòuzhuǎn jiù dào.",
+        "Đổi sang cửa 15 rồi, phía trước rẽ phải là tới."
+      ],
+      [
+        "那现在几点登机？",
+        "Nà xiànzài jǐ diǎn dēngjī?",
+        "Vậy bây giờ mấy giờ lên máy bay?"
+      ],
+      [
+        "下午一点四十分，请在新登机口等。",
+        "Xiàwǔ yì diǎn sìshí fēn, qǐng zài xīn dēngjīkǒu děng.",
+        "Một giờ bốn mươi chiều, anh chờ tại cửa mới nhé."
+      ]
+    ],
+    "mission": "Giả sử chuyến bay chuyển từ cửa 8 sang cửa 20. Hỏi đường, xác nhận giờ lên máy bay lúc hai rưỡi chiều rồi báo lại cho bạn đi cùng.",
+    "model": 2
+  },
+  {
+    "day": 13,
+    "title": "Nói mục đích nhập cảnh",
+    "goal": "Trình hộ chiếu và nói ngắn gọn mục đích chuyến đi, thời gian ở lại và nơi lưu trú.",
+    "words": [
+      [
+        "目的",
+        "mùdì",
+        "mục đích"
+      ],
+      [
+        "打算",
+        "dǎsuàn",
+        "dự định"
+      ],
+      [
+        "待",
+        "dāi",
+        "ở lại"
+      ],
+      [
+        "几天",
+        "jǐ tiān",
+        "mấy ngày"
+      ],
+      [
+        "酒店",
+        "jiǔdiàn",
+        "khách sạn"
+      ]
+    ],
+    "pattern": "我来…旅游，打算待…天。 Nói nơi đến và mục đích trước, sau đó thêm số ngày dự định ở lại.",
+    "tip": "待 mang nghĩa “ở lại” đọc là dāi. Khi thực hành, thay địa điểm và số ngày mẫu bằng đúng lịch trình của mình.",
+    "dialogue": [
+      [
+        "您好，这是我的护照。",
+        "Nín hǎo, zhè shì wǒ de hùzhào.",
+        "Chào anh, đây là hộ chiếu của tôi."
+      ],
+      [
+        "您这次来中国的目的是什么？打算待几天？",
+        "Nín zhè cì lái Zhōngguó de mùdì shì shénme? Dǎsuàn dāi jǐ tiān?",
+        "Lần này anh đến Trung Quốc với mục đích gì? Dự định ở mấy ngày?"
+      ],
+      [
+        "我来中国旅游，打算待七天。这是酒店的地址。",
+        "Wǒ lái Zhōngguó lǚyóu, dǎsuàn dāi qī tiān. Zhè shì jiǔdiàn de dìzhǐ.",
+        "Tôi đến Trung Quốc du lịch, dự định ở bảy ngày. Đây là địa chỉ khách sạn."
+      ],
+      [
+        "好的，谢谢。",
+        "Hǎo de, xièxie.",
+        "Vâng, cảm ơn anh."
+      ]
+    ],
+    "mission": "Tập trả lời trong hai câu rằng bạn đi du lịch năm ngày và ở một khách sạn tại Thượng Hải. Dùng địa chỉ giả định để luyện nói.",
+    "model": 3
+  },
+  {
+    "day": 14,
+    "title": "Tìm băng chuyền hành lý",
+    "goal": "Hỏi nơi nhận hành lý theo nơi khởi hành và xác nhận số băng chuyền.",
+    "words": [
+      [
+        "河内",
+        "Hénèi",
+        "Hà Nội"
+      ],
+      [
+        "取行李",
+        "qǔ xíngli",
+        "nhận hành lý"
+      ],
+      [
+        "转盘",
+        "zhuànpán",
+        "băng chuyền xoay"
+      ],
+      [
+        "几号",
+        "jǐ hào",
+        "số mấy"
+      ],
+      [
+        "左边",
+        "zuǒbian",
+        "bên trái"
+      ]
+    ],
+    "pattern": "从…飞来的航班在哪儿取行李？ Đặt nơi máy bay xuất phát sau 从 để hỏi chỗ lấy hành lý.",
+    "tip": "转 trong 转盘 đọc là zhuàn vì băng chuyền quay tròn. Trong 左转 (zuǒzhuǎn), 转 đọc là zhuǎn vì chỉ đổi hướng.",
+    "dialogue": [
+      [
+        "请问，从河内飞来的航班在哪儿取行李？",
+        "Qǐngwèn, cóng Hénèi fēi lái de hángbān zài nǎr qǔ xíngli?",
+        "Xin hỏi, khách trên chuyến bay từ Hà Nội đến lấy hành lý ở đâu?"
+      ],
+      [
+        "在左边的行李转盘。",
+        "Zài zuǒbian de xíngli zhuànpán.",
+        "Ở băng chuyền hành lý bên trái."
+      ],
+      [
+        "是几号转盘？",
+        "Shì jǐ hào zhuànpán?",
+        "Là băng chuyền số mấy ạ?"
+      ],
+      [
+        "四号，就在出口旁边。",
+        "Sì hào, jiù zài chūkǒu pángbiān.",
+        "Số 4, ngay bên cạnh lối ra."
+      ]
+    ],
+    "mission": "Bạn vừa bay từ Đà Nẵng (岘港, Xiàngǎng) đến. Hãy hỏi chỗ nhận hành lý, rồi xác nhận có phải băng chuyền số 6 không.",
+    "model": 1
+  },
+  {
+    "day": 15,
+    "title": "Báo thiếu vali ở sân bay",
+    "goal": "Mô tả chiếc vali chưa xuất hiện, nhận biết yêu cầu đưa thẻ hành lý và hỏi nơi khai báo.",
+    "words": [
+      [
+        "行李箱",
+        "xínglixiāng",
+        "vali"
+      ],
+      [
+        "没找到",
+        "méi zhǎodào",
+        "chưa tìm thấy"
+      ],
+      [
+        "颜色",
+        "yánsè",
+        "màu sắc"
+      ],
+      [
+        "蓝色",
+        "lánsè",
+        "màu xanh dương"
+      ],
+      [
+        "行李牌",
+        "xínglipái",
+        "thẻ hành lý"
+      ]
+    ],
+    "pattern": "我没找到我的…。 Đặt tên đồ vật sau 我的 để báo chưa tìm được đồ của mình.",
+    "tip": "Dùng 还没出来 (hái méi chūlai) để nói vali vẫn chưa ra băng chuyền. Nêu thêm màu hoặc đặc điểm riêng để nhân viên dễ nhận diện.",
+    "dialogue": [
+      [
+        "我没找到我的行李箱。",
+        "Wǒ méi zhǎodào wǒ de xínglixiāng.",
+        "Tôi chưa tìm thấy vali của mình."
+      ],
+      [
+        "您的箱子是什么颜色的？",
+        "Nín de xiāngzi shì shénme yánsè de?",
+        "Vali của anh màu gì?"
+      ],
+      [
+        "蓝色的，系着红丝带。在哪儿登记？",
+        "Lánsè de, jìzhe hóng sīdài. Zài nǎr dēngjì?",
+        "Màu xanh dương, có buộc ruy băng đỏ. Tôi khai báo ở đâu?"
+      ],
+      [
+        "就在这里。请出示行李牌。",
+        "Jiù zài zhèlǐ. Qǐng chūshì xínglipái.",
+        "Ngay tại đây. Mời anh xuất trình thẻ hành lý."
+      ]
+    ],
+    "mission": "Bạn đang tìm một vali màu đen có dây màu vàng. Hãy tả nó, hỏi chỗ khai báo và cho nhân viên biết bạn có thẻ hành lý.",
+    "model": 1
+  },
+  {
+    "day": 16,
+    "title": "Mua SIM ngắn ngày",
+    "goal": "Nói số ngày cần dùng, hỏi dung lượng và tổng giá trước khi chọn gói SIM.",
+    "words": [
+      [
+        "手机卡",
+        "shǒujīkǎ",
+        "thẻ SIM điện thoại"
+      ],
+      [
+        "套餐",
+        "tàocān",
+        "gói dịch vụ"
+      ],
+      [
+        "流量",
+        "liúliàng",
+        "dung lượng dữ liệu di động"
+      ],
+      [
+        "多少钱",
+        "duōshao qián",
+        "bao nhiêu tiền"
+      ],
+      [
+        "一共",
+        "yígòng",
+        "tổng cộng"
+      ]
+    ],
+    "pattern": "…有多少流量？ Hỏi dung lượng gói mạng. Dùng 一共多少钱 để hỏi số tiền phải trả tất cả.",
+    "tip": "G trong 十个G là cách nói tắt của GB khi mua gói mạng. Hãy nghe kỹ 十五 (shíwǔ), mười lăm, và 五十 (wǔshí), năm mươi. Giá trong bài dùng để luyện nghe.",
+    "dialogue": [
+      [
+        "我想买张手机卡，只用七天。",
+        "Wǒ xiǎng mǎi zhāng shǒujīkǎ, zhǐ yòng qī tiān.",
+        "Tôi muốn mua một SIM, chỉ dùng bảy ngày."
+      ],
+      [
+        "有七天的套餐。",
+        "Yǒu qī tiān de tàocān.",
+        "Có gói bảy ngày."
+      ],
+      [
+        "有多少流量？一共多少钱？",
+        "Yǒu duōshao liúliàng? Yígòng duōshao qián?",
+        "Có bao nhiêu dung lượng? Tổng cộng bao nhiêu tiền?"
+      ],
+      [
+        "十个G，一共五十元。",
+        "Shí ge G, yígòng wǔshí yuán.",
+        "Mười GB, tổng cộng 50 tệ."
+      ]
+    ],
+    "mission": "Hãy hỏi gói SIM mười ngày có hai mươi GB không, rồi hỏi tổng tiền và nhắc lại giá mình nghe được.",
+    "model": 3
+  },
+  {
+    "day": 17,
+    "title": "Kết nối Wi-Fi tại sân bay",
+    "goal": "Hỏi tên mạng và mật khẩu, sau đó báo lỗi không nhận được mã xác nhận.",
+    "words": [
+      [
+        "无线网",
+        "wúxiànwǎng",
+        "mạng Wi-Fi"
+      ],
+      [
+        "密码",
+        "mìmǎ",
+        "mật khẩu"
+      ],
+      [
+        "手机号",
+        "shǒujīhào",
+        "số điện thoại di động"
+      ],
+      [
+        "验证码",
+        "yànzhèngmǎ",
+        "mã xác nhận"
+      ],
+      [
+        "收不到",
+        "shōu bu dào",
+        "không nhận được"
+      ]
+    ],
+    "pattern": "我收不到…，怎么办？ Nêu thứ không nhận được rồi hỏi cách xử lý bằng 怎么办.",
+    "tip": "Khi hỏi tên mạng hãy dùng 叫什么 (jiào shénme). Khi cần hỏi mật khẩu, dùng 密码是多少 (mìmǎ shì duōshao).",
+    "dialogue": [
+      [
+        "这里的无线网叫什么？有密码吗？",
+        "Zhèlǐ de wúxiànwǎng jiào shénme? Yǒu mìmǎ ma?",
+        "Mạng Wi-Fi ở đây tên gì? Có mật khẩu không?"
+      ],
+      [
+        "选“机场服务”，再输入手机号。",
+        "Xuǎn “Jīchǎng Fúwù”, zài shūrù shǒujīhào.",
+        "Chọn “Dịch vụ sân bay” rồi nhập số điện thoại."
+      ],
+      [
+        "我收不到验证码，怎么办？",
+        "Wǒ shōu bu dào yànzhèngmǎ, zěnme bàn?",
+        "Tôi không nhận được mã xác nhận, phải làm sao?"
+      ],
+      [
+        "您可以去服务台问一下。",
+        "Nín kěyǐ qù fúwùtái wèn yíxià.",
+        "Anh có thể đến quầy thông tin hỏi thử."
+      ]
+    ],
+    "mission": "Đang ở khách sạn, hãy hỏi tên mạng, hỏi mật khẩu và giải thích rằng bạn chưa nhận được tin nhắn (短信, duǎnxìn).",
+    "model": 3
+  },
+  {
+    "day": 18,
+    "title": "Nhập vai tìm vali và để lại liên hệ",
+    "goal": "Báo thiếu hành lý, cung cấp đặc điểm nhận dạng và hỏi cách để lại thông tin liên hệ.",
+    "words": [
+      [
+        "转盘",
+        "zhuànpán",
+        "băng chuyền xoay"
+      ],
+      [
+        "行李箱",
+        "xínglixiāng",
+        "vali"
+      ],
+      [
+        "蓝色",
+        "lánsè",
+        "màu xanh dương"
+      ],
+      [
+        "行李牌",
+        "xínglipái",
+        "thẻ hành lý"
+      ],
+      [
+        "手机号",
+        "shǒujīhào",
+        "số điện thoại di động"
+      ]
+    ],
+    "pattern": "…已经停了，可是…还没…。 Dùng 已经 với việc đã xảy ra và 还没 với việc chưa xảy ra như mong đợi.",
+    "tip": "Khi nhập vai, hãy để người cùng luyện hỏi bất ngờ về màu vali hoặc cách liên lạc. Chỉ dùng số điện thoại giả định.",
+    "dialogue": [
+      [
+        "转盘已经停了，可是我的行李箱还没出来。",
+        "Zhuànpán yǐjīng tíng le, kěshì wǒ de xínglixiāng hái méi chūlai.",
+        "Băng chuyền đã dừng nhưng vali của tôi vẫn chưa ra."
+      ],
+      [
+        "请给我看一下行李牌。箱子是什么颜色的？",
+        "Qǐng gěi wǒ kàn yíxià xínglipái. Xiāngzi shì shénme yánsè de?",
+        "Cho tôi xem thẻ hành lý. Vali màu gì ạ?"
+      ],
+      [
+        "蓝色的。我可以留下手机号吗？",
+        "Lánsè de. Wǒ kěyǐ liúxià shǒujīhào ma?",
+        "Màu xanh dương. Tôi để lại số điện thoại được không?"
+      ],
+      [
+        "可以，找到以后我们会联系您。",
+        "Kěyǐ, zhǎodào yǐhòu wǒmen huì liánxì nín.",
+        "Được, sau khi tìm thấy chúng tôi sẽ liên hệ với anh."
+      ]
+    ],
+    "mission": "Băng chuyền số 3 đã dừng mà vali đỏ của bạn vẫn chưa ra. Hãy báo sự việc, mô tả vali và hỏi xem có thể để lại địa chỉ khách sạn thay cho số điện thoại không.",
+    "model": 1
+  },
+  {
+    "day": 19,
+    "title": "Hỏi đường đến ga tàu điện",
+    "goal": "Hỏi lối đi bộ, nghe chỉ dẫn theo mốc và xác nhận nơi cần rẽ.",
+    "words": [
+      [
+        "地铁站",
+        "dìtiězhàn",
+        "ga tàu điện ngầm"
+      ],
+      [
+        "怎么走",
+        "zěnme zǒu",
+        "đi thế nào"
+      ],
+      [
+        "一直",
+        "yìzhí",
+        "thẳng một mạch"
+      ],
+      [
+        "路口",
+        "lùkǒu",
+        "giao lộ"
+      ],
+      [
+        "左转",
+        "zuǒzhuǎn",
+        "rẽ trái"
+      ]
+    ],
+    "pattern": "先…，再…。 Dùng 先 để nêu bước đầu và 再 để chỉ việc tiếp theo khi hướng dẫn đường.",
+    "tip": "Đếm giao lộ bằng 第一个路口 (dì yī ge lùkǒu) và 第二个路口 (dì èr ge lùkǒu). Nhắc lại đúng thứ tự trước khi đi.",
+    "dialogue": [
+      [
+        "请问，去地铁站怎么走？",
+        "Qǐngwèn, qù dìtiězhàn zěnme zǒu?",
+        "Xin hỏi, đi đến ga tàu điện ngầm thế nào?"
+      ],
+      [
+        "先一直往前走，到了第二个路口再左转。",
+        "Xiān yìzhí wǎng qián zǒu, dào le dì èr ge lùkǒu zài zuǒzhuǎn.",
+        "Trước tiên cứ đi thẳng, đến giao lộ thứ hai thì rẽ trái."
+      ],
+      [
+        "是过了银行再左转吗？",
+        "Shì guò le yínháng zài zuǒzhuǎn ma?",
+        "Có phải qua ngân hàng rồi mới rẽ trái không?"
+      ],
+      [
+        "对，地铁站就在银行后面。",
+        "Duì, dìtiězhàn jiù zài yínháng hòumian.",
+        "Đúng, ga ở ngay sau ngân hàng."
+      ]
+    ],
+    "mission": "Hỏi lối đi bộ đến ga. Xác nhận lại lần này bạn cần rẽ phải ở giao lộ đầu tiên, trước khi đến ngân hàng.",
+    "model": 2
+  },
+  {
+    "day": 20,
+    "title": "Chọn tuyến và đổi tàu điện",
+    "goal": "Hỏi tuyến cần đi, nơi đổi tàu và hướng tàu sau khi chuyển tuyến.",
+    "words": [
+      [
+        "几号线",
+        "jǐ hào xiàn",
+        "tuyến số mấy"
+      ],
+      [
+        "换乘",
+        "huànchéng",
+        "chuyển tuyến"
+      ],
+      [
+        "哪一站",
+        "nǎ yí zhàn",
+        "ga nào"
+      ],
+      [
+        "方向",
+        "fāngxiàng",
+        "hướng"
+      ],
+      [
+        "坐反",
+        "zuòfǎn",
+        "đi nhầm chiều xe hoặc tàu"
+      ]
+    ],
+    "pattern": "先坐…号线，再换乘…号线。 Nêu tuyến đầu sau 坐 và tuyến cần đổi sau 换乘.",
+    "tip": "Hãy đối chiếu hướng tàu với tên ga cuối tuyến trên biển. Các tên ga trong bài là ví dụ để tập hỏi đường.",
+    "dialogue": [
+      [
+        "请问，去博物馆坐几号线？",
+        "Qǐngwèn, qù bówùguǎn zuò jǐ hào xiàn?",
+        "Xin hỏi, đến bảo tàng thì đi tuyến số mấy?"
+      ],
+      [
+        "先坐二号线，再换乘五号线。",
+        "Xiān zuò èr hào xiàn, zài huànchéng wǔ hào xiàn.",
+        "Đi tuyến số 2 trước rồi đổi sang tuyến số 5."
+      ],
+      [
+        "在哪一站换乘？我怕坐反了。",
+        "Zài nǎ yí zhàn huànchéng? Wǒ pà zuòfǎn le.",
+        "Đổi tuyến ở ga nào? Tôi sợ đi nhầm chiều."
+      ],
+      [
+        "在南门站换，坐往北站方向的车。",
+        "Zài Nánmén Zhàn huàn, zuò wǎng Běizhàn fāngxiàng de chē.",
+        "Đổi ở ga Cửa Nam, đi tàu về hướng Ga Bắc."
+      ]
+    ],
+    "mission": "Bạn cần tới công viên. Hãy hỏi nên đi tuyến nào, phải đổi từ tuyến 3 sang tuyến 1 ở ga nào và đi về hướng nào.",
+    "model": 2
+  }
+]

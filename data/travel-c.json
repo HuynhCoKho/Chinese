@@ -1,0 +1,1162 @@
+[
+  {
+    "day": 41,
+    "title": "Quét mã nhưng chưa trả được tiền",
+    "goal": "Báo giao dịch lỗi, hỏi người bán đã nhận tiền chưa và xin đổi cách trả.",
+    "words": [
+      [
+        "扫码",
+        "sǎomǎ",
+        "quét mã"
+      ],
+      [
+        "付款",
+        "fùkuǎn",
+        "trả tiền"
+      ],
+      [
+        "失败",
+        "shībài",
+        "thất bại"
+      ],
+      [
+        "到账",
+        "dàozhàng",
+        "tiền vào tài khoản"
+      ],
+      [
+        "现金",
+        "xiànjīn",
+        "tiền mặt"
+      ]
+    ],
+    "pattern": "…了吗？ dùng để hỏi một việc đã xảy ra chưa, chẳng hạn tiền đã vào tài khoản chưa.",
+    "tip": "到账 nói về phía nhận tiền. Khi nghe 还没, người bán đang nói “vẫn chưa”.",
+    "dialogue": [
+      [
+        "我扫码付款，怎么显示失败了？",
+        "Wǒ sǎomǎ fùkuǎn, zěnme xiǎnshì shībài le?",
+        "Tôi quét mã trả tiền, sao máy lại báo lỗi nhỉ?"
+      ],
+      [
+        "您稍等，我查一下。",
+        "Nín shāo děng, wǒ chá yíxià.",
+        "Anh chị chờ một chút, để tôi kiểm tra."
+      ],
+      [
+        "钱到账了吗？没到账的话，我可以付现金吗？",
+        "Qián dàozhàng le ma? Méi dàozhàng de huà, wǒ kěyǐ fù xiànjīn ma?",
+        "Tiền đã vào tài khoản chưa ạ? Nếu chưa thì tôi trả tiền mặt được không?"
+      ],
+      [
+        "还没到账。可以收现金。",
+        "Hái méi dàozhàng. Kěyǐ shōu xiànjīn.",
+        "Tiền vẫn chưa vào. Cửa hàng có nhận tiền mặt."
+      ]
+    ],
+    "mission": "Máy báo lỗi khi bạn mua hai chai nước. Hỏi xem cửa hàng đã nhận tiền chưa và xin trả bằng thẻ nếu tiền chưa vào.",
+    "model": 3
+  },
+  {
+    "day": 42,
+    "title": "Nhập vai mua quà và trả tiền",
+    "goal": "Thương lượng giá khi mua hai món rồi xử lý tình huống thanh toán lỗi.",
+    "words": [
+      [
+        "两件",
+        "liǎng jiàn",
+        "hai chiếc áo"
+      ],
+      [
+        "便宜",
+        "piányi",
+        "rẻ"
+      ],
+      [
+        "一共",
+        "yígòng",
+        "tổng cộng"
+      ],
+      [
+        "到账",
+        "dàozhàng",
+        "tiền vào tài khoản"
+      ],
+      [
+        "现金",
+        "xiànjīn",
+        "tiền mặt"
+      ]
+    ],
+    "pattern": "买…能便宜点儿吗？ nêu số lượng muốn mua trước khi hỏi người bán có thể giảm giá không.",
+    "tip": "Khi người bán nói 一共, số tiền theo sau là tổng của cả đơn. Nhắc lại số đó để xác nhận.",
+    "dialogue": [
+      [
+        "买两件外套能便宜点儿吗？",
+        "Mǎi liǎng jiàn wàitào néng piányi diǎnr ma?",
+        "Mua hai chiếc áo khoác thì bớt một chút được không?"
+      ],
+      [
+        "可以，两件一共一百块。您扫码付款吧。",
+        "Kěyǐ, liǎng jiàn yígòng yìbǎi kuài. Nín sǎomǎ fùkuǎn ba.",
+        "Được, hai cái tổng cộng một trăm tệ. Anh chị quét mã trả tiền nhé."
+      ],
+      [
+        "付款失败了。钱到账了吗？",
+        "Fùkuǎn shībài le. Qián dàozhàng le ma?",
+        "Thanh toán báo lỗi rồi. Tiền đã vào chưa ạ?"
+      ],
+      [
+        "没到账。您也可以付现金。",
+        "Méi dàozhàng. Nín yě kěyǐ fù xiànjīn.",
+        "Chưa vào. Anh chị cũng có thể trả tiền mặt."
+      ]
+    ],
+    "mission": "Mua ba chiếc áo làm quà, hỏi giá trọn bộ và xin giảm còn 150 tệ. Nếu quét mã lỗi, hỏi lại người bán trước khi đổi cách trả.",
+    "model": 1
+  },
+  {
+    "day": 43,
+    "title": "Mua vé tham quan tại quầy",
+    "goal": "Mua đúng loại vé cho người lớn và trẻ em, hỏi có cần đặt trước không.",
+    "words": [
+      [
+        "门票",
+        "ménpiào",
+        "vé vào cửa"
+      ],
+      [
+        "预约",
+        "yùyuē",
+        "đặt trước"
+      ],
+      [
+        "成人票",
+        "chéngrénpiào",
+        "vé người lớn"
+      ],
+      [
+        "儿童票",
+        "értóngpiào",
+        "vé trẻ em"
+      ],
+      [
+        "入口",
+        "rùkǒu",
+        "lối vào"
+      ]
+    ],
+    "pattern": "两张…和一张… dùng 张 để đếm vé, nối hai loại vé bằng 和.",
+    "tip": "Phân biệt 预约 là đặt chỗ trước và 买票 là mua vé. Có thể hỏi riêng từng việc.",
+    "dialogue": [
+      [
+        "请问，买门票需要预约吗？",
+        "Qǐngwèn, mǎi ménpiào xūyào yùyuē ma?",
+        "Xin hỏi, mua vé vào cửa có cần đặt trước không?"
+      ],
+      [
+        "今天不用。您要几张？",
+        "Jīntiān bú yòng. Nín yào jǐ zhāng?",
+        "Hôm nay thì không cần. Anh chị mua mấy vé?"
+      ],
+      [
+        "两张成人票和一张儿童票。入口在哪儿？",
+        "Liǎng zhāng chéngrénpiào hé yì zhāng értóngpiào. Rùkǒu zài nǎr?",
+        "Hai vé người lớn và một vé trẻ em. Lối vào ở đâu ạ?"
+      ],
+      [
+        "就在售票处旁边。",
+        "Jiù zài shòupiàochù pángbiān.",
+        "Ở ngay cạnh quầy vé."
+      ]
+    ],
+    "mission": "Hỏi liệu ngày mai có cần đặt trước, mua một vé người lớn và hai vé trẻ em rồi xác nhận lối vào.",
+    "model": 3
+  },
+  {
+    "day": 44,
+    "title": "Hỏi giờ nhận khách cuối cùng",
+    "goal": "Phân biệt giờ mở cửa, giờ ngừng nhận khách và giờ đóng cửa để chọn lúc đến.",
+    "words": [
+      [
+        "开门",
+        "kāimén",
+        "mở cửa"
+      ],
+      [
+        "关门",
+        "guānmén",
+        "đóng cửa"
+      ],
+      [
+        "最晚",
+        "zuìwǎn",
+        "muộn nhất"
+      ],
+      [
+        "进场",
+        "jìnchǎng",
+        "vào khu tham quan"
+      ],
+      [
+        "停止",
+        "tíngzhǐ",
+        "ngừng"
+      ]
+    ],
+    "pattern": "最晚几点可以…？ hỏi mốc giờ muộn nhất còn có thể làm một việc.",
+    "tip": "Nghe kỹ 半 là rưỡi. Khi có hai mốc giờ, nhắc lại giờ ngừng nhận khách trước khi lên đường.",
+    "dialogue": [
+      [
+        "博物馆明天几点开门，几点关门？",
+        "Bówùguǎn míngtiān jǐ diǎn kāimén, jǐ diǎn guānmén?",
+        "Ngày mai bảo tàng mở cửa và đóng cửa lúc mấy giờ ạ?"
+      ],
+      [
+        "早上九点开门，下午五点关门。",
+        "Zǎoshang jiǔ diǎn kāimén, xiàwǔ wǔ diǎn guānmén.",
+        "Chín giờ sáng mở cửa, năm giờ chiều đóng cửa."
+      ],
+      [
+        "那最晚几点可以进场？",
+        "Nà zuìwǎn jǐ diǎn kěyǐ jìnchǎng?",
+        "Vậy muộn nhất mấy giờ tôi còn được vào ạ?"
+      ],
+      [
+        "请在四点半以前来，四点半就停止进场了。",
+        "Qǐng zài sì diǎn bàn yǐqián lái, sì diǎn bàn jiù tíngzhǐ jìnchǎng le.",
+        "Xin đến trước bốn giờ rưỡi. Đúng bốn giờ rưỡi là ngừng nhận khách."
+      ]
+    ],
+    "mission": "Bạn dự kiến đến lúc ba giờ bốn mươi lăm chiều thứ bảy. Hỏi xem còn được vào không và còn bao lâu để tham quan.",
+    "model": 3
+  },
+  {
+    "day": 45,
+    "title": "Nhờ chụp ảnh kỷ niệm",
+    "goal": "Xin phép chụp ảnh rồi nhờ người qua đường chụp cả nhóm và lấy cảnh phía sau.",
+    "words": [
+      [
+        "拍照",
+        "pāizhào",
+        "chụp ảnh"
+      ],
+      [
+        "帮忙",
+        "bāngmáng",
+        "giúp một tay"
+      ],
+      [
+        "合影",
+        "héyǐng",
+        "ảnh chụp chung"
+      ],
+      [
+        "后面",
+        "hòumian",
+        "phía sau"
+      ],
+      [
+        "横着",
+        "héngzhe",
+        "theo chiều ngang"
+      ]
+    ],
+    "pattern": "能把…也拍进去吗？ dùng để nhờ đưa thêm một người hoặc cảnh vật vào khung hình.",
+    "tip": "Nói 横着拍 khi muốn ảnh ngang và 竖着拍 khi muốn ảnh dọc. Có thể xoay điện thoại để minh họa.",
+    "dialogue": [
+      [
+        "您好，这里可以拍照吗？",
+        "Nín hǎo, zhèli kěyǐ pāizhào ma?",
+        "Chào anh, ở đây có được chụp ảnh không ạ?"
+      ],
+      [
+        "可以。需要帮忙吗？",
+        "Kěyǐ. Xūyào bāngmáng ma?",
+        "Được chứ. Anh chị cần giúp gì không?"
+      ],
+      [
+        "请帮我们拍张合影，能把后面的桥也拍进去吗？",
+        "Qǐng bāng wǒmen pāi zhāng héyǐng, néng bǎ hòumian de qiáo yě pāi jìnqu ma?",
+        "Nhờ anh chụp cho chúng tôi một tấm ảnh chung, lấy cả cây cầu phía sau được không?"
+      ],
+      [
+        "没问题，我横着拍。",
+        "Méi wèntí, wǒ héngzhe pāi.",
+        "Được thôi, tôi sẽ chụp ngang."
+      ]
+    ],
+    "mission": "Xin phép chụp ảnh rồi nhờ một người chụp hai tấm dọc cho cả nhà, lấy cả tòa tháp phía sau.",
+    "model": 3
+  },
+  {
+    "day": 46,
+    "title": "Theo đoàn có hướng dẫn viên",
+    "goal": "Hỏi giờ bắt đầu chuyến tham quan, thời lượng và nơi tập trung.",
+    "words": [
+      [
+        "导游",
+        "dǎoyóu",
+        "hướng dẫn viên"
+      ],
+      [
+        "讲解",
+        "jiǎngjiě",
+        "thuyết minh"
+      ],
+      [
+        "开始",
+        "kāishǐ",
+        "bắt đầu"
+      ],
+      [
+        "多久",
+        "duōjiǔ",
+        "bao lâu"
+      ],
+      [
+        "集合",
+        "jíhé",
+        "tập trung"
+      ]
+    ],
+    "pattern": "几点开始？ hỏi giờ bắt đầu, còn 要多久？ hỏi một hoạt động kéo dài bao lâu.",
+    "tip": "Khi nghe 到…集合, ghi lại địa danh đứng giữa hai từ. Đó là điểm hẹn của đoàn.",
+    "dialogue": [
+      [
+        "请问，导游几点开始讲解？",
+        "Qǐngwèn, dǎoyóu jǐ diǎn kāishǐ jiǎngjiě?",
+        "Xin hỏi, mấy giờ hướng dẫn viên bắt đầu thuyết minh?"
+      ],
+      [
+        "十点开始，先看一楼的展品。",
+        "Shí diǎn kāishǐ, xiān kàn yī lóu de zhǎnpǐn.",
+        "Mười giờ bắt đầu, trước tiên sẽ xem hiện vật ở tầng một."
+      ],
+      [
+        "大概要多久？我们在哪儿集合？",
+        "Dàgài yào duōjiǔ? Wǒmen zài nǎr jíhé?",
+        "Khoảng bao lâu ạ? Chúng tôi tập trung ở đâu?"
+      ],
+      [
+        "一个小时。请提前五分钟到大厅集合。",
+        "Yí ge xiǎoshí. Qǐng tíqián wǔ fēnzhōng dào dàtīng jíhé.",
+        "Một tiếng. Xin tập trung ở sảnh trước năm phút."
+      ]
+    ],
+    "mission": "Bạn chỉ còn bốn mươi phút. Hỏi đoàn buổi chiều bắt đầu lúc nào, kéo dài bao lâu và có kịp tham gia không.",
+    "model": 1
+  },
+  {
+    "day": 47,
+    "title": "Tìm đoàn khi bị lạc",
+    "goal": "Mô tả vị trí hiện tại và nhờ nhân viên liên lạc với hướng dẫn viên.",
+    "words": [
+      [
+        "走散",
+        "zǒusàn",
+        "lạc nhau"
+      ],
+      [
+        "旅行团",
+        "lǚxíngtuán",
+        "đoàn du lịch"
+      ],
+      [
+        "附近",
+        "fùjìn",
+        "gần đây"
+      ],
+      [
+        "联系",
+        "liánxì",
+        "liên lạc"
+      ],
+      [
+        "原地",
+        "yuándì",
+        "ngay tại chỗ"
+      ]
+    ],
+    "pattern": "我跟…走散了。 nêu người hoặc nhóm mình bị lạc bằng cách đặt họ ngay sau 跟.",
+    "tip": "Để người khác tìm được mình, nói tên cổng cùng một vật dễ nhận thấy như biển hiệu hay đài phun nước.",
+    "dialogue": [
+      [
+        "我跟旅行团走散了，能帮帮我吗？",
+        "Wǒ gēn lǚxíngtuán zǒusàn le, néng bāngbang wǒ ma?",
+        "Tôi bị lạc đoàn du lịch, anh giúp tôi được không?"
+      ],
+      [
+        "您附近有什么标志？",
+        "Nín fùjìn yǒu shénme biāozhì?",
+        "Gần anh chị có dấu hiệu gì dễ nhận ra?"
+      ],
+      [
+        "我在东门的喷泉旁边，能帮我联系导游吗？",
+        "Wǒ zài dōngmén de pēnquán pángbiān, néng bāng wǒ liánxì dǎoyóu ma?",
+        "Tôi ở cạnh đài phun nước cổng đông. Anh liên lạc giúp tôi với hướng dẫn viên được không?"
+      ],
+      [
+        "可以，请您在原地等一下。",
+        "Kěyǐ, qǐng nín zài yuándì děng yíxià.",
+        "Được ạ, anh chị vui lòng đợi tại chỗ một lát."
+      ]
+    ],
+    "mission": "Bạn bị lạc bạn ở cổng bắc, cạnh quán cà phê. Gọi cho nhân viên, tả vị trí và nhờ họ liên lạc với bạn.",
+    "model": 1
+  },
+  {
+    "day": 48,
+    "title": "Nhập vai đến muộn giờ tham quan",
+    "goal": "Xác nhận vé còn dùng được, hỏi điểm hẹn mới và xin trợ giúp để theo kịp đoàn.",
+    "words": [
+      [
+        "门票",
+        "ménpiào",
+        "vé vào cửa"
+      ],
+      [
+        "进场",
+        "jìnchǎng",
+        "vào khu tham quan"
+      ],
+      [
+        "导游",
+        "dǎoyóu",
+        "hướng dẫn viên"
+      ],
+      [
+        "集合",
+        "jíhé",
+        "tập trung"
+      ],
+      [
+        "联系",
+        "liánxì",
+        "liên lạc"
+      ]
+    ],
+    "pattern": "…还可以…吗？ dùng 还 để hỏi một lựa chọn còn khả thi khi tình hình đã thay đổi hay không.",
+    "tip": "Khi đổi điểm hẹn, nhắc lại cả vị trí và giờ mới trong cùng một lượt nói.",
+    "dialogue": [
+      [
+        "我来晚了，这张门票还可以进场吗？",
+        "Wǒ lái wǎn le, zhè zhāng ménpiào hái kěyǐ jìnchǎng ma?",
+        "Tôi đến muộn, vé này vẫn dùng để vào được chứ ạ?"
+      ],
+      [
+        "可以，不过导游已经带团进去了。",
+        "Kěyǐ, búguò dǎoyóu yǐjīng dài tuán jìnqu le.",
+        "Được, nhưng hướng dẫn viên đã dẫn đoàn vào rồi."
+      ],
+      [
+        "能帮我联系导游，问问下一次在哪儿集合吗？",
+        "Néng bāng wǒ liánxì dǎoyóu, wènwen xià yí cì zài nǎr jíhé ma?",
+        "Anh liên lạc với hướng dẫn viên giúp tôi và hỏi lần tới tập trung ở đâu được không?"
+      ],
+      [
+        "我刚问了，十一点在西门集合。",
+        "Wǒ gāng wèn le, shíyī diǎn zài xīmén jíhé.",
+        "Tôi vừa hỏi rồi, mười một giờ tập trung ở cổng tây."
+      ]
+    ],
+    "mission": "Đóng vai người đến muộn mười lăm phút. Hỏi về vé, nhờ tìm đoàn và xác nhận lại điểm hẹn lúc hai giờ ở cổng nam.",
+    "model": 1
+  },
+  {
+    "day": 49,
+    "title": "Tìm chiếc ba lô bỏ quên",
+    "goal": "Báo nơi có thể đã bỏ quên đồ và mô tả hai đặc điểm để nhận dạng.",
+    "words": [
+      [
+        "背包",
+        "bēibāo",
+        "ba lô"
+      ],
+      [
+        "落在",
+        "là zài",
+        "để quên ở"
+      ],
+      [
+        "失物招领处",
+        "shīwù zhāolǐngchù",
+        "quầy đồ thất lạc"
+      ],
+      [
+        "黑色",
+        "hēisè",
+        "màu đen"
+      ],
+      [
+        "挂着",
+        "guàzhe",
+        "có treo"
+      ]
+    ],
+    "pattern": "我把…落在…了。 đặt món đồ sau 把 và nơi bỏ quên sau 落在.",
+    "tip": "Trong nghĩa bỏ quên, chữ 落 đọc là “là” (thanh 4). Nêu màu sắc rồi thêm một dấu hiệu riêng để phân biệt đồ giống nhau.",
+    "dialogue": [
+      [
+        "我把背包落在公交车上了，失物招领处在哪儿？",
+        "Wǒ bǎ bēibāo là zài gōngjiāochē shang le, shīwù zhāolǐngchù zài nǎr?",
+        "Tôi để quên ba lô trên xe buýt. Quầy đồ thất lạc ở đâu ạ?"
+      ],
+      [
+        "这里就是。您的背包是什么样的？",
+        "Zhèli jiù shì. Nín de bēibāo shì shénme yàng de?",
+        "Đây chính là quầy đó. Ba lô của anh chị trông thế nào?"
+      ],
+      [
+        "黑色的，上面挂着一只小熊。",
+        "Hēisè de, shàngmian guàzhe yì zhī xiǎoxióng.",
+        "Màu đen, bên ngoài có treo một con gấu nhỏ."
+      ],
+      [
+        "我查一下。您坐的是几路车？",
+        "Wǒ chá yíxià. Nín zuò de shì jǐ lù chē?",
+        "Để tôi kiểm tra. Anh chị đi xe buýt tuyến số mấy?"
+      ]
+    ],
+    "mission": "Báo đã quên một túi màu xanh có móc khóa đỏ trên xe buýt tuyến 8. Hỏi xem có ai nhặt được chưa.",
+    "model": 1
+  },
+  {
+    "day": 50,
+    "title": "Nhờ hỗ trợ khi mất hộ chiếu",
+    "goal": "Thông báo mất hộ chiếu, kể lần cuối nhìn thấy và xin trợ giúp liên lạc.",
+    "words": [
+      [
+        "护照",
+        "hùzhào",
+        "hộ chiếu"
+      ],
+      [
+        "找不到",
+        "zhǎo bu dào",
+        "tìm không thấy"
+      ],
+      [
+        "最后一次",
+        "zuìhòu yí cì",
+        "lần cuối"
+      ],
+      [
+        "前台",
+        "qiántái",
+        "quầy lễ tân"
+      ],
+      [
+        "领事馆",
+        "lǐngshìguǎn",
+        "lãnh sự quán"
+      ]
+    ],
+    "pattern": "最后一次看到…是在… dùng để kể lần cuối thấy một vật ở đâu hoặc vào lúc nào.",
+    "tip": "找不到 diễn tả đã tìm mà chưa thấy. Cụm này hữu ích khi chưa biết mình để quên ở đâu.",
+    "dialogue": [
+      [
+        "我的护照找不到了，能帮我一下吗？",
+        "Wǒ de hùzhào zhǎo bu dào le, néng bāng wǒ yíxià ma?",
+        "Tôi tìm không thấy hộ chiếu, anh giúp tôi một chút được không?"
+      ],
+      [
+        "您最后一次看到护照是在哪儿？",
+        "Nín zuìhòu yí cì kàndào hùzhào shì zài nǎr?",
+        "Lần cuối anh chị thấy hộ chiếu là ở đâu?"
+      ],
+      [
+        "在酒店前台。能帮我联系越南领事馆吗？",
+        "Zài jiǔdiàn qiántái. Néng bāng wǒ liánxì Yuènán lǐngshìguǎn ma?",
+        "Ở quầy lễ tân khách sạn. Anh giúp tôi liên lạc với lãnh sự quán Việt Nam được không?"
+      ],
+      [
+        "可以，我帮您查一下电话号码。",
+        "Kěyǐ, wǒ bāng nín chá yíxià diànhuà hàomǎ.",
+        "Được, để tôi tra số điện thoại giúp anh chị."
+      ]
+    ],
+    "mission": "Kể rằng lần cuối thấy hộ chiếu là sáng nay ở nhà ga. Nhờ lễ tân gọi cho quầy đồ thất lạc của ga.",
+    "model": 2
+  },
+  {
+    "day": 51,
+    "title": "Nói rõ mình không khỏe",
+    "goal": "Diễn tả cảm giác khó chịu, thời điểm bắt đầu và nhu cầu tìm người hỗ trợ.",
+    "words": [
+      [
+        "不舒服",
+        "bù shūfu",
+        "không khỏe"
+      ],
+      [
+        "头晕",
+        "tóuyūn",
+        "chóng mặt"
+      ],
+      [
+        "恶心",
+        "ěxin",
+        "buồn nôn"
+      ],
+      [
+        "从",
+        "cóng",
+        "từ"
+      ],
+      [
+        "医务室",
+        "yīwùshì",
+        "phòng y tế"
+      ]
+    ],
+    "pattern": "从…开始就… diễn tả tình trạng đã xuất hiện từ một mốc thời gian và kéo dài đến hiện tại.",
+    "tip": "Để trả lời câu hỏi 什么时候开始的, có thể nói một mốc ngắn như 今天早上 rồi mới kể thêm.",
+    "dialogue": [
+      [
+        "我有点儿不舒服，这里有医务室吗？",
+        "Wǒ yǒudiǎnr bù shūfu, zhèli yǒu yīwùshì ma?",
+        "Tôi thấy hơi khó chịu. Ở đây có phòng y tế không?"
+      ],
+      [
+        "有，您哪儿不舒服？",
+        "Yǒu, nín nǎr bù shūfu?",
+        "Có ạ, anh chị thấy khó chịu ở đâu?"
+      ],
+      [
+        "我从早上开始就头晕，还有点儿恶心。",
+        "Wǒ cóng zǎoshang kāishǐ jiù tóuyūn, hái yǒudiǎnr ěxin.",
+        "Từ sáng tôi đã thấy chóng mặt, còn hơi buồn nôn nữa."
+      ],
+      [
+        "我带您去医务室吧。",
+        "Wǒ dài nín qù yīwùshì ba.",
+        "Để tôi đưa anh chị đến phòng y tế nhé."
+      ]
+    ],
+    "mission": "Bạn đồng hành thấy đau bụng từ trưa. Nói thay bạn, hỏi có phòng y tế không và xin người chỉ đường.",
+    "model": 3
+  },
+  {
+    "day": 52,
+    "title": "Nhờ gọi xe cấp cứu",
+    "goal": "Nói ngắn gọn điều vừa xảy ra, yêu cầu gọi xe và nêu vị trí chính xác.",
+    "words": [
+      [
+        "救护车",
+        "jiùhùchē",
+        "xe cấp cứu"
+      ],
+      [
+        "晕倒",
+        "yūndǎo",
+        "ngất xỉu"
+      ],
+      [
+        "具体",
+        "jùtǐ",
+        "cụ thể"
+      ],
+      [
+        "位置",
+        "wèizhi",
+        "vị trí"
+      ],
+      [
+        "马上",
+        "mǎshàng",
+        "ngay lập tức"
+      ]
+    ],
+    "pattern": "请帮我叫…！ Nói rõ cần người nghe gọi giúp ai hoặc phương tiện gì.",
+    "tip": "Tập nói tên địa điểm, số cổng rồi mốc gần nhất thành ba cụm ngắn để người nghe dễ ghi lại.",
+    "dialogue": [
+      [
+        "请帮我叫救护车！我朋友晕倒了！",
+        "Qǐng bāng wǒ jiào jiùhùchē! Wǒ péngyou yūndǎo le!",
+        "Làm ơn gọi xe cấp cứu giúp tôi! Bạn tôi ngất rồi!"
+      ],
+      [
+        "请告诉我你们的具体位置。",
+        "Qǐng gàosu wǒ nǐmen de jùtǐ wèizhi.",
+        "Xin cho tôi biết vị trí cụ thể của các anh chị."
+      ],
+      [
+        "我们在火车站三号门外，出租车站旁边。",
+        "Wǒmen zài huǒchēzhàn sān hào mén wài, chūzūchēzhàn pángbiān.",
+        "Chúng tôi ở ngoài cổng số ba của ga tàu, cạnh bến taxi."
+      ],
+      [
+        "好，我马上打电话。",
+        "Hǎo, wǒ mǎshàng dǎ diànhuà.",
+        "Được, tôi gọi điện ngay."
+      ]
+    ],
+    "mission": "Đóng vai người gọi cho lễ tân. Nhờ gọi xe cấp cứu cho một người vừa ngất ở sảnh tầng hai, cạnh thang máy.",
+    "model": 1
+  },
+  {
+    "day": 53,
+    "title": "Xin người hỗ trợ phiên dịch",
+    "goal": "Hỏi nơi tìm người biết tiếng Việt và đề nghị hỗ trợ qua điện thoại.",
+    "words": [
+      [
+        "服务台",
+        "fúwùtái",
+        "quầy dịch vụ"
+      ],
+      [
+        "越南语",
+        "Yuènányǔ",
+        "tiếng Việt"
+      ],
+      [
+        "翻译",
+        "fānyì",
+        "phiên dịch"
+      ],
+      [
+        "通过",
+        "tōngguò",
+        "thông qua"
+      ],
+      [
+        "听不懂",
+        "tīng bu dǒng",
+        "nghe không hiểu"
+      ]
+    ],
+    "pattern": "有人会说…吗？ dùng để tìm người biết một ngôn ngữ. Thay phần trống bằng tên ngôn ngữ.",
+    "tip": "听不懂 là nghe nhưng không hiểu. Nếu âm thanh quá nhỏ hoặc bị rè, dùng 听不清 để nói nghe không rõ.",
+    "dialogue": [
+      [
+        "我听不懂，服务台有人会说越南语吗？",
+        "Wǒ tīng bu dǒng, fúwùtái yǒu rén huì shuō Yuènányǔ ma?",
+        "Tôi nghe không hiểu. Quầy dịch vụ có ai biết nói tiếng Việt không?"
+      ],
+      [
+        "现在没有。您需要翻译吗？",
+        "Xiànzài méiyǒu. Nín xūyào fānyì ma?",
+        "Hiện giờ thì không. Anh chị cần phiên dịch ạ?"
+      ],
+      [
+        "对，能请人通过电话帮我翻译吗？",
+        "Duì, néng qǐng rén tōngguò diànhuà bāng wǒ fānyì ma?",
+        "Vâng, có thể nhờ người phiên dịch qua điện thoại cho tôi không?"
+      ],
+      [
+        "可以，我给同事打个电话。",
+        "Kěyǐ, wǒ gěi tóngshì dǎ ge diànhuà.",
+        "Được, tôi gọi cho đồng nghiệp nhé."
+      ]
+    ],
+    "mission": "Ở quầy vé không có ai nói tiếng Việt. Hỏi có người biết tiếng Anh không rồi đề nghị họ viết lại thông tin giúp mình.",
+    "model": 1
+  },
+  {
+    "day": 54,
+    "title": "Nhập vai cầu cứu ở nhà ga",
+    "goal": "Đồng thời báo mất đồ và nói mình không khỏe, xác định việc cần được giúp trước.",
+    "words": [
+      [
+        "背包",
+        "bēibāo",
+        "ba lô"
+      ],
+      [
+        "护照",
+        "hùzhào",
+        "hộ chiếu"
+      ],
+      [
+        "头晕",
+        "tóuyūn",
+        "chóng mặt"
+      ],
+      [
+        "医务室",
+        "yīwùshì",
+        "phòng y tế"
+      ],
+      [
+        "失物招领处",
+        "shīwù zhāolǐngchù",
+        "quầy đồ thất lạc"
+      ]
+    ],
+    "pattern": "先…再… dùng để sắp thứ tự hai việc khi có nhiều yêu cầu cùng lúc.",
+    "tip": "Khi quên từ chỉ món đồ, hãy bắt đầu bằng màu sắc và thứ đựng bên trong. Dùng 里面有 để giới thiệu đồ bên trong.",
+    "dialogue": [
+      [
+        "我的背包不见了，里面有护照。我现在还有点儿头晕。",
+        "Wǒ de bēibāo bú jiàn le, lǐmian yǒu hùzhào. Wǒ xiànzài hái yǒudiǎnr tóuyūn.",
+        "Ba lô của tôi biến mất rồi, hộ chiếu ở bên trong. Giờ tôi còn thấy hơi chóng mặt nữa."
+      ],
+      [
+        "您想先去哪儿？",
+        "Nín xiǎng xiān qù nǎr?",
+        "Anh chị muốn đến đâu trước?"
+      ],
+      [
+        "请先带我去医务室，再帮我联系失物招领处，好吗？",
+        "Qǐng xiān dài wǒ qù yīwùshì, zài bāng wǒ liánxì shīwù zhāolǐngchù, hǎo ma?",
+        "Xin đưa tôi đến phòng y tế trước, rồi giúp tôi liên lạc với quầy đồ thất lạc được không?"
+      ],
+      [
+        "好的，我也会请同事帮您找包。",
+        "Hǎo de, wǒ yě huì qǐng tóngshì bāng nín zhǎo bāo.",
+        "Được, tôi cũng sẽ nhờ đồng nghiệp tìm túi giúp anh chị."
+      ]
+    ],
+    "mission": "Bạn mất túi đựng điện thoại, còn bạn đi cùng thấy buồn nôn. Trình bày cả hai việc và nhờ nhân viên hỗ trợ theo thứ tự mình chọn.",
+    "model": 3
+  },
+  {
+    "day": 55,
+    "title": "Mua vé tàu cao tốc",
+    "goal": "Hỏi chuyến sớm nhất đến đúng thành phố, chọn hạng ghế và nhờ xếp chỗ cạnh nhau.",
+    "words": [
+      [
+        "高铁",
+        "gāotiě",
+        "tàu cao tốc"
+      ],
+      [
+        "最早",
+        "zuìzǎo",
+        "sớm nhất"
+      ],
+      [
+        "出发",
+        "chūfā",
+        "khởi hành"
+      ],
+      [
+        "二等座",
+        "èrděngzuò",
+        "ghế hạng hai"
+      ],
+      [
+        "挨着",
+        "āizhe",
+        "sát cạnh nhau"
+      ]
+    ],
+    "pattern": "去…的高铁最早几点出发？ đặt tên nơi đến giữa 去 và 的 để hỏi chuyến sớm nhất.",
+    "tip": "Khi đi cùng bạn, nói 两个座位挨着 để nhấn mạnh cần hai chỗ ngồi liền nhau.",
+    "dialogue": [
+      [
+        "明天去上海的高铁最早几点出发？",
+        "Míngtiān qù Shànghǎi de gāotiě zuìzǎo jǐ diǎn chūfā?",
+        "Chuyến tàu cao tốc sớm nhất đi Thượng Hải ngày mai khởi hành lúc mấy giờ?"
+      ],
+      [
+        "早上七点。二等座还有票。",
+        "Zǎoshang qī diǎn. Èrděngzuò hái yǒu piào.",
+        "Bảy giờ sáng. Ghế hạng hai vẫn còn vé."
+      ],
+      [
+        "我要两张，能安排两个挨着的座位吗？",
+        "Wǒ yào liǎng zhāng, néng ānpái liǎng ge āizhe de zuòwèi ma?",
+        "Tôi mua hai vé, có thể xếp hai chỗ cạnh nhau không?"
+      ],
+      [
+        "可以，在六号车厢。",
+        "Kěyǐ, zài liù hào chēxiāng.",
+        "Được ạ, ở toa số sáu."
+      ]
+    ],
+    "mission": "Hỏi chuyến tàu sớm nhất đi Bắc Kinh sáng thứ hai. Mua ba vé hạng hai và hỏi có thể ngồi liền nhau không.",
+    "model": 1
+  },
+  {
+    "day": 56,
+    "title": "Đổi sang chuyến tàu khác",
+    "goal": "Yêu cầu đổi giờ khởi hành, nghe phương án còn chỗ và hỏi tiền chênh lệch.",
+    "words": [
+      [
+        "改签",
+        "gǎiqiān",
+        "đổi vé sang chuyến khác"
+      ],
+      [
+        "车票",
+        "chēpiào",
+        "vé tàu xe"
+      ],
+      [
+        "晚一点",
+        "wǎn yìdiǎn",
+        "muộn hơn một chút"
+      ],
+      [
+        "那趟",
+        "nà tàng",
+        "chuyến đó"
+      ],
+      [
+        "补差价",
+        "bǔ chājià",
+        "trả thêm phần chênh lệch"
+      ]
+    ],
+    "pattern": "把车票改签到… dùng để nói rõ muốn đổi vé sang ngày hoặc chuyến nào.",
+    "tip": "趟 dùng để đếm chuyến đi. Nhắc lại giờ kèm 那趟 để tránh nhầm giữa các chuyến vừa được đề nghị.",
+    "dialogue": [
+      [
+        "我想把车票改签到晚一点的车次。",
+        "Wǒ xiǎng bǎ chēpiào gǎiqiān dào wǎn yìdiǎn de chēcì.",
+        "Tôi muốn đổi vé sang chuyến muộn hơn một chút."
+      ],
+      [
+        "下午两点和四点都还有票。",
+        "Xiàwǔ liǎng diǎn hé sì diǎn dōu hái yǒu piào.",
+        "Cả chuyến hai giờ và bốn giờ chiều đều còn vé."
+      ],
+      [
+        "那就改到四点那趟吧。需要补差价吗？",
+        "Nà jiù gǎi dào sì diǎn nà tàng ba. Xūyào bǔ chājià ma?",
+        "Vậy đổi sang chuyến bốn giờ nhé. Tôi có phải trả thêm chênh lệch không?"
+      ],
+      [
+        "这趟要补二十元。",
+        "Zhè tàng yào bǔ èrshí yuán.",
+        "Chuyến này cần trả thêm hai mươi tệ."
+      ]
+    ],
+    "mission": "Bạn muốn đổi sang chuyến sớm hơn hai tiếng. Hỏi còn vé không và phải trả thêm bao nhiêu.",
+    "model": 1
+  },
+  {
+    "day": 57,
+    "title": "Tìm cửa soát vé và sân ga",
+    "goal": "Xác định đúng cửa soát vé, sân ga và hướng đi đến toa của mình.",
+    "words": [
+      [
+        "检票口",
+        "jiǎnpiàokǒu",
+        "cửa soát vé"
+      ],
+      [
+        "站台",
+        "zhàntái",
+        "sân ga"
+      ],
+      [
+        "车厢",
+        "chēxiāng",
+        "toa tàu"
+      ],
+      [
+        "往前走",
+        "wǎng qián zǒu",
+        "đi về phía trước"
+      ],
+      [
+        "左转",
+        "zuǒzhuǎn",
+        "rẽ trái"
+      ]
+    ],
+    "pattern": "从…进去，下楼就是…。 Nêu cửa vào trước, sau đó chỉ địa điểm ở tầng dưới.",
+    "tip": "Sau chữ 号 có thể là cửa, sân ga hoặc toa tàu. Nghe danh từ đi kèm rồi nhắc lại từng cặp.",
+    "dialogue": [
+      [
+        "请问，去杭州的这趟车在哪个检票口检票？",
+        "Qǐngwèn, qù Hángzhōu de zhè tàng chē zài nǎ ge jiǎnpiàokǒu jiǎnpiào?",
+        "Xin hỏi, chuyến đi Hàng Châu này soát vé ở cửa nào?"
+      ],
+      [
+        "从二号检票口进去，下楼就是五号站台。",
+        "Cóng èr hào jiǎnpiàokǒu jìnqu, xià lóu jiù shì wǔ hào zhàntái.",
+        "Vào từ cửa soát vé số hai rồi xuống tầng dưới là sân ga số năm."
+      ],
+      [
+        "到了站台，怎么找八号车厢？",
+        "Dào le zhàntái, zěnme zhǎo bā hào chēxiāng?",
+        "Đến sân ga rồi thì tìm toa số tám thế nào ạ?"
+      ],
+      [
+        "下楼后左转，再往前走。",
+        "Xià lóu hòu zuǒzhuǎn, zài wǎng qián zǒu.",
+        "Xuống tầng dưới rồi rẽ trái, sau đó đi thẳng về phía trước."
+      ]
+    ],
+    "mission": "Vé ghi toa số ba. Hỏi có đúng vào cửa số sáu, xuống sân ga số chín không rồi hỏi hướng đi đến toa.",
+    "model": 2
+  },
+  {
+    "day": 58,
+    "title": "Từ ga tàu ra sân bay",
+    "goal": "Hỏi tuyến đi thẳng, chỗ chuyển phương tiện và kiểm tra có kịp giờ không.",
+    "words": [
+      [
+        "机场",
+        "jīchǎng",
+        "sân bay"
+      ],
+      [
+        "直达",
+        "zhídá",
+        "đi thẳng không đổi chuyến"
+      ],
+      [
+        "换乘",
+        "huànchéng",
+        "chuyển tuyến"
+      ],
+      [
+        "快线",
+        "kuàixiàn",
+        "tuyến tốc hành"
+      ],
+      [
+        "来得及",
+        "lái de jí",
+        "kịp giờ"
+      ]
+    ],
+    "pattern": "…来得及吗？ nêu giờ cần có mặt hoặc chuyến cần đón rồi hỏi có kịp không.",
+    "tip": "Nghe kỹ 差不多 là khoảng chừng và 不一定 là chưa chắc. Có thể hỏi lại thời gian chờ chuyến tiếp theo.",
+    "dialogue": [
+      [
+        "从这里有直达机场的地铁吗？",
+        "Cóng zhèli yǒu zhídá jīchǎng de dìtiě ma?",
+        "Từ đây có tàu điện ngầm đi thẳng ra sân bay không?"
+      ],
+      [
+        "没有，要在下一站换乘机场快线。",
+        "Méiyǒu, yào zài xià yí zhàn huànchéng jīchǎng kuàixiàn.",
+        "Không, phải chuyển sang tuyến tốc hành ra sân bay ở ga kế tiếp."
+      ],
+      [
+        "我得在三点前到机场，现在走来得及吗？",
+        "Wǒ děi zài sān diǎn qián dào jīchǎng, xiànzài zǒu lái de jí ma?",
+        "Tôi phải đến sân bay trước ba giờ. Đi bây giờ có kịp không?"
+      ],
+      [
+        "不一定，下一班快线还要等二十分钟。",
+        "Bú yídìng, xià yì bān kuàixiàn hái yào děng èrshí fēnzhōng.",
+        "Chưa chắc, phải đợi hai mươi phút nữa mới có chuyến tốc hành tiếp theo."
+      ]
+    ],
+    "mission": "Cần đến sân bay trước mười giờ sáng. Hỏi xe buýt có đi thẳng không, phải chờ bao lâu và liệu có kịp giờ không.",
+    "model": 3
+  },
+  {
+    "day": 59,
+    "title": "Xác nhận chuyến bay về nước",
+    "goal": "Hỏi đúng nhà ga, quầy làm thủ tục và giờ ngừng nhận hành lý ký gửi.",
+    "words": [
+      [
+        "航班",
+        "hángbān",
+        "chuyến bay"
+      ],
+      [
+        "航站楼",
+        "hángzhànlóu",
+        "nhà ga sân bay"
+      ],
+      [
+        "值机",
+        "zhíjī",
+        "làm thủ tục bay"
+      ],
+      [
+        "柜台",
+        "guìtái",
+        "quầy giao dịch"
+      ],
+      [
+        "托运",
+        "tuōyùn",
+        "ký gửi hành lý"
+      ]
+    ],
+    "pattern": "在哪个…办理…？ dùng để hỏi phải đến quầy hoặc địa điểm nào để làm thủ tục.",
+    "tip": "航站楼 chỉ cả nhà ga, còn 柜台 là quầy bên trong. Khi hỏi đường, nêu nhà ga trước rồi mới hỏi số quầy.",
+    "dialogue": [
+      [
+        "我坐回河内的航班，在哪个航站楼办理值机？",
+        "Wǒ zuò huí Hénèi de hángbān, zài nǎ ge hángzhànlóu bànlǐ zhíjī?",
+        "Tôi đi chuyến bay về Hà Nội. Tôi làm thủ tục ở nhà ga nào?"
+      ],
+      [
+        "在二号航站楼，您去十二号柜台。",
+        "Zài èr hào hángzhànlóu, nín qù shí'èr hào guìtái.",
+        "Ở nhà ga số hai, anh chị đến quầy số mười hai nhé."
+      ],
+      [
+        "这趟航班几点停止办理行李托运？",
+        "Zhè tàng hángbān jǐ diǎn tíngzhǐ bànlǐ xíngli tuōyùn?",
+        "Chuyến này ngừng nhận hành lý ký gửi lúc mấy giờ?"
+      ],
+      [
+        "下午四点十分。您有几件行李？",
+        "Xiàwǔ sì diǎn shí fēn. Nín yǒu jǐ jiàn xíngli?",
+        "Bốn giờ mười chiều. Anh chị có mấy kiện hành lý?"
+      ]
+    ],
+    "mission": "Bạn bay về Thành phố Hồ Chí Minh với hai va li. Hỏi nhà ga, quầy làm thủ tục và mốc giờ gửi hành lý cuối cùng.",
+    "model": 1
+  },
+  {
+    "day": 60,
+    "title": "Tổng kết hành trình từ ga tàu đến sân bay",
+    "goal": "Giải thích thay đổi lịch trình, hỏi cách nối chuyến và xác nhận giờ đến để kịp về nước.",
+    "words": [
+      [
+        "高铁",
+        "gāotiě",
+        "tàu cao tốc"
+      ],
+      [
+        "改签",
+        "gǎiqiān",
+        "đổi vé sang chuyến khác"
+      ],
+      [
+        "航班",
+        "hángbān",
+        "chuyến bay"
+      ],
+      [
+        "换乘",
+        "huànchéng",
+        "chuyển tuyến"
+      ],
+      [
+        "来得及",
+        "lái de jí",
+        "kịp giờ"
+      ]
+    ],
+    "pattern": "因为…所以… nối lý do với thay đổi trong kế hoạch. Sau đó hỏi một câu cụ thể để tìm phương án mới.",
+    "tip": "Khi kể lại hành trình, dùng 先, 然后 và 最后 để nối ba việc theo thứ tự. Chốt bằng cách nhắc lại giờ và điểm hẹn.",
+    "dialogue": [
+      [
+        "因为航班提前了，所以我想改签高铁票。还有早一点的车吗？",
+        "Yīnwèi hángbān tíqián le, suǒyǐ wǒ xiǎng gǎiqiān gāotiěpiào. Hái yǒu zǎo yìdiǎn de chē ma?",
+        "Vì chuyến bay được đẩy lên sớm nên tôi muốn đổi vé tàu cao tốc. Còn chuyến nào sớm hơn không?"
+      ],
+      [
+        "有，八点那趟九点到南站，出站后可以换乘机场快线。",
+        "Yǒu, bā diǎn nà tàng jiǔ diǎn dào Nánzhàn, chū zhàn hòu kěyǐ huànchéng jīchǎng kuàixiàn.",
+        "Có, chuyến tám giờ đến ga Nam lúc chín giờ. Ra khỏi ga có thể chuyển sang tuyến tốc hành đi sân bay."
+      ],
+      [
+        "那我十点半以前到二号航站楼，来得及吗？",
+        "Nà wǒ shí diǎn bàn yǐqián dào èr hào hángzhànlóu, lái de jí ma?",
+        "Vậy tôi có kịp đến nhà ga số hai trước mười giờ rưỡi không?"
+      ],
+      [
+        "应该来得及。您下车后跟着机场快线的标志走就行。",
+        "Yīnggāi lái de jí. Nín xià chē hòu gēnzhe jīchǎng kuàixiàn de biāozhì zǒu jiù xíng.",
+        "Chắc là kịp. Xuống tàu, anh chị cứ đi theo biển chỉ tuyến tốc hành ra sân bay là được."
+      ]
+    ],
+    "mission": "Không nhìn bài mẫu, diễn ba cảnh nối tiếp trong hai phút. Trả phòng và lấy hành lý đã gửi, đổi vé tàu vì chuyến bay sớm hơn hai giờ, rồi hỏi cách đến nhà ga số một trước mười hai giờ. Nhờ nhắc lại một thông tin và tự xác nhận giờ mới.",
+    "model": 1
+  }
+]

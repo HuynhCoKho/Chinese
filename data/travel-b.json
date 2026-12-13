@@ -1,0 +1,1162 @@
+[
+  {
+    "day": 21,
+    "title": "Đi taxi đến đúng cửa",
+    "goal": "Nói điểm đến, chọn cửa xuống xe và hỏi thời gian đi đường.",
+    "words": [
+      [
+        "师傅",
+        "shīfu",
+        "cách gọi bác tài"
+      ],
+      [
+        "酒店",
+        "jiǔdiàn",
+        "khách sạn"
+      ],
+      [
+        "正门",
+        "zhèngmén",
+        "cổng chính"
+      ],
+      [
+        "多久",
+        "duōjiǔ",
+        "bao lâu"
+      ],
+      [
+        "堵车",
+        "dǔchē",
+        "tắc đường"
+      ]
+    ],
+    "pattern": "到……要多久？ Hỏi mất bao lâu để đến một nơi. Đặt tên nơi đến ngay sau 到.",
+    "tip": "Gọi tài xế là 师傅. Nếu khách sạn có nhiều cổng, hãy nói rõ tên cổng trước khi xe đến.",
+    "dialogue": [
+      [
+        "师傅，请送我去和平酒店。",
+        "Shīfu, qǐng sòng wǒ qù Hépíng Jiǔdiàn.",
+        "Bác tài ơi, cho tôi đến khách sạn Hòa Bình."
+      ],
+      [
+        "您要去正门还是后门？",
+        "Nín yào qù zhèngmén háishi hòumén?",
+        "Anh chị muốn đến cổng chính hay cổng sau?"
+      ],
+      [
+        "去正门。到那儿要多久？",
+        "Qù zhèngmén. Dào nàr yào duōjiǔ?",
+        "Đến cổng chính. Đi đến đó mất bao lâu?"
+      ],
+      [
+        "现在有点儿堵车，大概要半个小时。",
+        "Xiànzài yǒudiǎnr dǔchē, dàgài yào bàn ge xiǎoshí.",
+        "Giờ hơi tắc đường, chắc mất nửa tiếng."
+      ]
+    ],
+    "mission": "Nhờ bác tài đưa đến cổng sau nhà ga và hỏi liệu mười lăm phút nữa có tới nơi không.",
+    "model": 3
+  },
+  {
+    "day": 22,
+    "title": "Lên đúng tuyến xe buýt",
+    "goal": "Kiểm tra tuyến xe, hỏi số trạm và nhờ báo khi đến nơi.",
+    "words": [
+      [
+        "公交车",
+        "gōngjiāochē",
+        "xe buýt"
+      ],
+      [
+        "火车站",
+        "huǒchēzhàn",
+        "ga tàu hỏa"
+      ],
+      [
+        "站",
+        "zhàn",
+        "trạm, bến"
+      ],
+      [
+        "下车",
+        "xià chē",
+        "xuống xe"
+      ],
+      [
+        "提醒",
+        "tíxǐng",
+        "nhắc, báo cho biết"
+      ]
+    ],
+    "pattern": "再坐…站就下车。 Nêu số trạm cần đi thêm giữa 坐 và 站.",
+    "tip": "Phân biệt 几路 để hỏi số hiệu tuyến với 几站 để hỏi số trạm phải đi.",
+    "dialogue": [
+      [
+        "这辆公交车到火车站吗？",
+        "Zhè liàng gōngjiāochē dào huǒchēzhàn ma?",
+        "Xe buýt này có đến ga tàu hỏa không?"
+      ],
+      [
+        "到。再坐四站就下车。",
+        "Dào. Zài zuò sì zhàn jiù xià chē.",
+        "Có. Đi thêm bốn trạm thì xuống."
+      ],
+      [
+        "到了能提醒我一下吗？",
+        "Dào le néng tíxǐng wǒ yíxià ma?",
+        "Đến nơi bác nhắc tôi một tiếng được không?"
+      ],
+      [
+        "没问题，您坐前面吧。",
+        "Méi wèntí, nín zuò qiánmiàn ba.",
+        "Được chứ, anh chị ngồi phía trước nhé."
+      ]
+    ],
+    "mission": "Bạn muốn tới bảo tàng. Hãy hỏi tài xế còn mấy trạm và nhờ báo trước một trạm.",
+    "model": 2
+  },
+  {
+    "day": 23,
+    "title": "Lạc đường về khách sạn",
+    "goal": "Đưa địa chỉ cho người đi đường và xác nhận một mốc dễ nhận ra.",
+    "words": [
+      [
+        "迷路",
+        "mílù",
+        "lạc đường"
+      ],
+      [
+        "地址",
+        "dìzhǐ",
+        "địa chỉ"
+      ],
+      [
+        "路口",
+        "lùkǒu",
+        "giao lộ"
+      ],
+      [
+        "右转",
+        "yòu zhuǎn",
+        "rẽ phải"
+      ],
+      [
+        "对面",
+        "duìmiàn",
+        "phía đối diện"
+      ]
+    ],
+    "pattern": "……在……对面。 Nói nơi cần tìm trước 在 và mốc nhận biết trước 对面.",
+    "tip": "Nhắc lại chỗ rẽ bằng câu hỏi có 对吗 để người chỉ đường kịp sửa nếu bạn nghe nhầm.",
+    "dialogue": [
+      [
+        "不好意思，我迷路了。这是酒店的地址。",
+        "Bù hǎoyìsi, wǒ mílù le. Zhè shì jiǔdiàn de dìzhǐ.",
+        "Xin lỗi, tôi bị lạc. Đây là địa chỉ khách sạn."
+      ],
+      [
+        "您在前面的路口右转。",
+        "Nín zài qiánmiàn de lùkǒu yòu zhuǎn.",
+        "Anh chị rẽ phải ở giao lộ phía trước."
+      ],
+      [
+        "是银行旁边的路口吗？",
+        "Shì yínháng pángbiān de lùkǒu ma?",
+        "Có phải giao lộ cạnh ngân hàng không?"
+      ],
+      [
+        "对，右转就能看见酒店，在超市对面。",
+        "Duì, yòu zhuǎn jiù néng kànjiàn jiǔdiàn, zài chāoshì duìmiàn.",
+        "Đúng rồi, rẽ phải là thấy khách sạn, đối diện siêu thị."
+      ]
+    ],
+    "mission": "Bạn đang ở một hiệu thuốc. Hãy nhờ xem địa chỉ rồi xác nhận có phải rẽ trái ở giao lộ thứ hai không.",
+    "model": 4
+  },
+  {
+    "day": 24,
+    "title": "Nhập vai · Lỡ trạm xe buýt",
+    "goal": "Nói mình đã đi quá trạm, hỏi cách quay lại và xác định lối vào khách sạn.",
+    "words": [
+      [
+        "公交车",
+        "gōngjiāochē",
+        "xe buýt"
+      ],
+      [
+        "下车",
+        "xià chē",
+        "xuống xe"
+      ],
+      [
+        "对面",
+        "duìmiàn",
+        "phía đối diện"
+      ],
+      [
+        "酒店",
+        "jiǔdiàn",
+        "khách sạn"
+      ],
+      [
+        "正门",
+        "zhèngmén",
+        "cổng chính"
+      ]
+    ],
+    "pattern": "先……，再……。 Dùng 先 cho việc làm trước và 再 cho bước tiếp theo khi nhắc lại lộ trình.",
+    "tip": "坐过站了 nghĩa là đã đi quá trạm. Nghe kỹ 下一站 là trạm kế tiếp và 上一站 là trạm vừa qua.",
+    "dialogue": [
+      [
+        "我坐过站了，怎么回和平酒店？",
+        "Wǒ zuò guò zhàn le, zěnme huí Hépíng Jiǔdiàn?",
+        "Tôi đi quá trạm rồi, về khách sạn Hòa Bình thế nào?"
+      ],
+      [
+        "先在下一站下车，再到对面坐公交车。",
+        "Xiān zài xià yí zhàn xià chē, zài dào duìmiàn zuò gōngjiāochē.",
+        "Trước hết xuống ở trạm tới, rồi sang phía đối diện bắt xe buýt."
+      ],
+      [
+        "坐一站就能到酒店正门吗？",
+        "Zuò yí zhàn jiù néng dào jiǔdiàn zhèngmén ma?",
+        "Đi một trạm là đến cổng chính khách sạn phải không?"
+      ],
+      [
+        "对，过了桥就下车。",
+        "Duì, guò le qiáo jiù xià chē.",
+        "Đúng rồi, qua cầu thì xuống."
+      ]
+    ],
+    "mission": "Bạn đã xuống nhầm bến. Hãy hỏi đường về ga tàu, nhắc lại hai bước được chỉ và xác nhận cửa vào.",
+    "model": 2
+  },
+  {
+    "day": 25,
+    "title": "Đặt phòng cho hai người",
+    "goal": "Chọn loại giường, nói số đêm ở và hỏi giá đã gồm bữa sáng chưa.",
+    "words": [
+      [
+        "双床房",
+        "shuāngchuángfáng",
+        "phòng hai giường đơn"
+      ],
+      [
+        "晚",
+        "wǎn",
+        "đêm lưu trú"
+      ],
+      [
+        "房费",
+        "fángfèi",
+        "tiền phòng"
+      ],
+      [
+        "含",
+        "hán",
+        "bao gồm"
+      ],
+      [
+        "早餐",
+        "zǎocān",
+        "bữa sáng"
+      ]
+    ],
+    "pattern": "我想订一间…。 Nêu loại phòng sau 一间. Để nói số đêm, dùng 住 + số + 晚.",
+    "tip": "双床房 có hai giường riêng. Nếu muốn chung một giường lớn, hãy hỏi 大床房.",
+    "dialogue": [
+      [
+        "我想订一间双床房，今晚还有吗？",
+        "Wǒ xiǎng dìng yì jiān shuāngchuángfáng, jīnwǎn hái yǒu ma?",
+        "Tôi muốn đặt một phòng hai giường đơn, tối nay còn phòng không?"
+      ],
+      [
+        "还有，您住几晚？",
+        "Hái yǒu, nín zhù jǐ wǎn?",
+        "Còn ạ, anh chị ở mấy đêm?"
+      ],
+      [
+        "住两晚。房费含早餐吗？",
+        "Zhù liǎng wǎn. Fángfèi hán zǎocān ma?",
+        "Hai đêm. Tiền phòng đã gồm bữa sáng chưa?"
+      ],
+      [
+        "含两份早餐，每晚三百元。",
+        "Hán liǎng fèn zǎocān, měi wǎn sānbǎi yuán.",
+        "Có hai suất ăn sáng, giá mỗi đêm là ba trăm tệ."
+      ]
+    ],
+    "mission": "Đặt một phòng giường lớn từ tối mai cho ba đêm và hỏi tổng tiền phòng.",
+    "model": 1
+  },
+  {
+    "day": 26,
+    "title": "Nhận phòng tại quầy",
+    "goal": "Xác nhận đặt phòng, xuất trình hộ chiếu và hỏi số tiền đặt cọc.",
+    "words": [
+      [
+        "预订",
+        "yùdìng",
+        "đặt trước"
+      ],
+      [
+        "办理",
+        "bànlǐ",
+        "làm thủ tục"
+      ],
+      [
+        "入住",
+        "rùzhù",
+        "nhận phòng, vào ở"
+      ],
+      [
+        "护照",
+        "hùzhào",
+        "hộ chiếu"
+      ],
+      [
+        "押金",
+        "yājīn",
+        "tiền đặt cọc"
+      ]
+    ],
+    "pattern": "需要……吗？ Đặt việc muốn hỏi sau 需要 để biết có cần thực hiện hay không.",
+    "tip": "押金 là khoản cọc. Hỏi riêng 什么时候退押金 để biết khi nào được hoàn cọc.",
+    "dialogue": [
+      [
+        "我有预订，想办理入住。",
+        "Wǒ yǒu yùdìng, xiǎng bànlǐ rùzhù.",
+        "Tôi đã đặt phòng, muốn làm thủ tục nhận phòng."
+      ],
+      [
+        "好的，请出示一下护照。",
+        "Hǎo de, qǐng chūshì yíxià hùzhào.",
+        "Vâng, vui lòng cho tôi xem hộ chiếu."
+      ],
+      [
+        "给您。需要交押金吗？",
+        "Gěi nín. Xūyào jiāo yājīn ma?",
+        "Của anh chị đây. Tôi có cần đặt cọc không?"
+      ],
+      [
+        "需要，押金是两百元。",
+        "Xūyào, yājīn shì liǎngbǎi yuán.",
+        "Có ạ, tiền cọc là hai trăm tệ."
+      ]
+    ],
+    "mission": "Bạn đặt hai phòng dưới tên Nguyễn. Hãy xin nhận phòng và hỏi có thể đặt cọc bằng thẻ không.",
+    "model": 3
+  },
+  {
+    "day": 27,
+    "title": "Gọi lễ tân xin thêm đồ",
+    "goal": "Đọc số phòng và nhờ mang thêm đúng số lượng vật dụng.",
+    "words": [
+      [
+        "前台",
+        "qiántái",
+        "quầy lễ tân"
+      ],
+      [
+        "毛巾",
+        "máojīn",
+        "khăn tắm, khăn mặt"
+      ],
+      [
+        "送",
+        "sòng",
+        "mang đến"
+      ],
+      [
+        "房间",
+        "fángjiān",
+        "phòng"
+      ],
+      [
+        "拖鞋",
+        "tuōxié",
+        "dép đi trong phòng"
+      ]
+    ],
+    "pattern": "能再送……吗？ Thêm 再 trước 送 để xin mang thêm đồ. Nói số lượng kèm lượng từ rồi mới đến tên đồ vật.",
+    "tip": "Đọc từng chữ số của số phòng. Với khăn dùng 条, với một đôi dép dùng 双.",
+    "dialogue": [
+      [
+        "您好，是前台吗？能再送两条毛巾吗？",
+        "Nín hǎo, shì qiántái ma? Néng zài sòng liǎng tiáo máojīn ma?",
+        "Xin chào, lễ tân phải không ạ? Cho tôi xin thêm hai chiếc khăn được không?"
+      ],
+      [
+        "可以，请问您住哪个房间？",
+        "Kěyǐ, qǐngwèn nín zhù nǎ ge fángjiān?",
+        "Được ạ, anh chị ở phòng nào?"
+      ],
+      [
+        "八零六。还需要一双拖鞋。",
+        "Bā líng liù. Hái xūyào yì shuāng tuōxié.",
+        "Phòng 806. Tôi cần thêm một đôi dép nữa."
+      ],
+      [
+        "好的，马上给您送过去。",
+        "Hǎo de, mǎshàng gěi nín sòng guòqu.",
+        "Vâng, chúng tôi sẽ mang lên ngay."
+      ]
+    ],
+    "mission": "Bạn ở phòng 502. Hãy gọi lễ tân xin một chiếc khăn và hai đôi dép, rồi hỏi bao giờ đồ được mang lên.",
+    "model": 1
+  },
+  {
+    "day": 28,
+    "title": "Phòng ồn và yêu cầu đổi phòng",
+    "goal": "Mô tả tiếng ồn, yêu cầu đổi phòng và chọn vị trí yên tĩnh.",
+    "words": [
+      [
+        "空调",
+        "kōngtiáo",
+        "máy điều hòa"
+      ],
+      [
+        "吵",
+        "chǎo",
+        "ồn"
+      ],
+      [
+        "换房",
+        "huàn fáng",
+        "đổi phòng"
+      ],
+      [
+        "安静",
+        "ānjìng",
+        "yên tĩnh"
+      ],
+      [
+        "电梯",
+        "diàntī",
+        "thang máy"
+      ]
+    ],
+    "pattern": "太……了，能……吗？ Dùng 太 và 了 để nói điều gây khó chịu, sau đó đề nghị cách giải quyết.",
+    "tip": "Muốn xa nơi ồn, dùng 离……远一点儿. Muốn ở gần hơn, đổi 远 thành 近.",
+    "dialogue": [
+      [
+        "空调太吵了，能换房吗？",
+        "Kōngtiáo tài chǎo le, néng huàn fáng ma?",
+        "Máy điều hòa ồn quá, tôi đổi phòng được không?"
+      ],
+      [
+        "可以。六楼还有一间空房。",
+        "Kěyǐ. Liù lóu hái yǒu yì jiān kōngfáng.",
+        "Được ạ. Tầng sáu còn một phòng trống."
+      ],
+      [
+        "那间安静吗？我想离电梯远一点儿。",
+        "Nà jiān ānjìng ma? Wǒ xiǎng lí diàntī yuǎn yìdiǎnr.",
+        "Phòng đó có yên tĩnh không? Tôi muốn ở xa thang máy một chút."
+      ],
+      [
+        "很安静，在走廊尽头。",
+        "Hěn ānjìng, zài zǒuláng jìntóu.",
+        "Rất yên tĩnh, ở cuối hành lang."
+      ]
+    ],
+    "mission": "Phòng của bạn sát đường nên ồn. Hãy xin đổi sang phòng yên tĩnh hơn và hỏi có phải trả thêm tiền không.",
+    "model": 1
+  },
+  {
+    "day": 29,
+    "title": "Trả phòng và gửi hành lý",
+    "goal": "Hỏi chỗ giữ hành lý sau khi trả phòng và hẹn giờ lấy lại.",
+    "words": [
+      [
+        "退房",
+        "tuì fáng",
+        "trả phòng"
+      ],
+      [
+        "寄存",
+        "jìcún",
+        "gửi giữ"
+      ],
+      [
+        "行李",
+        "xíngli",
+        "hành lý"
+      ],
+      [
+        "取",
+        "qǔ",
+        "lấy, nhận lại"
+      ],
+      [
+        "凭证",
+        "píngzhèng",
+        "phiếu xác nhận"
+      ]
+    ],
+    "pattern": "……以后，可以……吗？ Đặt việc hoàn thành trước 以后 rồi hỏi xem có thể làm việc tiếp theo không.",
+    "tip": "Khi hẹn giờ lấy đồ, thêm 上午 hoặc 下午 để tránh nhầm giờ sáng và chiều.",
+    "dialogue": [
+      [
+        "退房以后，可以在这儿寄存行李吗？",
+        "Tuì fáng yǐhòu, kěyǐ zài zhèr jìcún xíngli ma?",
+        "Sau khi trả phòng, tôi có thể gửi hành lý ở đây không?"
+      ],
+      [
+        "可以。您几点来取？",
+        "Kěyǐ. Nín jǐ diǎn lái qǔ?",
+        "Được ạ. Mấy giờ anh chị đến lấy?"
+      ],
+      [
+        "下午五点。需要付费吗？",
+        "Xiàwǔ wǔ diǎn. Xūyào fùfèi ma?",
+        "Năm giờ chiều. Tôi có phải trả phí không?"
+      ],
+      [
+        "不用。请收好这张凭证。",
+        "Bú yòng. Qǐng shōuhǎo zhè zhāng píngzhèng.",
+        "Không cần. Anh chị giữ kỹ phiếu này nhé."
+      ]
+    ],
+    "mission": "Bạn có hai va li và sẽ quay lại lúc bảy giờ tối. Hãy hỏi có gửi đến giờ đó được không và lấy đồ ở đâu.",
+    "model": 1
+  },
+  {
+    "day": 30,
+    "title": "Nhập vai · Đến trước giờ nhận phòng",
+    "goal": "Thương lượng phương án gửi đồ và xác nhận thời gian quay lại khi phòng chưa sẵn sàng.",
+    "words": [
+      [
+        "预订",
+        "yùdìng",
+        "đặt trước"
+      ],
+      [
+        "入住",
+        "rùzhù",
+        "nhận phòng, vào ở"
+      ],
+      [
+        "寄存",
+        "jìcún",
+        "gửi giữ"
+      ],
+      [
+        "行李",
+        "xíngli",
+        "hành lý"
+      ],
+      [
+        "前台",
+        "qiántái",
+        "quầy lễ tân"
+      ]
+    ],
+    "pattern": "要到……才能……。 Nêu mốc thời gian sau 到 để diễn đạt phải đợi đến lúc đó mới làm được một việc.",
+    "tip": "Nghe chữ 才 để nhận ra giới hạn về thời gian. Hãy nhắc lại mốc giờ trước khi rời quầy.",
+    "dialogue": [
+      [
+        "我有预订，现在能入住吗？",
+        "Wǒ yǒu yùdìng, xiànzài néng rùzhù ma?",
+        "Tôi đã đặt phòng. Bây giờ nhận phòng được chưa?"
+      ],
+      [
+        "房间还没打扫好，要到下午两点才能入住。",
+        "Fángjiān hái méi dǎsǎo hǎo, yào dào xiàwǔ liǎng diǎn cái néng rùzhù.",
+        "Phòng chưa dọn xong, phải đến hai giờ chiều mới nhận phòng được."
+      ],
+      [
+        "那我先寄存行李，两点再来，可以吗？",
+        "Nà wǒ xiān jìcún xíngli, liǎng diǎn zài lái, kěyǐ ma?",
+        "Vậy tôi gửi hành lý trước rồi hai giờ quay lại, được không?"
+      ],
+      [
+        "可以，请把行李放在前台旁边。",
+        "Kěyǐ, qǐng bǎ xíngli fàng zài qiántái pángbiān.",
+        "Được ạ, anh chị để hành lý cạnh quầy lễ tân nhé."
+      ]
+    ],
+    "mission": "Bạn đến lúc chín giờ sáng và phòng chỉ sẵn sàng lúc ba giờ chiều. Hãy xin gửi đồ, hỏi phí và hẹn giờ quay lại.",
+    "model": 2
+  },
+  {
+    "day": 31,
+    "title": "Xin bàn và hỏi thời gian chờ",
+    "goal": "Nói số khách, chọn chỗ ngồi và quyết định có chờ bàn hay không.",
+    "words": [
+      [
+        "位",
+        "wèi",
+        "vị, người khách"
+      ],
+      [
+        "靠窗",
+        "kào chuāng",
+        "gần cửa sổ"
+      ],
+      [
+        "座位",
+        "zuòwèi",
+        "chỗ ngồi"
+      ],
+      [
+        "等",
+        "děng",
+        "đợi"
+      ],
+      [
+        "分钟",
+        "fēnzhōng",
+        "phút"
+      ]
+    ],
+    "pattern": "有靠……的座位吗？ Đặt vị trí muốn ngồi sau 靠 để hỏi còn chỗ gần đó không.",
+    "tip": "Nếu nghe 几位, hãy trả lời bằng số người và 位. Hai khách là 两位.",
+    "dialogue": [
+      [
+        "您好，我们两位，有靠窗的座位吗？",
+        "Nín hǎo, wǒmen liǎng wèi, yǒu kào chuāng de zuòwèi ma?",
+        "Chào anh chị, chúng tôi đi hai người. Còn bàn gần cửa sổ không?"
+      ],
+      [
+        "靠窗的都坐满了，得等一会儿。",
+        "Kào chuāng de dōu zuòmǎn le, děi děng yíhuìr.",
+        "Các chỗ gần cửa sổ đều kín rồi, phải đợi một lát."
+      ],
+      [
+        "大概要等几分钟？",
+        "Dàgài yào děng jǐ fēnzhōng?",
+        "Khoảng bao nhiêu phút vậy?"
+      ],
+      [
+        "十分钟左右，里面现在就有空位。",
+        "Shí fēnzhōng zuǒyòu, lǐmiàn xiànzài jiù yǒu kòngwèi.",
+        "Khoảng mười phút, phía trong có bàn trống ngay bây giờ."
+      ]
+    ],
+    "mission": "Nhóm bạn có bốn người và chỉ có thể chờ năm phút. Hãy hỏi còn bàn nào ngồi ngay được không.",
+    "model": 1
+  },
+  {
+    "day": 32,
+    "title": "Nhờ gợi ý và gọi món",
+    "goal": "Hỏi món đặc trưng rồi gọi đúng số phần và số bát cơm.",
+    "words": [
+      [
+        "菜单",
+        "càidān",
+        "thực đơn"
+      ],
+      [
+        "推荐",
+        "tuījiàn",
+        "gợi ý, giới thiệu"
+      ],
+      [
+        "招牌菜",
+        "zhāopáicài",
+        "món đặc trưng của quán"
+      ],
+      [
+        "份",
+        "fèn",
+        "phần, suất"
+      ],
+      [
+        "米饭",
+        "mǐfàn",
+        "cơm trắng"
+      ]
+    ],
+    "pattern": "来一份……，再来……。 Dùng 来 để gọi món, thêm 再来 khi gọi tiếp món khác.",
+    "tip": "Dùng 份 để đếm phần ăn và 碗 để đếm bát. Nhắc lại tên món nếu thực đơn có nhiều món tương tự.",
+    "dialogue": [
+      [
+        "我看了菜单，您能推荐一道菜吗？",
+        "Wǒ kàn le càidān, nín néng tuījiàn yí dào cài ma?",
+        "Tôi xem thực đơn rồi, anh chị gợi ý giúp một món được không?"
+      ],
+      [
+        "红烧鱼是我们的招牌菜。",
+        "Hóngshāo yú shì wǒmen de zhāopáicài.",
+        "Cá kho là món đặc trưng của quán."
+      ],
+      [
+        "那就来一份红烧鱼，再来两碗米饭。",
+        "Nà jiù lái yí fèn hóngshāo yú, zài lái liǎng wǎn mǐfàn.",
+        "Vậy cho một phần cá kho và thêm hai bát cơm."
+      ],
+      [
+        "好的，请稍等。",
+        "Hǎo de, qǐng shāo děng.",
+        "Vâng, xin chờ một lát."
+      ]
+    ],
+    "mission": "Nhờ giới thiệu một món rau rồi gọi hai phần món đó và ba bát cơm.",
+    "model": 3
+  },
+  {
+    "day": 33,
+    "title": "Dặn bếp làm theo khẩu vị",
+    "goal": "Hỏi món có cay không và dặn không thêm ớt, bớt muối.",
+    "words": [
+      [
+        "辣",
+        "là",
+        "cay"
+      ],
+      [
+        "放",
+        "fàng",
+        "cho vào"
+      ],
+      [
+        "辣椒",
+        "làjiāo",
+        "ớt"
+      ],
+      [
+        "少",
+        "shǎo",
+        "ít, bớt"
+      ],
+      [
+        "盐",
+        "yán",
+        "muối"
+      ]
+    ],
+    "pattern": "别放……，少放……。 Dùng 别放 khi muốn bỏ hẳn một nguyên liệu và 少放 khi muốn giảm lượng.",
+    "tip": "微辣 vẫn có vị cay. Nếu không ăn được chút cay nào, hãy nói 一点儿辣都不能吃.",
+    "dialogue": [
+      [
+        "这碗面辣吗？",
+        "Zhè wǎn miàn là ma?",
+        "Bát mì này có cay không?"
+      ],
+      [
+        "有点儿辣，可以不放辣椒。",
+        "Yǒudiǎnr là, kěyǐ bú fàng làjiāo.",
+        "Hơi cay, nhưng có thể làm không cho ớt."
+      ],
+      [
+        "那请别放辣椒，少放点儿盐。",
+        "Nà qǐng bié fàng làjiāo, shǎo fàng diǎnr yán.",
+        "Vậy xin đừng cho ớt và bớt chút muối."
+      ],
+      [
+        "好的，给您做得清淡一点儿。",
+        "Hǎo de, gěi nín zuò de qīngdàn yìdiǎnr.",
+        "Vâng, chúng tôi sẽ làm nhạt hơn một chút."
+      ]
+    ],
+    "mission": "Gọi hai bát mì. Một bát không ớt, bát còn lại chỉ hơi cay. Hãy nói rõ yêu cầu cho từng bát.",
+    "model": 3
+  },
+  {
+    "day": 34,
+    "title": "Nói rõ mình dị ứng món gì",
+    "goal": "Nêu nguyên liệu gây dị ứng, hỏi về dầu dùng để nấu và nhờ kiểm tra với bếp.",
+    "words": [
+      [
+        "花生",
+        "huāshēng",
+        "đậu phộng"
+      ],
+      [
+        "过敏",
+        "guòmǐn",
+        "dị ứng"
+      ],
+      [
+        "油",
+        "yóu",
+        "dầu ăn"
+      ],
+      [
+        "确认",
+        "quèrèn",
+        "xác nhận"
+      ],
+      [
+        "厨师",
+        "chúshī",
+        "đầu bếp"
+      ]
+    ],
+    "pattern": "我对……过敏。 Nêu nguyên liệu gây dị ứng giữa 对 và 过敏. Hỏi riêng về dầu hoặc nước xốt nếu cần.",
+    "tip": "Khi nghe 不确定, người phục vụ vẫn chưa chắc chắn. Hãy nhờ hỏi bếp và đợi câu trả lời rõ ràng trước khi gọi món.",
+    "dialogue": [
+      [
+        "我对花生过敏。这道菜里有花生吗？",
+        "Wǒ duì huāshēng guòmǐn. Zhè dào cài lǐ yǒu huāshēng ma?",
+        "Tôi dị ứng đậu phộng. Món này có đậu phộng không?"
+      ],
+      [
+        "没有花生，不过用的是什么油，我不确定。",
+        "Méi yǒu huāshēng, búguò yòng de shì shénme yóu, wǒ bú quèdìng.",
+        "Không có đậu phộng, nhưng tôi chưa chắc dùng dầu gì."
+      ],
+      [
+        "麻烦您跟厨师确认一下，是花生油吗？",
+        "Máfan nín gēn chúshī quèrèn yíxià, shì huāshēngyóu ma?",
+        "Phiền anh chị xác nhận giúp với đầu bếp xem có phải dầu đậu phộng không."
+      ],
+      [
+        "好的，我现在就去问。",
+        "Hǎo de, wǒ xiànzài jiù qù wèn.",
+        "Vâng, tôi đi hỏi ngay."
+      ]
+    ],
+    "mission": "Bạn bị dị ứng tôm. Hãy hỏi trong nhân bánh có tôm không và nhờ kiểm tra cả nước chấm.",
+    "model": 1
+  },
+  {
+    "day": 35,
+    "title": "Kiểm tra hóa đơn và trả tiền",
+    "goal": "Đối chiếu món ăn, báo khoản tính thừa và hỏi cách thanh toán.",
+    "words": [
+      [
+        "结账",
+        "jié zhàng",
+        "tính tiền"
+      ],
+      [
+        "账单",
+        "zhàngdān",
+        "hóa đơn thanh toán"
+      ],
+      [
+        "多算",
+        "duō suàn",
+        "tính thừa"
+      ],
+      [
+        "饮料",
+        "yǐnliào",
+        "đồ uống"
+      ],
+      [
+        "扫码",
+        "sǎo mǎ",
+        "quét mã"
+      ]
+    ],
+    "pattern": "……好像多算了……。 Dùng 好像 để lịch sự nêu một khoản có thể đã bị tính thừa.",
+    "tip": "Đếm lại món và nêu đúng đơn vị như 杯 cho cốc, 瓶 cho chai. Hỏi lại tổng tiền sau khi sửa.",
+    "dialogue": [
+      [
+        "您好，结账。请给我看一下账单。",
+        "Nín hǎo, jié zhàng. Qǐng gěi wǒ kàn yíxià zhàngdān.",
+        "Chào anh chị, cho tôi tính tiền. Cho tôi xem hóa đơn với."
+      ],
+      [
+        "好的，一共九十元。",
+        "Hǎo de, yígòng jiǔshí yuán.",
+        "Vâng, tổng cộng chín mươi tệ."
+      ],
+      [
+        "好像多算了一瓶饮料。能扫码付吗？",
+        "Hǎoxiàng duō suàn le yì píng yǐnliào. Néng sǎo mǎ fù ma?",
+        "Hình như tính thừa một chai nước. Tôi quét mã trả tiền được không?"
+      ],
+      [
+        "抱歉，改好了。现在是八十元，请扫这里。",
+        "Bàoqiàn, gǎi hǎo le. Xiànzài shì bāshí yuán, qǐng sǎo zhèlǐ.",
+        "Xin lỗi, tôi sửa rồi. Bây giờ là tám mươi tệ, mời quét ở đây."
+      ]
+    ],
+    "mission": "Hóa đơn ghi ba bát cơm nhưng bạn chỉ gọi hai bát. Hãy nhờ sửa và hỏi có trả tiền mặt được không.",
+    "model": 3
+  },
+  {
+    "day": 36,
+    "title": "Nhập vai · Bữa trưa trước giờ tàu",
+    "goal": "Gọi món phù hợp trong thời gian ngắn và xin thanh toán trước.",
+    "words": [
+      [
+        "分钟",
+        "fēnzhōng",
+        "phút"
+      ],
+      [
+        "推荐",
+        "tuījiàn",
+        "gợi ý, giới thiệu"
+      ],
+      [
+        "辣",
+        "là",
+        "cay"
+      ],
+      [
+        "份",
+        "fèn",
+        "phần, suất"
+      ],
+      [
+        "结账",
+        "jié zhàng",
+        "tính tiền"
+      ]
+    ],
+    "pattern": "只有……，能……吗？ Nhấn mạnh thời gian có hạn bằng 只有 rồi hỏi xem yêu cầu có thực hiện được không.",
+    "tip": "Nếu đang vội, hỏi 多久能做好 để biết bao lâu nữa món ăn mới làm xong.",
+    "dialogue": [
+      [
+        "我只有二十分钟，能推荐一个不辣的菜吗？",
+        "Wǒ zhǐ yǒu èrshí fēnzhōng, néng tuījiàn yí ge bú là de cài ma?",
+        "Tôi chỉ có hai mươi phút, anh chị gợi ý một món không cay được không?"
+      ],
+      [
+        "番茄炒蛋不辣，五分钟就能做好。",
+        "Fānqié chǎo dàn bú là, wǔ fēnzhōng jiù néng zuò hǎo.",
+        "Trứng xào cà chua không cay, năm phút là làm xong."
+      ],
+      [
+        "来一份，再加一碗饭。我能先结账吗？",
+        "Lái yí fèn, zài jiā yì wǎn fàn. Wǒ néng xiān jié zhàng ma?",
+        "Cho một phần, thêm một bát cơm. Tôi tính tiền trước được không?"
+      ],
+      [
+        "可以，一共二十五元。",
+        "Kěyǐ, yígòng èrshíwǔ yuán.",
+        "Được ạ, tổng cộng hai mươi lăm tệ."
+      ]
+    ],
+    "mission": "Hai người chỉ có mười lăm phút để ăn. Hãy hỏi món nào làm nhanh, dặn ít muối và xin trả tiền ngay.",
+    "model": 1
+  },
+  {
+    "day": 37,
+    "title": "Hỏi đơn giá và tổng tiền",
+    "goal": "Hỏi giá từng chiếc khăn và xác nhận số tiền cho nhiều chiếc.",
+    "words": [
+      [
+        "围巾",
+        "wéijīn",
+        "khăn quàng cổ"
+      ],
+      [
+        "多少钱",
+        "duōshao qián",
+        "bao nhiêu tiền"
+      ],
+      [
+        "条",
+        "tiáo",
+        "lượng từ cho khăn dài"
+      ],
+      [
+        "一共",
+        "yígòng",
+        "tổng cộng"
+      ],
+      [
+        "元",
+        "yuán",
+        "đồng nhân dân tệ"
+      ]
+    ],
+    "pattern": "……多少钱一条？ Đặt món hàng ở đầu câu và dùng 一条 để hỏi giá mỗi chiếc khăn.",
+    "tip": "Trong hội thoại, người bán có thể nói 块 thay cho 元. Để kiểm tra tổng tiền, hãy hỏi 一共多少钱.",
+    "dialogue": [
+      [
+        "这种围巾多少钱一条？",
+        "Zhè zhǒng wéijīn duōshao qián yì tiáo?",
+        "Khăn quàng loại này bao nhiêu tiền một chiếc?"
+      ],
+      [
+        "四十五元一条。",
+        "Sìshíwǔ yuán yì tiáo.",
+        "Bốn mươi lăm tệ một chiếc."
+      ],
+      [
+        "我要两条，一共九十元，对吗？",
+        "Wǒ yào liǎng tiáo, yígòng jiǔshí yuán, duì ma?",
+        "Tôi lấy hai chiếc, tổng cộng chín mươi tệ, đúng không?"
+      ],
+      [
+        "对，您想要什么颜色？",
+        "Duì, nín xiǎng yào shénme yánsè?",
+        "Đúng rồi, anh chị muốn màu gì?"
+      ]
+    ],
+    "mission": "Một chiếc khăn giá ba mươi tệ. Hãy chọn hai chiếc màu đỏ và một chiếc màu xanh lam, rồi xác nhận tổng tiền.",
+    "model": 1
+  },
+  {
+    "day": 38,
+    "title": "Thử áo và đổi cỡ",
+    "goal": "Xin thử áo khoác, đề nghị lấy cỡ lớn hơn và hỏi vị trí phòng thử.",
+    "words": [
+      [
+        "外套",
+        "wàitào",
+        "áo khoác"
+      ],
+      [
+        "试穿",
+        "shìchuān",
+        "mặc thử"
+      ],
+      [
+        "大号",
+        "dàhào",
+        "cỡ lớn"
+      ],
+      [
+        "合适",
+        "héshì",
+        "vừa vặn, phù hợp"
+      ],
+      [
+        "试衣间",
+        "shìyījiān",
+        "phòng thử đồ"
+      ]
+    ],
+    "pattern": "有……的吗？ Nêu cỡ hoặc màu trước 的 để hỏi một mẫu khác của món đang cầm mà không cần lặp tên món.",
+    "tip": "大号 là cỡ lớn. Muốn tăng đúng một cỡ so với chiếc vừa thử, hãy nói 大一号.",
+    "dialogue": [
+      [
+        "这件外套可以试穿吗？",
+        "Zhè jiàn wàitào kěyǐ shìchuān ma?",
+        "Tôi mặc thử chiếc áo khoác này được không?"
+      ],
+      [
+        "可以，试衣间在右边。",
+        "Kěyǐ, shìyījiān zài yòubian.",
+        "Được, phòng thử đồ ở bên phải."
+      ],
+      [
+        "这件有点儿紧，有大号的吗？",
+        "Zhè jiàn yǒudiǎnr jǐn, yǒu dàhào de ma?",
+        "Chiếc này hơi chật, có cỡ lớn không?"
+      ],
+      [
+        "有，您试试这件，看看合不合适。",
+        "Yǒu, nín shìshi zhè jiàn, kànkan hé bu héshì.",
+        "Có, anh chị thử chiếc này xem có vừa không."
+      ]
+    ],
+    "mission": "Chiếc áo màu trắng bạn vừa thử quá rộng. Hãy xin chiếc màu đen nhỏ hơn một cỡ và hỏi giá có thay đổi không.",
+    "model": 3
+  },
+  {
+    "day": 39,
+    "title": "Thỏa thuận giá khi mua hai món",
+    "goal": "Đề nghị giảm giá khi mua hai chiếc áo và xác nhận giá cuối cùng.",
+    "words": [
+      [
+        "便宜",
+        "piányi",
+        "rẻ"
+      ],
+      [
+        "一点儿",
+        "yìdiǎnr",
+        "một chút"
+      ],
+      [
+        "两件",
+        "liǎng jiàn",
+        "hai chiếc áo"
+      ],
+      [
+        "最低",
+        "zuìdī",
+        "thấp nhất"
+      ],
+      [
+        "成交",
+        "chéngjiāo",
+        "chốt giá, đồng ý mua bán"
+      ]
+    ],
+    "pattern": "如果……，能……吗？ Dùng 如果 để nêu điều kiện mua rồi đưa ra mức giảm mong muốn.",
+    "tip": "Hỏi người bán có thể giảm giá không trước khi đưa ra con số. Nhắc lại 两件一共 để tránh nhầm giá của cả hai với đơn giá.",
+    "dialogue": [
+      [
+        "如果我买两件，能便宜一点儿吗？",
+        "Rúguǒ wǒ mǎi liǎng jiàn, néng piányi yìdiǎnr ma?",
+        "Nếu tôi mua hai chiếc, có thể bớt chút không?"
+      ],
+      [
+        "两件一共一百六十元。",
+        "Liǎng jiàn yígòng yìbǎi liùshí yuán.",
+        "Hai chiếc tổng cộng một trăm sáu mươi tệ."
+      ],
+      [
+        "一百五十元行吗？",
+        "Yìbǎi wǔshí yuán xíng ma?",
+        "Một trăm năm mươi tệ được không?"
+      ],
+      [
+        "行，这是最低价了。成交！",
+        "Xíng, zhè shì zuìdī jià le. Chéngjiāo!",
+        "Được, đây là giá thấp nhất rồi. Chốt nhé!"
+      ]
+    ],
+    "mission": "Người bán báo giá ba chiếc áo là hai trăm bốn mươi tệ. Hãy đề nghị hai trăm mười tệ và xác nhận đó là giá cả ba chiếc.",
+    "model": 1
+  },
+  {
+    "day": 40,
+    "title": "Đổi áo bị hỏng khóa kéo",
+    "goal": "Mô tả lỗi của món hàng, đưa biên lai và hỏi có thể đổi hoặc trả hàng không.",
+    "words": [
+      [
+        "小票",
+        "xiǎopiào",
+        "biên lai mua hàng"
+      ],
+      [
+        "退货",
+        "tuì huò",
+        "trả hàng"
+      ],
+      [
+        "换货",
+        "huàn huò",
+        "đổi hàng"
+      ],
+      [
+        "拉链",
+        "lāliàn",
+        "khóa kéo"
+      ],
+      [
+        "坏了",
+        "huài le",
+        "bị hỏng rồi"
+      ]
+    ],
+    "pattern": "可以……，还是只能……？ Hỏi xem có thể chọn phương án đầu hay chỉ được áp dụng phương án sau.",
+    "tip": "退货 là trả lại hàng, còn 退款 là hoàn tiền. Nếu trả hàng, hãy hỏi thêm khi nào nhận lại tiền.",
+    "dialogue": [
+      [
+        "昨天买的外套拉链坏了。",
+        "Zuótiān mǎi de wàitào lāliàn huài le.",
+        "Chiếc áo khoác tôi mua hôm qua bị hỏng khóa kéo."
+      ],
+      [
+        "您带小票了吗？",
+        "Nín dài xiǎopiào le ma?",
+        "Anh chị có mang theo biên lai không?"
+      ],
+      [
+        "带了。可以退货，还是只能换货？",
+        "Dài le. Kěyǐ tuì huò, háishi zhǐ néng huàn huò?",
+        "Có. Tôi có thể trả hàng hay chỉ được đổi thôi?"
+      ],
+      [
+        "都可以。您想换一件新的吗？",
+        "Dōu kěyǐ. Nín xiǎng huàn yí jiàn xīn de ma?",
+        "Cả hai đều được. Anh chị muốn đổi lấy một chiếc mới không?"
+      ]
+    ],
+    "mission": "Túi bạn mua sáng nay bị hỏng khóa kéo. Hãy đưa biên lai, đề nghị trả hàng và hỏi bao giờ được hoàn tiền.",
+    "model": 3
+  }
+]

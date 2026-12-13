@@ -22,6 +22,12 @@ Khóa **HSK5** gồm **150 ngày học tiếp sau HSK4**, bổ sung 1.600 mục 
 
 Khóa **HSK6** gồm **180 ngày học tiếp sau HSK5**, bổ sung 1.800 mục từ cấp 6 theo đề cương HSK 3.0, nâng danh mục tích lũy lên 5.400 mục từ. Hai mươi bốn tuần gồm 120 bài mới (15 mục từ/bài), 48 ngày ôn và 12 ngày tổng kết/chữa đề. Ba đề ở ngày 171/175/180 theo khung 82 mục/120 phút: 40 câu nghe, 40 câu đọc và hai bài viết mở. Điểm tự động tính trên 80 câu nghe–đọc; bài viết tự đánh giá theo rubric. Câu hỏi và văn bản do ứng dụng biên soạn, chưa được giáo viên độc lập thẩm định và không phải đề chính thức. Xem [lộ trình và giới hạn HSK6](docs/hsk6-180.md); chạy `npm run build:hsk6` rồi `npm run export:hsk6` để tái tạo và xuất giáo trình. Cần đồng bộ cả Pages và Index Apps Script.
 
+## Du lịch
+
+Chọn **Du lịch** để học độc lập trong 60 ngày, mỗi ngày 30 phút. Mỗi chặng có năm tình huống và một buổi nhập vai. Bạn nói lượt 1 và 3, nghe hai lượt còn lại rồi tự xử lý tình huống đã thay đổi. Ngày 60 nối ba cảnh trả phòng, đổi vé tàu và ra sân bay. Phần nói tự đánh giá theo ba tiêu chí trong bài. Phần nghe dùng giọng tiếng Trung của thiết bị.
+
+Nguồn gồm ba tập 20 ngày trong `data/travel-{a,b,c}.json`, câu nghe hiểu trong `data/travel-listening.json` và câu gợi ý trong `data/travel-speaking.json`. Trường `model` và `line` đánh số lượt thoại từ 1. Chạy `node --test tests/travel.test.cjs` rồi `node scripts/export-travel.cjs <thư-mục-mới>` để xuất giáo trình, JSON và hai bảng TSV không kèm tiêu đề. Đối chiếu mã `du-lich-60` trước khi thêm. Ghi 60 dòng Curriculum vào A:H, kiểm tra nội dung rồi mới thêm một dòng Courses vào A:D. Hai giao diện đọc chung các bảng này.
+
 ## Dữ liệu dùng chung
 
 GitHub Pages phục vụ HTML/CSS/JavaScript. Google Apps Script xử lý đăng nhập và đọc/ghi Google Sheet riêng tư. Hai giao diện dùng cùng tài khoản và dữ liệu học tập; phiên đăng nhập lưu riêng theo từng website.
