@@ -364,7 +364,7 @@
 
     <section class="view" id="view-quiz">
       <div class="section-head" style="margin-top:0"><div><h3>Kiểm tra kiến thức</h3><small class="muted">Nghe, đọc và viết theo nội dung khóa học</small></div></div>
-      <div class="panel"><div class="study-tools"><div><label class="label" for="quizSource">Phạm vi kiểm tra</label><select class="field" id="quizSource" onchange="changeQuizSource()"><option value="lesson">Bài đang chọn</option><option value="cumulative">Tích lũy từ bài đã học và bài ôn</option><option value="mock">Đề cuối khóa</option></select></div><div><label class="label" for="quizDay">Bài học</label><select class="field" id="quizDay" onchange="setStudyDay(this.value)"></select></div><div id="mockDayBox" hidden><label class="label" for="mockDay">Chọn đề mô phỏng</label><select class="field" id="mockDay" onchange="changeQuizSource()"></select></div><button class="btn ghost small" onclick="renderQuiz(true)">Làm lại bộ câu hỏi</button></div><p class="muted" id="quizScope"></p><p id="quizTimer" role="timer" aria-label="Thời gian còn lại" hidden></p><p class="muted">Câu nghe dùng giọng đọc của trình duyệt. Đọc lại câu hỏi bằng nút nghe; lời đọc và giải thích sẽ hiện sau khi nộp. Đề mô phỏng HSK2 có 55 phút, HSK3 có 78 phút, HSK4 có 80 phút và HSK5 có 105 phút kể từ khi bấm Bắt đầu đề; hết giờ tự chấm, câu chưa trả lời tính sai. Các bài viết mở được lưu để tự đối chiếu theo tiêu chí và không đưa vào mẫu số điểm tự động. Đây là bài luyện tập, không phải đề thi chính thức.</p><button class="btn" id="quizStart" onclick="startQuiz()" hidden>Bắt đầu đề</button><div id="quizQuestions"></div><button class="btn" id="quizSubmit" onclick="submitQuiz()">Nộp bài và chấm điểm</button><div id="quizResult" style="margin-top:16px" aria-live="polite"></div></div>
+      <div class="panel"><div class="study-tools"><div><label class="label" for="quizSource">Phạm vi kiểm tra</label><select class="field" id="quizSource" onchange="changeQuizSource()"><option value="lesson">Bài đang chọn</option><option value="cumulative">Tích lũy từ bài đã học và bài ôn</option><option value="mock">Đề cuối khóa</option></select></div><div><label class="label" for="quizDay">Bài học</label><select class="field" id="quizDay" onchange="setStudyDay(this.value)"></select></div><div id="mockDayBox" hidden><label class="label" for="mockDay">Chọn đề mô phỏng</label><select class="field" id="mockDay" onchange="changeQuizSource()"></select></div><button class="btn ghost small" onclick="renderQuiz(true)">Làm lại bộ câu hỏi</button></div><p class="muted" id="quizScope"></p><p id="quizTimer" role="timer" aria-label="Thời gian còn lại" hidden></p><p class="muted">Câu nghe dùng giọng đọc của trình duyệt. Đọc lại câu hỏi bằng nút nghe; lời đọc và giải thích sẽ hiện sau khi nộp. Đề mô phỏng HSK2 có 55 phút, HSK3 có 78 phút, HSK4 có 80 phút, HSK5 có 105 phút và HSK6 có 120 phút kể từ khi bấm Bắt đầu đề; hết giờ tự chấm, câu chưa trả lời tính sai. Bài viết mở chỉ hiện trong lượt làm để tự đối chiếu, không tính vào điểm tự động. Đây là bài luyện tập, không phải đề thi chính thức.</p><button class="btn" id="quizStart" onclick="startQuiz()" hidden>Bắt đầu đề</button><div id="quizQuestions"></div><button class="btn" id="quizSubmit" onclick="submitQuiz()">Nộp bài và chấm điểm</button><div id="quizResult" style="margin-top:16px" aria-live="polite"></div></div>
     </section>
 
     <section class="view" id="view-progress">
@@ -600,13 +600,13 @@ function openLesson(day,keepView){
   $('lessonWeek').textContent='TUẦN '+(Math.ceil(day/7))+(c.week?' · '+String(c.week).toUpperCase():'');
   $('lessonTitle').textContent='Bài '+day+' · '+c.title;
   $('lessonObjective').textContent=c.objective||'';
-  $('lessonWords').innerHTML=c.vocab.length?c.vocab.map(v=>wordCard(v[0],v[1],v[2],true)).join(''):'<div class="empty">Bài này chưa có từ vựng.</div>';
+  $('lessonWords').innerHTML=c.content?.kind==='mock'&&DATA.courseId==='hsk6-180'?'<p class="muted">Đề tổng hợp không giới thiệu từ mới. Mở Kiểm tra và chọn Đề cuối khóa để bắt đầu.</p>':c.vocab.length?c.vocab.map(v=>wordCard(v[0],v[1],v[2],true)).join(''):'<div class="empty">Bài này chưa có từ vựng.</div>';
   const content=c.content||{};
   $('lessonMinutes').textContent=content.minutes?'Lịch thực hành · '+content.minutes+' phút':'Lịch thực hành trong ngày';
   const tasks=Array.isArray(content.tasks)&&content.tasks.length?content.tasks:['Nghe và đọc lại từ vựng trong bài.','Đọc hội thoại, luyện câu mẫu và tự kiểm tra.'];
   $('lessonTasks').innerHTML=tasks.map(t=>`<li>${esc(t)}</li>`).join('');
   $('lessonGrammar').innerHTML=Array.isArray(content.grammar)&&content.grammar.length?content.grammar.map(g=>`<div class="grammar-item"><strong>${esc(g.pattern)}</strong><div>${esc(g.explanation)}</div><div>${esc(g.example)} <button class="btn ghost small" onclick="speakText(dec('${enc(g.example)}'))">Nghe ví dụ</button></div><div class="muted">${esc(g.pinyin)} · ${esc(g.meaning)}</div></div>`).join(''):'<p class="muted">Bài cũ chưa có phần ngữ pháp riêng. Luyện theo từ và bài tập bên dưới.</p>';
-  $('sampleDialogue').innerHTML=Array.isArray(content.dialogue)&&content.dialogue.length?content.dialogue.map((line,i)=>`<div class="bubble ${i%2?'user':'teacher'}">${esc(line.zh)}<small>${esc(line.py)} · ${esc(line.vi)}</small><button class="btn ghost small" onclick="speakText(dec('${enc(line.zh)}'))">Nghe câu ${i+1}</button></div>`).join(''):'<div class="empty">Bài này chưa có hội thoại mẫu.</div>';
+  $('sampleDialogue').innerHTML=content.kind==='mock'&&DATA.courseId==='hsk6-180'?'<p class="muted">Nghe từng câu trong phần Kiểm tra. Lời đọc sẽ hiện sau khi nộp bài.</p>':Array.isArray(content.dialogue)&&content.dialogue.length?content.dialogue.map((line,i)=>`<div class="bubble ${i%2?'user':'teacher'}">${esc(line.zh)}<small>${esc(line.py)} · ${esc(line.vi)}</small><button class="btn ghost small" onclick="speakText(dec('${enc(line.zh)}'))">Nghe câu ${i+1}</button></div>`).join(''):'<div class="empty">Bài này chưa có hội thoại mẫu.</div>';
   setupPractice(c);
   $('practiceAnswer').value='';$('practiceFeedback').textContent='';
   if(!keepView)showView('lesson');
@@ -747,7 +747,7 @@ function startQuizTimer(state){
 function startQuiz(){
   const state=quizState;
   if(!state||!state.timeLimitSeconds||state.deadline||state.submitted)return;
-  $('quizStart').hidden=true;$('quizSubmit').disabled=false;
+  $('quizStart').hidden=true;$('quizSubmit').disabled=false;$('quizQuestions').hidden=false;
   document.querySelectorAll('#quizQuestions input, #quizQuestions textarea').forEach(input=>input.disabled=false);
   startQuizTimer(state);
 }
@@ -781,6 +781,7 @@ function renderQuiz(force){
   if(writingTotal)parts.push(writingTotal+' viết');
   $('quizScope').textContent=`${curCourse().name} · ngày ${built.day} · ${built.questions.length} câu (${parts.join(', ')}).${openWriting?' '+openWriting+' đoạn văn tự đánh giá; '+assessment.total+' câu chấm tự động.':''}`;
   $('quizQuestions').innerHTML=built.questions.length?built.questions.map((q,i)=>`<div class="quiz-q"><fieldset><legend>Câu ${i+1} · ${q.kind==='writing'?'Viết':q.kind==='listening'?'Nghe':'Đọc'}. ${esc(q.prompt)}</legend>${q.kind==='listening'?`<button class="btn light small" type="button" onclick="playQuizAudio(${i})" aria-label="Nghe câu ${i+1}">Nghe câu ${i+1}</button>`:''}${q.input?quizInput(q,i):q.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</fieldset></div>`).join(''):'<div class="empty">Phạm vi này chưa đủ câu hỏi. Hãy chọn một bài có nội dung hoặc thêm ít nhất hai từ có nghĩa khác nhau vào bài học.</div>';
+  $('quizQuestions').hidden=!!built.timeLimitSeconds&&built.courseId==='hsk6-180';
   $('quizStart').hidden=!built.timeLimitSeconds;
   $('quizStart').textContent=built.timeLimitSeconds?'Bắt đầu đề · '+Math.round(built.timeLimitSeconds/60)+' phút':'Bắt đầu đề';
   $('quizTimer').hidden=!built.timeLimitSeconds;

@@ -10,7 +10,9 @@
     "export:hsk3": "node scripts/export-hsk3.cjs",
     "export:hsk4": "node scripts/export-hsk4.cjs",
     "build:hsk5": "node scripts/build-hsk5.cjs",
-    "export:hsk5": "node scripts/export-hsk5.cjs"
+    "export:hsk5": "node scripts/export-hsk5.cjs",
+    "build:hsk6": "node scripts/build-hsk6.cjs",
+    "export:hsk6": "node scripts/export-hsk6.cjs"
   },
   "engines": {
     "node": ">=22"

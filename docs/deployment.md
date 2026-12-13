@@ -45,6 +45,18 @@ Giao diện hỗ trợ đề 105 phút, 35 nghe + 35 đọc + hai bài viết m�
 
 Hoàn tác dữ liệu: tắt riêng `active` của `hsk5-150`, giữ tiến độ; hoàn tác giao diện bằng phiên bản đã sao lưu và chuyển cả hai deployment về phiên bản trước. Xem [lộ trình HSK5](hsk5-150.md) để biết đầu vào và giới hạn bài luyện.
 
+### Thêm nội dung HSK6
+
+Khóa `hsk6-180` có 180 ngày; nguồn từ vựng `data/hsk6-reference.json`, 120 đơn vị chủ đề `data/hsk6-units-a.json` và `data/hsk6-units-b.json`. Chạy `npm run build:hsk6` để tạo ngân hàng ba đề `data/hsk6-mocks.json` và giáo trình `data/hsk6-180.json`, rồi `npm run export:hsk6` để xuất năm tệp vào `E:/Xingchi/exports/Chinese-HSK6-180-ngay`; có thể truyền thư mục đích mới để không ghi đè gói đã duyệt.
+
+Khóa bổ sung 1.800 mục từ serial 3601–5400, phân thành 120 bài mới x 15 từ. Ngày 1–168 có 24 tuần, mỗi tuần năm bài mới và hai ngày ôn; ngày 169–180 có tổng ôn, chữa lỗi và ba đề ở ngày 171/175/180. Dữ liệu giữ nguyên schema tám cột, mỗi ô `content` dưới 28.000 ký tự (hai ô từng bị cắt khi dán ở mốc này) và không vượt giới hạn payload Apps Script.
+
+Trước khi nhập, sao lưu đúng hai tab `Courses` và `Curriculum` theo quy trình HSK3 ở trên. Đọc bản mới nhất, xác nhận thứ tự tiêu đề và trạng thái các khóa hiện có; chỉ nối mã `hsk6-180` và cặp mã/ngày còn thiếu. Đọc lại toàn bộ 180 hàng, so từng ô với `Curriculum-HSK6-rows.tsv`, xác nhận các hàng cũ và metadata không đổi. Chỉ thêm/bật một hàng HSK6 trong `Courses` sau khi đã đọc lại nội dung đầy đủ. Không đọc hoặc thay tiến độ và dữ liệu người học.
+
+Giao diện Pages và `Index.html` cần dùng `assets/learning.js` có thời lượng HSK6 120 phút. Đề tham khảo gồm 40 câu nghe, 40 câu đọc và hai bài viết mở; 80 câu trắc nghiệm chấm tự động, hai bài viết tự đánh giá theo rubric. Mỗi đề dùng câu hỏi tự biên soạn từ các bài học, không phải đề chính thức. Sau khi cập nhật, phát hành Pages và cả hai deployment Apps Script hiện có theo quy trình phía dưới; giữ nguyên ID, URL và cấu hình riêng. Kiểm tra khóa, bài đầu/giữa/cuối, đề 82 mục, đồng hồ và kết quả tổng hợp bằng tài khoản kiểm thử đã có.
+
+Hoàn tác dữ liệu: chỉ tắt `active` của `hsk6-180`, giữ bài học và tiến độ; hoàn tác giao diện bằng bản đã sao lưu và chuyển cả hai deployment về phiên bản đã kiểm chứng trước.
+
 `apps-script/Code.gs` là bản nguồn mẫu đã bỏ ID riêng. Khi cài mới, đặt Script Property tên `SHEET_ID` trong giao diện quản trị Google Apps Script; không viết giá trị đó vào file hoặc GitHub Actions.
 
 Dự án đang vận hành có cấu hình máy chủ riêng. Thêm `Bridge.html`, nhánh xử lý `bridge=1` trong `doGet(e)` và ba hàm `bridgeCall`, `bridgeJsonValue_`, `bridgeError_` từ bản nguồn mẫu để phục vụ cầu nối. Luôn giữ cấu hình máy chủ riêng khi áp dụng thay đổi mã nguồn; không thay toàn bộ dự án bằng bản mẫu công khai. Cầu nối Pages dùng deployment web app riêng, chạy với chủ sở hữu và dùng cơ chế tài khoản sẵn có của ứng dụng. Khi chỉ phát hành Pages, giữ `Index.html` và phiên bản deployment ứng dụng gốc.

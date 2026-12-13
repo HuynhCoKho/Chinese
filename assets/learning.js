@@ -115,7 +115,7 @@
     }else if(source==='cumulative')lessons=scopedLessons(options);
     else lessons=curriculum.filter(c=>Number(c.day)===day);
     let questions=source==='cumulative'?cumulativeQuestions(lessons):lessons.flatMap(c=>list(c.content&&c.content.quiz)).map(cleanQuestion).filter(Boolean);
-    const mockMinutes={'hsk2-60':55,'hsk3-90':78,'hsk4-120':80,'hsk5-150':105}[text(options.courseId)];
+    const mockMinutes={'hsk2-60':55,'hsk3-90':78,'hsk4-120':80,'hsk5-150':105,'hsk6-180':120}[text(options.courseId)];
     const timedMock=!!mockMinutes&&source!=='cumulative'&&lessons.length===1&&lessons[0].content&&lessons[0].content.kind==='mock';
     if(timedMock)questions=questions.concat(list(lessons[0].content.exercises).map(writingQuestion).filter(Boolean));
     if(source!=='mock'&&!questions.length)questions=vocabQuiz(wordsFor({...options,source:source==='lesson'?'lesson':'learned'}));

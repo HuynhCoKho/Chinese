@@ -1,0 +1,4262 @@
+[
+  {
+    "title": "Giới hạn của một kết luận",
+    "targets": [
+      "论证",
+      "反例",
+      "假设",
+      "界定",
+      "涵盖",
+      "推断",
+      "论点",
+      "阐述"
+    ],
+    "pattern": "就…而言",
+    "explanation": "就…而言 giới hạn nhận định trong một phạm vi; kết luận không tự mở rộng sang nhóm khác.",
+    "dialogue": [
+      {
+        "zh": "这份报告能解释所有学校吗？",
+        "py": "Zhè fèn bàogào néng jiěshì suǒyǒu xuéxiào ma?",
+        "vi": "Báo cáo này giải thích được mọi trường sao?"
+      },
+      {
+        "zh": "就这所学校而言，结论成立。",
+        "py": "Jiù zhè suǒ xuéxiào éryán, jiélùn chénglì.",
+        "vi": "Xét riêng trường này, kết luận có cơ sở."
+      },
+      {
+        "zh": "其他学校还需要调查吧？",
+        "py": "Qítā xuéxiào hái xūyào diàochá ba?",
+        "vi": "Những trường khác vẫn cần khảo sát nhỉ?"
+      },
+      {
+        "zh": "对，不能省略适用范围。",
+        "py": "Duì, bù néng shěnglüè shìyòng fànwéi.",
+        "vi": "Đúng, không được bỏ phạm vi áp dụng."
+      }
+    ],
+    "reading": {
+      "passage": "研究者提出一个解释时，必须同时说明证据来自何处、资料怎样取得，以及哪些现象尚不能由这一解释涵盖。结论若只适用于某个群体，就不能因为表达简洁而删去限制条件。同行提出反例，并不等于否定研究的全部价值；反例可能揭示此前忽略的条件，帮助作者重新界定论点。论证的可靠性来自材料与推理之间清晰的联系，而不是术语的数量。读者也应区分作者实际观察到的结果、根据结果作出的推断和仍待检验的假设。在讨论中保留这种区分，才能让不同立场围绕同一个问题展开，而不至于互相反驳原本没有人主张的观点。一名学生调查本校晚间自习室，发现延长开放后使用人数上升。他原想把标题写成延长开放必然提高学习效率，导师却提醒，记录只涉及到场人数，既没有测量学习质量，也没有比较其他学校。学生于是保留人数变化，删去效率提高的断言，并建议下一轮访谈了解实际学习情况。",
+      "questions": [
+        {
+          "prompt": "学生修改标题的主要原因是什么？",
+          "options": [
+            "原有证据不足以支持效率结论",
+            "导师反对延长开放",
+            "人数上升已被证明虚假"
+          ],
+          "explanation": "Chỉ quan sát lượt đến, chưa đo chất lượng học hoặc trường khác."
+        },
+        {
+          "prompt": "导师的建议体现了什么？",
+          "options": [
+            "使结论与测量范围相符",
+            "以访谈取代全部记录",
+            "拒绝研究任何因果关系"
+          ],
+          "explanation": "Đề nghị giữ số lượt đến và kiểm tra chất lượng riêng, tránh vượt bằng chứng."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "结论目前适用于哪里？",
+      "options": [
+        "这所学校",
+        "所有学校",
+        "全国企业"
+      ],
+      "explanation": "Lượt hai giới hạn rõ 就这所学校而言。"
+    },
+    "speaking": "Trình bày một kết luận có giới hạn phạm vi trong hai phút.",
+    "writingPrompt": "Viết nhận xét phân biệt số người sử dụng và hiệu quả học tập."
+  },
+  {
+    "title": "Dùng phản ví dụ để sửa giả thuyết",
+    "targets": [
+      "反驳",
+      "例外",
+      "修正",
+      "成立",
+      "前提",
+      "质疑",
+      "证实",
+      "归纳"
+    ],
+    "pattern": "即便…也…",
+    "explanation": "即便…也… nhượng bộ giả định; có phản ví dụ vẫn có thể giữ phần kết luận đã giới hạn.",
+    "dialogue": [
+      {
+        "zh": "发现反例就要放弃研究吗？",
+        "py": "Fāxiàn fǎnlì jiù yào fàngqì yánjiū ma?",
+        "vi": "Có phản ví dụ là phải bỏ nghiên cứu sao?"
+      },
+      {
+        "zh": "即便出现反例，也应先检查前提。",
+        "py": "Jíbiàn chūxiàn fǎnlì, yě yīng xiān jiǎnchá qiántí.",
+        "vi": "Dù có phản ví dụ cũng nên kiểm tra tiền đề trước."
+      },
+      {
+        "zh": "也许我们漏掉了某个条件。",
+        "py": "Yěxǔ wǒmen lòudiào le mǒu ge tiáojiàn.",
+        "vi": "Có lẽ chúng ta bỏ sót một điều kiện."
+      },
+      {
+        "zh": "那就修改假设，再重新检验。",
+        "py": "Nà jiù xiūgǎi jiǎshè, zài chóngxīn jiǎnyàn.",
+        "vi": "Vậy sửa giả thuyết rồi kiểm định lại."
+      }
+    ],
+    "reading": {
+      "passage": "研究者提出一个解释时，必须同时说明证据来自何处、资料怎样取得，以及哪些现象尚不能由这一解释涵盖。结论若只适用于某个群体，就不能因为表达简洁而删去限制条件。同行提出反例，并不等于否定研究的全部价值；反例可能揭示此前忽略的条件，帮助作者重新界定论点。论证的可靠性来自材料与推理之间清晰的联系，而不是术语的数量。读者也应区分作者实际观察到的结果、根据结果作出的推断和仍待检验的假设。在讨论中保留这种区分，才能让不同立场围绕同一个问题展开，而不至于互相反驳原本没有人主张的观点。某团队认为远程讨论能使成员更愿意发言，但一位新成员始终沉默。进一步访谈发现，他在面对陌生同事时难以随时插话，却愿意事先提交书面意见。团队没有把沉默视为不合作，而是把原来的假设改为熟悉议题且拥有多种表达渠道时，远程讨论可能增加参与机会，并分别记录不同渠道的贡献。",
+      "questions": [
+        {
+          "prompt": "新成员的反例促使团队做了什么？",
+          "options": [
+            "补充影响参与的条件",
+            "认定沉默者不合作",
+            "停止收集成员意见"
+          ],
+          "explanation": "Họ bổ sung độ quen thuộc và kênh biểu đạt vào giả thuyết."
+        },
+        {
+          "prompt": "书面渠道的作用是什么？",
+          "options": [
+            "让口头沉默者也能贡献意见",
+            "证明远程讨论总是无效",
+            "使所有成员不必开会"
+          ],
+          "explanation": "Nhân vật có thể nộp ý kiến trước dù khó chen lời."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "发现反例后首先做什么？",
+      "options": [
+        "检查前提",
+        "删除记录",
+        "指责成员"
+      ],
+      "explanation": "Lượt hai nêu 先检查前提。"
+    },
+    "speaking": "Đóng vai trao đổi về một phản ví dụ và giả thuyết sửa đổi.",
+    "writingPrompt": "Viết đề xuất thiết kế hai kênh tham gia và cách kiểm tra hiệu quả."
+  },
+  {
+    "title": "Phân biệt chứng cứ và suy đoán",
+    "targets": [
+      "观察",
+      "推测",
+      "验证",
+      "排除",
+      "变量",
+      "偏差",
+      "因素",
+      "因果"
+    ],
+    "pattern": "尚不足以…",
+    "explanation": "尚不足以… diễn đạt bằng chứng hiện tại chưa đủ, giữ khả năng kiểm tra tiếp.",
+    "dialogue": [
+      {
+        "zh": "两组成绩不同，能解释原因吗？",
+        "py": "Liǎng zǔ chéngjì bùtóng, néng jiěshì yuányīn ma?",
+        "vi": "Điểm hai nhóm khác nhau, giải thích nguyên nhân được chưa?"
+      },
+      {
+        "zh": "这一差异尚不足以证明因果关系。",
+        "py": "Zhè yí chāyì shàng bù zú yǐ zhèngmíng yīnguǒ guānxì.",
+        "vi": "Khác biệt này vẫn chưa đủ chứng minh quan hệ nhân quả."
+      },
+      {
+        "zh": "我们还没比较原来的水平。",
+        "py": "Wǒmen hái méi bǐjiào yuánlái de shuǐpíng.",
+        "vi": "Chúng ta chưa so sánh trình độ ban đầu."
+      },
+      {
+        "zh": "先补充基线，再讨论原因。",
+        "py": "Xiān bǔchōng jīxiàn, zài tǎolùn yuányīn.",
+        "vi": "Hãy bổ sung mốc ban đầu rồi bàn nguyên nhân."
+      }
+    ],
+    "reading": {
+      "passage": "研究者提出一个解释时，必须同时说明证据来自何处、资料怎样取得，以及哪些现象尚不能由这一解释涵盖。结论若只适用于某个群体，就不能因为表达简洁而删去限制条件。同行提出反例，并不等于否定研究的全部价值；反例可能揭示此前忽略的条件，帮助作者重新界定论点。论证的可靠性来自材料与推理之间清晰的联系，而不是术语的数量。读者也应区分作者实际观察到的结果、根据结果作出的推断和仍待检验的假设。在讨论中保留这种区分，才能让不同立场围绕同一个问题展开，而不至于互相反驳原本没有人主张的观点。学校让自愿报名者参加阅读小组，期末他们的成绩高于未参加者。宣传稿把差异归功于小组活动，一位教师却注意到，报名者原本就更常借书，也可能得到更多家庭支持。她建议先呈现两组原有水平和参加方式，再跟踪同一批学生的变化。这样做不能立刻确定唯一原因，却能减少把既有差异误认为活动成果的风险。",
+      "questions": [
+        {
+          "prompt": "教师担心哪一种误判？",
+          "options": [
+            "把原本的差异归因于活动",
+            "把阅读次数记得太详细",
+            "把所有家庭支持视为无效"
+          ],
+          "explanation": "Người đăng ký vốn đọc nhiều hơn, dễ nhầm khác biệt sẵn có thành hiệu quả."
+        },
+        {
+          "prompt": "补充基线资料有什么意义？",
+          "options": [
+            "帮助判断变化发生在何时",
+            "保证找到唯一原因",
+            "证明活动毫无价值"
+          ],
+          "explanation": "Mốc ban đầu giúp phân biệt nền tảng và thay đổi, không đảm bảo nguyên nhân duy nhất."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "当前资料缺少什么？",
+      "options": [
+        "原来的水平比较",
+        "期末成绩",
+        "两组名称"
+      ],
+      "explanation": "Lượt ba nói chưa so sánh trình độ cũ."
+    },
+    "speaking": "Giải thích vì sao hai nhóm khác điểm chưa chứng minh nguyên nhân.",
+    "writingPrompt": "Viết bản tin nghiên cứu thận trọng với ba tầng quan sát, suy luận, điều cần kiểm tra."
+  },
+  {
+    "title": "Trích nguồn theo chuỗi lập luận",
+    "targets": [
+      "引证",
+      "转述",
+      "摘录",
+      "原始",
+      "文献",
+      "追溯",
+      "断章取义",
+      "注释"
+    ],
+    "pattern": "据…所述",
+    "explanation": "据…所述 dẫn ý từ nguồn; vẫn phải đối chiếu câu gốc và giới hạn của nguồn.",
+    "dialogue": [
+      {
+        "zh": "这句话能直接放进论文吗？",
+        "py": "Zhè jù huà néng zhíjiē fàng jìn lùnwén ma?",
+        "vi": "Có thể đưa thẳng câu này vào luận văn không?"
+      },
+      {
+        "zh": "据原作者所述，结果仅是初步观察。",
+        "py": "Jù yuán zuòzhě suǒ shù, jiéguǒ jǐn shì chūbù guānchá.",
+        "vi": "Theo tác giả gốc, kết quả chỉ là quan sát ban đầu."
+      },
+      {
+        "zh": "转发的文章删掉了这个限制。",
+        "py": "Zhuǎnfā de wénzhāng shān diào le zhège xiànzhì.",
+        "vi": "Bài đăng lại đã bỏ giới hạn này."
+      },
+      {
+        "zh": "我们应核对原文，再作转述。",
+        "py": "Wǒmen yīng héduì yuánwén, zài zuò zhuǎnshù.",
+        "vi": "Chúng ta nên kiểm tra nguyên bản rồi diễn đạt lại."
+      }
+    ],
+    "reading": {
+      "passage": "研究者提出一个解释时，必须同时说明证据来自何处、资料怎样取得，以及哪些现象尚不能由这一解释涵盖。结论若只适用于某个群体，就不能因为表达简洁而删去限制条件。同行提出反例，并不等于否定研究的全部价值；反例可能揭示此前忽略的条件，帮助作者重新界定论点。论证的可靠性来自材料与推理之间清晰的联系，而不是术语的数量。读者也应区分作者实际观察到的结果、根据结果作出的推断和仍待检验的假设。在讨论中保留这种区分，才能让不同立场围绕同一个问题展开，而不至于互相反驳原本没有人主张的观点。一篇网络评论引用研究摘要，称某项训练对每个人都有效。学生追溯到原始论文，发现样本只来自一个年龄段，作者还注明观察时间较短。她在文献综述中保留训练带来变化的发现，同时写出样本范围和观察期限。她没有简单指责评论者，而是逐项展示摘要、评论和原文之间的差别，让读者自行核查推理在哪一步扩大了范围。",
+      "questions": [
+        {
+          "prompt": "学生怎样避免断章取义？",
+          "options": [
+            "保留发现及其限制条件",
+            "只引用传播最广的标题",
+            "删除一切积极结果"
+          ],
+          "explanation": "Cô giữ kết quả cùng giới hạn mẫu và thời gian."
+        },
+        {
+          "prompt": "逐项对照几种文本的目的是什么？",
+          "options": [
+            "使范围扩大的过程可核查",
+            "让文章看起来更长",
+            "证明摘要必然不可靠"
+          ],
+          "explanation": "So chuỗi văn bản làm rõ bước suy rộng, không phủ nhận mọi tóm tắt."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "原作者怎样界定结果？",
+      "options": [
+        "初步观察",
+        "普遍定律",
+        "最终证明"
+      ],
+      "explanation": "Lượt hai nêu kết quả là quan sát sơ bộ."
+    },
+    "speaking": "Thực hành chuyển một câu trích gián tiếp thành diễn đạt có nguồn và giới hạn.",
+    "writingPrompt": "Viết đoạn tổng quan ba câu: phát hiện, phạm vi, câu hỏi còn mở."
+  },
+  {
+    "title": "Trình bày ý kiến đối lập công bằng",
+    "targets": [
+      "立场",
+      "争议",
+      "共识",
+      "分歧",
+      "权衡",
+      "让步",
+      "概括",
+      "误解"
+    ],
+    "pattern": "与其…不如…",
+    "explanation": "与其…不如… đề nghị lựa chọn hữu ích hơn; so hai hành động trong cùng tình huống.",
+    "dialogue": [
+      {
+        "zh": "对方不同意，我们该怎么办？",
+        "py": "Duìfāng bù tóngyì, wǒmen gāi zěnme bàn?",
+        "vi": "Bên kia không đồng ý, ta làm gì?"
+      },
+      {
+        "zh": "与其猜测动机，不如复述对方的理由。",
+        "py": "Yǔqí cāicè dòngjī, bùrú fùshù duìfāng de lǐyóu.",
+        "vi": "Thay vì đoán động cơ, chi bằng nhắc lại lý do của họ."
+      },
+      {
+        "zh": "确认理解以后，再说明分歧。",
+        "py": "Quèrèn lǐjiě yǐhòu, zài shuōmíng fēnqí.",
+        "vi": "Xác nhận đã hiểu rồi chỉ ra bất đồng."
+      },
+      {
+        "zh": "这样讨论才不会偏离问题。",
+        "py": "Zhèyàng tǎolùn cái bú huì piānlí wèntí.",
+        "vi": "Như thế thảo luận mới không lệch vấn đề."
+      }
+    ],
+    "reading": {
+      "passage": "研究者提出一个解释时，必须同时说明证据来自何处、资料怎样取得，以及哪些现象尚不能由这一解释涵盖。结论若只适用于某个群体，就不能因为表达简洁而删去限制条件。同行提出反例，并不等于否定研究的全部价值；反例可能揭示此前忽略的条件，帮助作者重新界定论点。论证的可靠性来自材料与推理之间清晰的联系，而不是术语的数量。读者也应区分作者实际观察到的结果、根据结果作出的推断和仍待检验的假设。在讨论中保留这种区分，才能让不同立场围绕同一个问题展开，而不至于互相反驳原本没有人主张的观点。社区讨论是否把空地改成停车场，支持者强调夜间停车困难，反对者担心儿童活动空间消失。主持人先请双方确认对彼此理由的复述，再把问题拆成晚间停车、白天活动和长期维护三部分。双方仍未就最终用途达成一致，却同意先记录不同时段的使用需求。讨论的进展并不是有人被说服放弃立场，而是争议开始围绕可比较的条件展开。",
+      "questions": [
+        {
+          "prompt": "主持人首先要求复述对方理由，是为了什么？",
+          "options": [
+            "确认双方准确理解彼此",
+            "要求少数服从多数",
+            "让所有人放弃原有立场"
+          ],
+          "explanation": "Nhắc lại lý do để xác nhận hiểu đúng, chưa ép đổi lập trường."
+        },
+        {
+          "prompt": "本文把哪一种变化视为进展？",
+          "options": [
+            "分歧转化为可比较的问题",
+            "立即形成一致决定",
+            "停止讨论停车需求"
+          ],
+          "explanation": "Đoạn cuối xác định tiến triển là so điều kiện cụ thể."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "说话者建议先做什么？",
+      "options": [
+        "复述对方理由",
+        "猜测动机",
+        "宣布结论"
+      ],
+      "explanation": "Lượt hai khuyên nhắc lại lý do."
+    },
+    "speaking": "Đóng vai chủ trì thảo luận, tóm tắt công bằng hai ý kiến.",
+    "writingPrompt": "Viết bản ghi gồm điểm chung, điểm bất đồng và thông tin cần thu thập."
+  },
+  {
+    "title": "Người kể chuyện chưa biết hết",
+    "targets": [
+      "叙述",
+      "视角",
+      "揣测",
+      "线索",
+      "误判",
+      "铺垫",
+      "暗示",
+      "揭示"
+    ],
+    "pattern": "未必…",
+    "explanation": "未必 phủ định tính chắc chắn, không khẳng định điều ngược lại.",
+    "dialogue": [
+      {
+        "zh": "他没回答，就是同意了吗？",
+        "py": "Tā méi huídá, jiù shì tóngyì le ma?",
+        "vi": "Anh ấy không đáp tức là đồng ý sao?"
+      },
+      {
+        "zh": "沉默未必表示同意。",
+        "py": "Chénmò wèibì biǎoshì tóngyì.",
+        "vi": "Im lặng chưa chắc là đồng ý."
+      },
+      {
+        "zh": "叙述者只看见他低头。",
+        "py": "Xùshùzhě zhǐ kànjiàn tā dītóu.",
+        "vi": "Người kể chỉ thấy anh ấy cúi đầu."
+      },
+      {
+        "zh": "那就别替人物补上想法。",
+        "py": "Nà jiù bié tì rénwù bǔ shàng xiǎngfǎ.",
+        "vi": "Vậy đừng tự thêm suy nghĩ cho nhân vật."
+      }
+    ],
+    "reading": {
+      "passage": "叙事作品中的信息并不总由全知的声音交代。读者需要留意谁看见了事情、谁掌握了证据，以及叙述者是否可能误解别人的动机。一个细节在故事开头与结尾反复出现，意义也可能随人物经历改变。分析作品时，应把文本实际写出的内容与读者补充的想象分开：沉默未必表示同意，迟到也未必出于冷漠。人物的选择常受到处境限制，评价若跳过这些限制，就容易把复杂冲突压缩成简单的好坏判断。讨论不同读法时，最有说服力的做法是指出具体语句如何支持解释，再承认文本没有提供答案的地方。小说写一位邻居每逢争论便低头整理衣袖，青年叙述者因此认定他胆小。结尾才出现一封旧信，说明邻居曾因公开替朋友辩护而失去工作。作者没有宣布青年判断完全错误，却让读者发现，先前被视为怯懦的动作也可能是回忆和犹豫的痕迹。旧信改变的是读者能够调用的信息，而不是过去已经发生的动作。",
+      "questions": [
+        {
+          "prompt": "旧信主要改变了什么？",
+          "options": [
+            "读者解释动作的信息基础",
+            "人物已经做过的动作",
+            "青年整理衣袖的习惯"
+          ],
+          "explanation": "Bức thư cung cấp bối cảnh mới để hiểu cùng hành động."
+        },
+        {
+          "prompt": "青年判断的局限是什么？",
+          "options": [
+            "只凭外在动作推断性格",
+            "掌握了过多私人资料",
+            "故意隐藏旧信内容"
+          ],
+          "explanation": "Người kể chỉ quan sát cúi đầu và tay áo."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "沉默能否直接证明同意？",
+      "options": [
+        "不能直接证明",
+        "一定能证明",
+        "一定证明反对"
+      ],
+      "explanation": "未必 chỉ không chắc, không khẳng định ngược lại."
+    },
+    "speaking": "Kể một cảnh theo hai góc nhìn, chỉ ra phần chưa biết.",
+    "writingPrompt": "Phân tích ảnh hưởng của bức thư tới cách hiểu nhân vật."
+  },
+  {
+    "title": "Biểu tượng thay đổi theo thời gian",
+    "targets": [
+      "象征",
+      "意象",
+      "反复",
+      "呼应",
+      "寄托",
+      "转折",
+      "乡愁",
+      "含蓄"
+    ],
+    "pattern": "随着…逐渐…",
+    "explanation": "随着…逐渐… nối biến đổi với quá trình phát triển.",
+    "dialogue": [
+      {
+        "zh": "同一盏灯为什么出现三次？",
+        "py": "Tóng yì zhǎn dēng wèishénme chūxiàn sān cì?",
+        "vi": "Vì sao cùng ngọn đèn xuất hiện ba lần?"
+      },
+      {
+        "zh": "随着人物成长，灯的意义逐渐改变。",
+        "py": "Suízhe rénwù chéngzhǎng, dēng de yìyì zhújiàn gǎibiàn.",
+        "vi": "Khi nhân vật trưởng thành, ý nghĩa ngọn đèn dần đổi."
+      },
+      {
+        "zh": "开始是等待，后来是责任。",
+        "py": "Kāishǐ shì děngdài, hòulái shì zérèn.",
+        "vi": "Ban đầu là chờ đợi, sau là trách nhiệm."
+      },
+      {
+        "zh": "解释时要联系出现的位置。",
+        "py": "Jiěshì shí yào liánxì chūxiàn de wèizhi.",
+        "vi": "Khi giải thích phải xét vị trí xuất hiện."
+      }
+    ],
+    "reading": {
+      "passage": "叙事作品中的信息并不总由全知的声音交代。读者需要留意谁看见了事情、谁掌握了证据，以及叙述者是否可能误解别人的动机。一个细节在故事开头与结尾反复出现，意义也可能随人物经历改变。分析作品时，应把文本实际写出的内容与读者补充的想象分开：沉默未必表示同意，迟到也未必出于冷漠。人物的选择常受到处境限制，评价若跳过这些限制，就容易把复杂冲突压缩成简单的好坏判断。讨论不同读法时，最有说服力的做法是指出具体语句如何支持解释，再承认文本没有提供答案的地方。散文开篇写母亲深夜留灯，孩子把灯看成回家的保证。多年后，他在异地工作，也为晚归的室友留灯，才意识到一盏灯背后需要有人等待。结尾母亲已经搬家，旧灯被带到新屋。灯没有固定象征一种情绪，它从被照顾的记忆转向主动承担的责任，又连接了住所改变之后仍持续的关系。",
+      "questions": [
+        {
+          "prompt": "灯的意义如何发展？",
+          "options": [
+            "从接受照顾转向承担关怀",
+            "从温暖变为彻底拒绝家庭",
+            "始终只表示电力供应"
+          ],
+          "explanation": "Từ mẹ để đèn đến nhân vật để đèn cho bạn là thay đổi vai trò."
+        },
+        {
+          "prompt": "旧灯进入新屋有什么作用？",
+          "options": [
+            "表现关系超越住所变化而延续",
+            "证明母亲拒绝搬家",
+            "说明旧物都不能丢弃"
+          ],
+          "explanation": "Chi tiết kết giữ mối quan hệ dù chỗ ở thay đổi."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "分析象征时应联系什么？",
+      "options": [
+        "出现的位置和经历",
+        "灯具价格",
+        "作者姓名"
+      ],
+      "explanation": "Lượt cuối yêu cầu xét vị trí xuất hiện."
+    },
+    "speaking": "Giải thích ba lần xuất hiện của một đồ vật trong chuyện.",
+    "writingPrompt": "Viết đoạn phân tích biểu tượng bằng hai chi tiết văn bản."
+  },
+  {
+    "title": "Đọc khoảng trống trong đối thoại",
+    "targets": [
+      "潜台词",
+      "停顿",
+      "语境",
+      "克制",
+      "遗憾",
+      "冲突",
+      "体谅",
+      "遮掩"
+    ],
+    "pattern": "表面上…实际上…",
+    "explanation": "表面上…实际上… phân biệt biểu hiện và tầng ý nghĩa có bằng chứng.",
+    "dialogue": [
+      {
+        "zh": "他只是说路上小心吗？",
+        "py": "Tā zhǐ shì shuō lùshang xiǎoxīn ma?",
+        "vi": "Ông ấy chỉ nói đi đường cẩn thận sao?"
+      },
+      {
+        "zh": "表面上是叮嘱，实际上也流露出不舍。",
+        "py": "Biǎomiàn shàng shì dīngzhǔ, shíjì shàng yě liúlù chū bùshě.",
+        "vi": "Bề ngoài là dặn dò, thực ra cũng lộ sự lưu luyến."
+      },
+      {
+        "zh": "哪里支持这种读法？",
+        "py": "Nǎlǐ zhīchí zhè zhǒng dúfǎ?",
+        "vi": "Chi tiết nào ủng hộ cách đọc đó?"
+      },
+      {
+        "zh": "他把同一句话重复了三遍。",
+        "py": "Tā bǎ tóng yí jù huà chóngfù le sān biàn.",
+        "vi": "Ông ấy lặp cùng câu ba lần."
+      }
+    ],
+    "reading": {
+      "passage": "叙事作品中的信息并不总由全知的声音交代。读者需要留意谁看见了事情、谁掌握了证据，以及叙述者是否可能误解别人的动机。一个细节在故事开头与结尾反复出现，意义也可能随人物经历改变。分析作品时，应把文本实际写出的内容与读者补充的想象分开：沉默未必表示同意，迟到也未必出于冷漠。人物的选择常受到处境限制，评价若跳过这些限制，就容易把复杂冲突压缩成简单的好坏判断。讨论不同读法时，最有说服力的做法是指出具体语句如何支持解释，再承认文本没有提供答案的地方。短篇中父亲送女儿上车，只反复说路上小心，没有提到她决定到远方工作的争执。车开后，父亲仍站在原地，把未交出的饭盒抱在怀里。有人据此读出责备，有人读出不舍。后一种解释并非只靠一句客套话，而是把反复叮嘱、长久停留和饭盒三个细节连起来；但这些细节仍不能证明父亲已经完全接受女儿的决定。",
+      "questions": [
+        {
+          "prompt": "不舍的读法依据是什么？",
+          "options": [
+            "多处行动细节彼此支持",
+            "父亲明确宣布赞成",
+            "女儿解释全部动机"
+          ],
+          "explanation": "Ba chi tiết lặp lời, đứng lại, hộp cơm cùng nâng đỡ suy luận."
+        },
+        {
+          "prompt": "作者保留了哪一点不确定性？",
+          "options": [
+            "父亲是否完全接受决定",
+            "女儿是否已经上车",
+            "饭盒是否仍在父亲手中"
+          ],
+          "explanation": "Văn bản không xác nhận hoàn toàn chấp nhận quyết định."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "为何认为叮嘱还有深意？",
+      "options": [
+        "同一句话重复三遍",
+        "句子包含远方",
+        "女儿立即回答"
+      ],
+      "explanation": "Hội thoại dẫn chi tiết lặp ba lần."
+    },
+    "speaking": "Đọc vai cha và con với ngắt nghỉ rồi giải thích lựa chọn.",
+    "writingPrompt": "Viết hai cách hiểu, nêu cách nào có nhiều bằng chứng hơn."
+  },
+  {
+    "title": "Kết thúc mở và trách nhiệm người đọc",
+    "targets": [
+      "悬念",
+      "结局",
+      "留白",
+      "推敲",
+      "歧义",
+      "开放",
+      "照应",
+      "克制"
+    ],
+    "pattern": "既…又…",
+    "explanation": "既…又… diễn tả hai tính chất đồng thời, cần song song về ý.",
+    "dialogue": [
+      {
+        "zh": "故事没有说他是否回来。",
+        "py": "Gùshi méiyǒu shuō tā shìfǒu huílái.",
+        "vi": "Chuyện không nói anh ấy trở lại hay không."
+      },
+      {
+        "zh": "这个结尾既保留悬念，又回应了开头。",
+        "py": "Zhège jiéwěi jì bǎoliú xuánniàn, yòu huíyìng le kāitóu.",
+        "vi": "Kết thúc vừa giữ nghi vấn vừa đáp lại mở đầu."
+      },
+      {
+        "zh": "我们能自己写一个答案吗？",
+        "py": "Wǒmen néng zìjǐ xiě yí ge dá'àn ma?",
+        "vi": "Ta tự viết một đáp án được không?"
+      },
+      {
+        "zh": "可以续写，但别当成原文结论。",
+        "py": "Kěyǐ xùxiě, dàn bié dàng chéng yuánwén jiélùn.",
+        "vi": "Có thể viết tiếp, đừng coi là kết luận nguyên tác."
+      }
+    ],
+    "reading": {
+      "passage": "叙事作品中的信息并不总由全知的声音交代。读者需要留意谁看见了事情、谁掌握了证据，以及叙述者是否可能误解别人的动机。一个细节在故事开头与结尾反复出现，意义也可能随人物经历改变。分析作品时，应把文本实际写出的内容与读者补充的想象分开：沉默未必表示同意，迟到也未必出于冷漠。人物的选择常受到处境限制，评价若跳过这些限制，就容易把复杂冲突压缩成简单的好坏判断。讨论不同读法时，最有说服力的做法是指出具体语句如何支持解释，再承认文本没有提供答案的地方。故事开始，老人每天到渡口等一封迟来的信。结尾只有渡船靠岸和老人起身的动作，没有交代信是否到达。渡船使叙事回到开头的地点，起身则打破了此前静止的等待。读者可以想象团聚，也可以理解为老人决定停止等待；两种续写都应承认，文本到此只提供了一个动作，并没有替未来作保证。",
+      "questions": [
+        {
+          "prompt": "结尾起身的作用是什么？",
+          "options": [
+            "使静止等待出现变化",
+            "明确证明信已送到",
+            "证明老人不再认识渡口"
+          ],
+          "explanation": "起身 là biến đổi hành động, chưa xác nhận thư tới."
+        },
+        {
+          "prompt": "怎样区分解读与续写？",
+          "options": [
+            "说明文本证据与自行补充的界线",
+            "把最希望的结果说成事实",
+            "拒绝讨论任何可能性"
+          ],
+          "explanation": "Đoạn cuối giới hạn bằng chứng ở một hành động."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "续写应注意什么？",
+      "options": [
+        "不当成原文结论",
+        "必须写团聚",
+        "完全删去开头"
+      ],
+      "explanation": "Lượt cuối phân biệt sáng tác tiếp và nguyên tác."
+    },
+    "speaking": "Nêu hai kết thúc khả dĩ cùng dấu hiệu ủng hộ và giới hạn.",
+    "writingPrompt": "Viết phân tích kết mở, sau đó tách riêng đoạn sáng tác tiếp."
+  },
+  {
+    "title": "Tóm tắt giữ xung đột cốt lõi",
+    "targets": [
+      "梗概",
+      "主线",
+      "支线",
+      "动机",
+      "取舍",
+      "连贯",
+      "细节",
+      "失真"
+    ],
+    "pattern": "无论…都…",
+    "explanation": "无论…都… nêu quy tắc áp dụng qua các lựa chọn.",
+    "dialogue": [
+      {
+        "zh": "缩写时可以删掉误会吗？",
+        "py": "Suōxiě shí kěyǐ shān diào wùhuì ma?",
+        "vi": "Khi rút gọn có bỏ hiểu lầm được không?"
+      },
+      {
+        "zh": "无论删去多少细节，都要保留冲突的原因。",
+        "py": "Wúlùn shānqù duōshao xìjié, dōu yào bǎoliú chōngtū de yuányīn.",
+        "vi": "Dù bỏ bao nhiêu chi tiết vẫn phải giữ nguyên nhân xung đột."
+      },
+      {
+        "zh": "否则人物转变就不自然了。",
+        "py": "Fǒuzé rénwù zhuǎnbiàn jiù bù zìrán le.",
+        "vi": "Nếu không nhân vật đổi thái độ sẽ thiếu tự nhiên."
+      },
+      {
+        "zh": "我们按因果顺序重写一遍。",
+        "py": "Wǒmen àn yīnguǒ shùnxù chóngxiě yí biàn.",
+        "vi": "Hãy viết lại theo trình tự nhân quả."
+      }
+    ],
+    "reading": {
+      "passage": "叙事作品中的信息并不总由全知的声音交代。读者需要留意谁看见了事情、谁掌握了证据，以及叙述者是否可能误解别人的动机。一个细节在故事开头与结尾反复出现，意义也可能随人物经历改变。分析作品时，应把文本实际写出的内容与读者补充的想象分开：沉默未必表示同意，迟到也未必出于冷漠。人物的选择常受到处境限制，评价若跳过这些限制，就容易把复杂冲突压缩成简单的好坏判断。讨论不同读法时，最有说服力的做法是指出具体语句如何支持解释，再承认文本没有提供答案的地方。一篇小说讲姐妹因出售旧屋产生争执，最后共同把屋子改成社区书房。初稿梗概只写争执和和解，删掉姐姐为偿还修缮费用而想卖屋的原因，结果她显得只顾私利。修改后的梗概保留费用压力、妹妹对家庭记忆的坚持和邻居参与修缮三个转折，删去旅行支线。篇幅虽短，却让共同决定成为可以理解的结果。",
+      "questions": [
+        {
+          "prompt": "初稿为什么使姐姐形象失真？",
+          "options": [
+            "删掉了经济压力这一动机",
+            "保留了过多旅行细节",
+            "错误写成妹妹想卖屋"
+          ],
+          "explanation": "Bỏ chi phí sửa nhà làm mất động cơ cần thiết."
+        },
+        {
+          "prompt": "选择保留细节的原则是什么？",
+          "options": [
+            "能否解释冲突和转折",
+            "是否描写风景优美",
+            "是否出现在第一段"
+          ],
+          "explanation": "Ba chi tiết giữ đều giải thích nhân quả của xung đột."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "缩写必须保留什么？",
+      "options": [
+        "冲突的原因",
+        "所有景物描写",
+        "人物每句话"
+      ],
+      "explanation": "Lượt hai nêu giữ nguyên nhân xung đột."
+    },
+    "speaking": "Tóm tắt cốt truyện trong hai phút theo chuỗi nhân quả.",
+    "writingPrompt": "Viết bản rút gọn rồi giải thích hai chi tiết đã giữ và một chi tiết bỏ."
+  },
+  {
+    "title": "Hiệu quả và công bằng",
+    "targets": [
+      "效率",
+      "公平",
+      "尊严",
+      "原则",
+      "代价",
+      "取舍",
+      "兼顾",
+      "衡量"
+    ],
+    "pattern": "固然…但…",
+    "explanation": "固然…但… thừa nhận một mặt rồi nêu giới hạn hoặc mặt khác.",
+    "dialogue": [
+      {
+        "zh": "最快的方案就是最好的吗？",
+        "py": "Zuì kuài de fāng'àn jiù shì zuì hǎo de ma?",
+        "vi": "Phương án nhanh nhất là tốt nhất sao?"
+      },
+      {
+        "zh": "速度固然重要，但也要考虑公平。",
+        "py": "Sùdù gùrán zhòngyào, dàn yě yào kǎolǜ gōngpíng.",
+        "vi": "Tốc độ đương nhiên quan trọng, nhưng cũng phải xét công bằng."
+      },
+      {
+        "zh": "有人无法使用网上预约。",
+        "py": "Yǒu rén wúfǎ shǐyòng wǎngshàng yùyuē.",
+        "vi": "Có người không dùng được đặt hẹn mạng."
+      },
+      {
+        "zh": "那就保留现场协助。",
+        "py": "Nà jiù bǎoliú xiànchǎng xiézhù.",
+        "vi": "Vậy giữ hỗ trợ tại chỗ."
+      }
+    ],
+    "reading": {
+      "passage": "讨论价值判断时，人们往往共享某些目标，却对实现目标的方式和应当承担的代价持不同意见。一个选择在效率上占优，并不自动说明它在公平、尊严或长期责任上也最合适。抽象原则需要放回具体处境，才能看见哪些人的处境容易被忽略。反过来，个别经历虽然重要，也不应被直接提升为约束所有人的规则。成熟的讨论既允许提出原则，也要求说明原则在什么条件下适用、发生冲突时如何取舍。承认难以兼顾的部分，并不是逃避决定，而是让决定的理由、边界和后续责任变得清楚，使受影响的人能够提出有针对性的回应。服务中心准备把全部预约转到网上，以缩短柜台排队。试运行后，熟悉手机的人办事更快，一些老年居民却需要反复求助。工作人员提出保留少量现场协助名额，并公开等待时间。调整会增加一点人力成本，却让速度不再只由最熟练的一群人来定义。评价方案时，应同时比较整体效率和不同人获得服务的实际机会。",
+      "questions": [
+        {
+          "prompt": "保留现场协助体现了什么取舍？",
+          "options": [
+            "以部分成本换取更平等的机会",
+            "彻底放弃网上预约",
+            "认定速度没有价值"
+          ],
+          "explanation": "Giữ hỗ trợ tốn nhân lực nhưng cải thiện tiếp cận."
+        },
+        {
+          "prompt": "为什么不能只看平均等待时间？",
+          "options": [
+            "不同群体的实际机会可能不同",
+            "所有人的速度必然一致",
+            "现场协助无法记录时间"
+          ],
+          "explanation": "Trung bình che nhóm khó tiếp cận dịch vụ."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "说话者主张兼顾什么？",
+      "options": [
+        "速度与公平",
+        "价格与广告",
+        "地点与天气"
+      ],
+      "explanation": "Lượt hai thừa nhận tốc độ và bổ sung công bằng."
+    },
+    "speaking": "Biện luận một quyết định với hai tiêu chí có thể xung đột.",
+    "writingPrompt": "Viết đề xuất cân bằng hiệu quả và tiếp cận, nêu chi phí."
+  },
+  {
+    "title": "Thành công và giới hạn so sánh",
+    "targets": [
+      "成功",
+      "标准",
+      "攀比",
+      "成就",
+      "满足",
+      "挫败",
+      "衡量",
+      "长远"
+    ],
+    "pattern": "与其…不如…",
+    "explanation": "与其…不如… lựa chọn thước đo phù hợp hơn.",
+    "dialogue": [
+      {
+        "zh": "同学升职了，我是不是落后了？",
+        "py": "Tóngxué shēngzhí le, wǒ shì bu shì luòhòu le?",
+        "vi": "Bạn học thăng chức, tôi tụt lại sao?"
+      },
+      {
+        "zh": "与其只比职位，不如先说明自己的目标。",
+        "py": "Yǔqí zhǐ bǐ zhíwèi, bùrú xiān shuōmíng zìjǐ de mùbiāo.",
+        "vi": "Thay vì chỉ so chức vụ, hãy xác định mục tiêu mình trước."
+      },
+      {
+        "zh": "我更重视能否持续研究。",
+        "py": "Wǒ gèng zhòngshì néngfǒu chíxù yánjiū.",
+        "vi": "Tôi coi trọng khả năng nghiên cứu liên tục hơn."
+      },
+      {
+        "zh": "那就用相应的证据评价进步。",
+        "py": "Nà jiù yòng xiāngyìng de zhèngjù píngjià jìnbù.",
+        "vi": "Vậy đánh giá tiến bộ bằng chứng cứ tương ứng."
+      }
+    ],
+    "reading": {
+      "passage": "讨论价值判断时，人们往往共享某些目标，却对实现目标的方式和应当承担的代价持不同意见。一个选择在效率上占优，并不自动说明它在公平、尊严或长期责任上也最合适。抽象原则需要放回具体处境，才能看见哪些人的处境容易被忽略。反过来，个别经历虽然重要，也不应被直接提升为约束所有人的规则。成熟的讨论既允许提出原则，也要求说明原则在什么条件下适用、发生冲突时如何取舍。承认难以兼顾的部分，并不是逃避决定，而是让决定的理由、边界和后续责任变得清楚，使受影响的人能够提出有针对性的回应。两位毕业生重逢，一位负责大团队，另一位仍在小实验室。旁人用管理人数判断谁更成功，后者却说自己终于能独立设计实验，正接近多年追求的目标。文章没有否定升职的价值，而是指出同一种外在指标难以完整呈现不同人生计划。若连目标都未说明，比较产生的挫败感便可能来自错误的尺度，而非真正停滞。",
+      "questions": [
+        {
+          "prompt": "文章批评的主要是什么？",
+          "options": [
+            "用单一指标评价不同目标",
+            "所有管理工作",
+            "实验室规模过小"
+          ],
+          "explanation": "Bài phê bình thước đo đơn nhất, không phủ nhận thăng chức."
+        },
+        {
+          "prompt": "研究者以什么衡量进步？",
+          "options": [
+            "独立设计实验的能力",
+            "管理人数",
+            "旁人的羡慕"
+          ],
+          "explanation": "Nhân vật đạt khả năng thiết kế thí nghiệm độc lập."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "比较职位前应先做什么？",
+      "options": [
+        "说明自己的目标",
+        "询问工资",
+        "停止研究"
+      ],
+      "explanation": "Lượt hai yêu cầu làm rõ mục tiêu."
+    },
+    "speaking": "Giải thích tiêu chuẩn thành công riêng bằng ví dụ có thể kiểm tra.",
+    "writingPrompt": "Viết đoạn nghị luận về lợi ích và giới hạn của so sánh."
+  },
+  {
+    "title": "Tự do và trách nhiệm chung",
+    "targets": [
+      "自由",
+      "责任",
+      "边界",
+      "干扰",
+      "协商",
+      "自律",
+      "约束",
+      "共处"
+    ],
+    "pattern": "只有…才…",
+    "explanation": "只有…才… nêu điều kiện cần; không mặc định là điều kiện duy nhất.",
+    "dialogue": [
+      {
+        "zh": "公共空间能随意播放音乐吗？",
+        "py": "Gōnggòng kōngjiān néng suíyì bōfàng yīnyuè ma?",
+        "vi": "Có thể tùy ý mở nhạc nơi chung không?"
+      },
+      {
+        "zh": "只有尊重共同边界，自由才可能持续。",
+        "py": "Zhǐyǒu zūnzhòng gòngtóng biānjiè, zìyóu cái kěnéng chíxù.",
+        "vi": "Chỉ khi tôn trọng ranh giới chung, tự do mới có thể duy trì."
+      },
+      {
+        "zh": "边界应由使用者一起讨论。",
+        "py": "Biānjiè yīng yóu shǐyòngzhě yìqǐ tǎolùn.",
+        "vi": "Ranh giới nên do người sử dụng cùng bàn."
+      },
+      {
+        "zh": "还要给临时需要留下余地。",
+        "py": "Hái yào gěi línshí xūyào liú xià yúdì.",
+        "vi": "Cũng cần chừa khoảng cho nhu cầu tạm thời."
+      }
+    ],
+    "reading": {
+      "passage": "讨论价值判断时，人们往往共享某些目标，却对实现目标的方式和应当承担的代价持不同意见。一个选择在效率上占优，并不自动说明它在公平、尊严或长期责任上也最合适。抽象原则需要放回具体处境，才能看见哪些人的处境容易被忽略。反过来，个别经历虽然重要，也不应被直接提升为约束所有人的规则。成熟的讨论既允许提出原则，也要求说明原则在什么条件下适用、发生冲突时如何取舍。承认难以兼顾的部分，并不是逃避决定，而是让决定的理由、边界和后续责任变得清楚，使受影响的人能够提出有针对性的回应。居民把楼下活动室作为练琴、阅读和聚会的共享场所。起初没有时段约定，谁先到谁使用，结果安静阅读与音乐练习不断冲突。后来大家协商分配时段，保留可临时申请的空档，并每月检查安排。规则减少了随时使用的自由，却增加了每种活动真正能够开展的机会。这里的约束并非单纯压制个人，而是共同使用得以持续的一项条件。",
+      "questions": [
+        {
+          "prompt": "规则为何反而增加了活动机会？",
+          "options": [
+            "减少不同需求相互干扰",
+            "让任何人全天占用",
+            "取消全部音乐练习"
+          ],
+          "explanation": "Tách giờ giảm xung đột, giúp hoạt động thực hiện được."
+        },
+        {
+          "prompt": "保留空档的作用是什么？",
+          "options": [
+            "容纳未预先安排的需要",
+            "使规则完全失效",
+            "保证先到者永远优先"
+          ],
+          "explanation": "Khoảng trống cho nhu cầu phát sinh, không xóa quy tắc."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "共同边界应怎样形成？",
+      "options": [
+        "由使用者讨论",
+        "由最早到者决定",
+        "完全不讨论"
+      ],
+      "explanation": "Lượt ba nêu cùng bàn ranh giới."
+    },
+    "speaking": "Tổ chức cuộc thương lượng ba nhu cầu dùng chung không gian.",
+    "writingPrompt": "Viết nguyên tắc chia sẻ và cơ chế điều chỉnh theo nhu cầu mới."
+  },
+  {
+    "title": "Lòng tốt và quyền tự quyết",
+    "targets": [
+      "善意",
+      "自主",
+      "尊重",
+      "干涉",
+      "依赖",
+      "同意",
+      "倾听",
+      "援助"
+    ],
+    "pattern": "并非…而是…",
+    "explanation": "并非…而是… sửa cách hiểu bằng giải thích khác có căn cứ.",
+    "dialogue": [
+      {
+        "zh": "替他决定一定是在帮助吗？",
+        "py": "Tì tā juédìng yídìng shì zài bāngzhù ma?",
+        "vi": "Quyết định thay anh ấy chắc là giúp sao?"
+      },
+      {
+        "zh": "帮助并非替人作主，而是支持自主选择。",
+        "py": "Bāngzhù bìngfēi tì rén zuòzhǔ, érshì zhīchí zìzhǔ xuǎnzé.",
+        "vi": "Giúp đỡ không phải quyết định thay mà là hỗ trợ tự chọn."
+      },
+      {
+        "zh": "先问他真正需要什么。",
+        "py": "Xiān wèn tā zhēnzhèng xūyào shénme.",
+        "vi": "Hãy hỏi điều anh ấy thực cần trước."
+      },
+      {
+        "zh": "然后说明能提供的支持。",
+        "py": "Ránhòu shuōmíng néng tígōng de zhīchí.",
+        "vi": "Sau đó nói rõ hỗ trợ mình cung cấp được."
+      }
+    ],
+    "reading": {
+      "passage": "讨论价值判断时，人们往往共享某些目标，却对实现目标的方式和应当承担的代价持不同意见。一个选择在效率上占优，并不自动说明它在公平、尊严或长期责任上也最合适。抽象原则需要放回具体处境，才能看见哪些人的处境容易被忽略。反过来，个别经历虽然重要，也不应被直接提升为约束所有人的规则。成熟的讨论既允许提出原则，也要求说明原则在什么条件下适用、发生冲突时如何取舍。承认难以兼顾的部分，并不是逃避决定，而是让决定的理由、边界和后续责任变得清楚，使受影响的人能够提出有针对性的回应。志愿者看到一位行动不便的读者取书困难，便打算替她挑选一批轻松读物。读者却想研究地方史，只需要把高处的资料拿下来。志愿者改为询问书目，再协助搬取。事情看似很小，却揭示了援助中的一个区别：降低行动障碍可以扩大对方的选择，依据自己的想象替对方决定内容则可能缩小选择。",
+      "questions": [
+        {
+          "prompt": "志愿者起初忽略了什么？",
+          "options": [
+            "读者自己的阅读目标",
+            "书架的实际高度",
+            "轻松读物是否有库存"
+          ],
+          "explanation": "Tự chọn sách theo tưởng tượng, chưa hỏi mục tiêu lịch sử địa phương."
+        },
+        {
+          "prompt": "哪一种帮助扩大了自主性？",
+          "options": [
+            "按读者书目协助取书",
+            "只提供自己喜欢的读物",
+            "取消读者研究计划"
+          ],
+          "explanation": "Hỗ trợ vượt trở ngại lấy sách giữ quyền chọn nội dung."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "帮助前首先应做什么？",
+      "options": [
+        "询问真实需要",
+        "立即替人决定",
+        "要求对方感谢"
+      ],
+      "explanation": "Lượt ba nêu hỏi nhu cầu."
+    },
+    "speaking": "Đóng vai hỏi nhu cầu và xác nhận hình thức hỗ trợ.",
+    "writingPrompt": "Viết phân tích sự khác nhau giữa hỗ trợ khả năng hành động và quyết định thay."
+  },
+  {
+    "title": "Kiên trì và biết đổi hướng",
+    "targets": [
+      "坚持",
+      "执着",
+      "调整",
+      "目标",
+      "路径",
+      "沉没",
+      "反思",
+      "取舍"
+    ],
+    "pattern": "不在于…而在于…",
+    "explanation": "不在于…而在于… đặt trọng tâm đánh giá vào tiêu chí được giải thích.",
+    "dialogue": [
+      {
+        "zh": "换方法是不是说明不够坚持？",
+        "py": "Huàn fāngfǎ shì bu shì shuōmíng bú gòu jiānchí?",
+        "vi": "Đổi cách có nghĩa thiếu kiên trì sao?"
+      },
+      {
+        "zh": "坚持不在于重复旧办法，而在于持续接近目标。",
+        "py": "Jiānchí bú zàiyú chóngfù jiù bànfǎ, ér zàiyú chíxù jiējìn mùbiāo.",
+        "vi": "Kiên trì nằm ở tiếp tục gần mục tiêu, không ở lặp cách cũ."
+      },
+      {
+        "zh": "那要定期检查有没有进展。",
+        "py": "Nà yào dìngqī jiǎnchá yǒu méiyǒu jìnzhǎn.",
+        "vi": "Vậy phải kiểm tra tiến triển định kỳ."
+      },
+      {
+        "zh": "也要承认原来的判断可能有误。",
+        "py": "Yě yào chéngrèn yuánlái de pànduàn kěnéng yǒu wù.",
+        "vi": "Cũng phải nhận phán đoán ban đầu có thể sai."
+      }
+    ],
+    "reading": {
+      "passage": "讨论价值判断时，人们往往共享某些目标，却对实现目标的方式和应当承担的代价持不同意见。一个选择在效率上占优，并不自动说明它在公平、尊严或长期责任上也最合适。抽象原则需要放回具体处境，才能看见哪些人的处境容易被忽略。反过来，个别经历虽然重要，也不应被直接提升为约束所有人的规则。成熟的讨论既允许提出原则，也要求说明原则在什么条件下适用、发生冲突时如何取舍。承认难以兼顾的部分，并不是逃避决定，而是让决定的理由、边界和后续责任变得清楚，使受影响的人能够提出有针对性的回应。一位青年坚持用同一种方法整理古籍，半年后仍频繁漏记出处。他起初认为改用新的索引方式会否定过去的努力，导师却请他区分保存研究目标与保存操作习惯。青年保留已完成的核对记录，重新设计出处栏和复查步骤。调整没有让投入自动变得值得，却避免为了证明旧投入合理而继续扩大同样的错误。",
+      "questions": [
+        {
+          "prompt": "青年最初抗拒改变的原因是什么？",
+          "options": [
+            "把换方法理解为否定过去努力",
+            "新方法无法保存记录",
+            "导师要求放弃研究目标"
+          ],
+          "explanation": "Anh gắn đổi phương pháp với phủ nhận công sức cũ."
+        },
+        {
+          "prompt": "导师建议区分什么？",
+          "options": [
+            "研究目标与操作习惯",
+            "新书与旧书",
+            "个人与团队工资"
+          ],
+          "explanation": "Giữ mục tiêu không đòi giữ thói quen thao tác sai."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "怎样判断坚持是否有效？",
+      "options": [
+        "检查是否接近目标",
+        "只计算重复次数",
+        "拒绝所有调整"
+      ],
+      "explanation": "Lượt hai và ba đề nghị xét tiến triển tới mục tiêu."
+    },
+    "speaking": "Trình bày trường hợp nên giữ mục tiêu nhưng đổi phương pháp.",
+    "writingPrompt": "Viết bản tự phản tỉnh gồm dấu hiệu đình trệ, cách sửa và mốc đánh giá."
+  },
+  {
+    "title": "Hỏi đúng nhu cầu chăm sóc",
+    "targets": [
+      "照护",
+      "意愿",
+      "探访",
+      "可及",
+      "协助",
+      "尊严",
+      "拒绝",
+      "交接"
+    ],
+    "pattern": "在…前提下",
+    "explanation": "在…前提下 nêu điều kiện nền cần được đáp ứng trước hành động.",
+    "dialogue": [
+      {
+        "zh": "我们可以替老人安排活动吗？",
+        "py": "Wǒmen kěyǐ tì lǎorén ānpái huódòng ma?",
+        "vi": "Ta sắp hoạt động thay người cao tuổi được không?"
+      },
+      {
+        "zh": "在本人同意的前提下，再讨论具体安排。",
+        "py": "Zài běnrén tóngyì de qiántí xià, zài tǎolùn jùtǐ ānpái.",
+        "vi": "Trên cơ sở chính người đó đồng ý, hãy bàn sắp xếp cụ thể."
+      },
+      {
+        "zh": "他也许更想安静地读书。",
+        "py": "Tā yěxǔ gèng xiǎng ānjìng de dúshū.",
+        "vi": "Có lẽ ông muốn yên tĩnh đọc sách hơn."
+      },
+      {
+        "zh": "先听他的选择，不必急着填写名单。",
+        "py": "Xiān tīng tā de xuǎnzé, búbì jí zhe tiánxiě míngdān.",
+        "vi": "Nghe lựa chọn của ông trước, chưa vội điền danh sách."
+      }
+    ],
+    "reading": {
+      "passage": "社区照护涉及身体状况、日常习惯、家庭分工和服务可及性，不能仅凭一次交流便断定某个人需要什么。工作人员应先听取本人意愿，区分能够立即提供的生活协助与需要专业人员判断的事项。讨论健康相关的信息时，要说明资料来源和适用范围，避免把个别经验当成人人适用的建议。照护记录既帮助交接，也关系到个人尊严，因此只应在必要范围内使用。对服务成效的评价，除了完成了多少次探访，还要考虑对方是否理解安排、能否表达拒绝，以及生活中最在意的困难是否有所改善。本段用于语言学习中的虚构情境，不提供诊疗结论。服务站把参加集体活动的人数当作主要成果，一位居民却多次谢绝邀请。探访者后来了解到，他希望有人协助整理借阅资料，而不是增加外出。服务站于是把记录改为本人目标与已提供协助，不再把拒绝活动直接算作不配合。",
+      "questions": [
+        {
+          "prompt": "记录调整的意义是什么？",
+          "options": [
+            "把服务目标与本人需要联系起来",
+            "取消所有集体活动",
+            "提高名单填写速度"
+          ],
+          "explanation": "Người dân cần sắp tài liệu, không muốn thêm đi ngoài."
+        },
+        {
+          "prompt": "拒绝活动为何不等于不配合？",
+          "options": [
+            "拒绝可能反映不同的生活选择",
+            "居民从不需要服务",
+            "活动必然有害"
+          ],
+          "explanation": "Từ chối hoạt động có thể là lựa chọn nhu cầu khác."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "讨论安排的前提是什么？",
+      "options": [
+        "本人同意",
+        "名单已满",
+        "活动免费"
+      ],
+      "explanation": "Lượt hai yêu cầu bản thân đồng ý."
+    },
+    "speaking": "Luyện hỏi nhu cầu với câu hỏi mở và xác nhận quyền từ chối.",
+    "writingPrompt": "Viết đề xuất sửa biểu mẫu dịch vụ theo mục tiêu người sử dụng."
+  },
+  {
+    "title": "Bàn giao thông tin cần thiết",
+    "targets": [
+      "隐私",
+      "必要",
+      "范围",
+      "记录",
+      "交接",
+      "披露",
+      "克制",
+      "准确"
+    ],
+    "pattern": "凡是…都…",
+    "explanation": "凡是…都… bao quát trong phạm vi điều kiện đã nói rõ.",
+    "dialogue": [
+      {
+        "zh": "交接时要把谈话全部转发吗？",
+        "py": "Jiāojiē shí yào bǎ tánhuà quánbù zhuǎnfā ma?",
+        "vi": "Bàn giao có chuyển hết cuộc nói chuyện không?"
+      },
+      {
+        "zh": "凡是与本次协助无关的细节，都不应随意转发。",
+        "py": "Fánshì yǔ běn cì xiézhù wúguān de xìjié, dōu bù yīng suíyì zhuǎnfā.",
+        "vi": "Chi tiết không liên quan hỗ trợ lần này đều không nên tùy tiện gửi tiếp."
+      },
+      {
+        "zh": "那就只写约定事项和注意点。",
+        "py": "Nà jiù zhǐ xiě yuēdìng shìxiàng hé zhùyì diǎn.",
+        "vi": "Vậy chỉ ghi việc đã hẹn và điểm lưu ý."
+      },
+      {
+        "zh": "还要核对记录是否准确。",
+        "py": "Hái yào héduì jìlù shìfǒu zhǔnquè.",
+        "vi": "Cũng phải kiểm tra ghi chép chính xác."
+      }
+    ],
+    "reading": {
+      "passage": "社区照护涉及身体状况、日常习惯、家庭分工和服务可及性，不能仅凭一次交流便断定某个人需要什么。工作人员应先听取本人意愿，区分能够立即提供的生活协助与需要专业人员判断的事项。讨论健康相关的信息时，要说明资料来源和适用范围，避免把个别经验当成人人适用的建议。照护记录既帮助交接，也关系到个人尊严，因此只应在必要范围内使用。对服务成效的评价，除了完成了多少次探访，还要考虑对方是否理解安排、能否表达拒绝，以及生活中最在意的困难是否有所改善。本段用于语言学习中的虚构情境，不提供诊疗结论。轮班志愿者准备在大群里介绍一名居民的家庭争执，以说明他最近不愿见客。负责人请大家把内容缩减为下次探访时间需重新确认，并由指定联系人沟通。交接仍然保留了影响服务的安排，却没有把私人谈话变成供所有人讨论的故事。",
+      "questions": [
+        {
+          "prompt": "负责人保留了哪类信息？",
+          "options": [
+            "影响下次探访的安排",
+            "家庭争执的全部过程",
+            "居民所有亲属的评价"
+          ],
+          "explanation": "Chỉ giữ thông tin cần xác nhận giờ thăm."
+        },
+        {
+          "prompt": "这段情境强调什么？",
+          "options": [
+            "交接应兼顾必要性与隐私",
+            "私人细节越多越负责",
+            "所有记录都必须删除"
+          ],
+          "explanation": "Giữ nội dung phục vụ mà giảm tiết lộ riêng tư."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "哪些细节不应随意转发？",
+      "options": [
+        "与本次协助无关的",
+        "已经核对过的",
+        "关于约定时间的"
+      ],
+      "explanation": "Lượt hai chỉ chi tiết không liên quan."
+    },
+    "speaking": "Đóng vai bàn giao chỉ gồm việc cần thiết và thông tin đã xác nhận.",
+    "writingPrompt": "Viết lại bản ghi dài thành ba dòng phù hợp mục đích hỗ trợ."
+  },
+  {
+    "title": "Hiểu lời dặn trước khi thực hiện",
+    "targets": [
+      "复述",
+      "澄清",
+      "理解",
+      "用语",
+      "误听",
+      "专业",
+      "确认",
+      "耐心"
+    ],
+    "pattern": "以免…",
+    "explanation": "以免 nêu hệ quả không mong muốn cần tránh; không khẳng định đã xảy ra.",
+    "dialogue": [
+      {
+        "zh": "听不懂专业用语怎么办？",
+        "py": "Tīng bu dǒng zhuānyè yòngyǔ zěnme bàn?",
+        "vi": "Không hiểu thuật ngữ chuyên môn thì làm gì?"
+      },
+      {
+        "zh": "请对方换种说法，以免产生误解。",
+        "py": "Qǐng duìfāng huàn zhǒng shuōfǎ, yǐmiǎn chǎnshēng wùjiě.",
+        "vi": "Nhờ bên kia đổi cách nói để tránh hiểu lầm."
+      },
+      {
+        "zh": "我再用自己的话复述。",
+        "py": "Wǒ zài yòng zìjǐ de huà fùshù.",
+        "vi": "Tôi sẽ nhắc lại bằng lời mình."
+      },
+      {
+        "zh": "不确定的内容请专业人员确认。",
+        "py": "Bù quèdìng de nèiróng qǐng zhuānyè rényuán quèrèn.",
+        "vi": "Nhờ người chuyên môn xác nhận phần chưa chắc."
+      }
+    ],
+    "reading": {
+      "passage": "社区照护涉及身体状况、日常习惯、家庭分工和服务可及性，不能仅凭一次交流便断定某个人需要什么。工作人员应先听取本人意愿，区分能够立即提供的生活协助与需要专业人员判断的事项。讨论健康相关的信息时，要说明资料来源和适用范围，避免把个别经验当成人人适用的建议。照护记录既帮助交接，也关系到个人尊严，因此只应在必要范围内使用。对服务成效的评价，除了完成了多少次探访，还要考虑对方是否理解安排、能否表达拒绝，以及生活中最在意的困难是否有所改善。本段用于语言学习中的虚构情境，不提供诊疗结论。一次虚构的服务说明会后，居民不断点头，工作人员以为所有人都已理解。后来请大家用自己的话说明预约流程，才发现部分人把复查时间和缴费时间混在一起。主持人于是把流程拆成三步，用日常语言重新解释，并请相关专业人员核对涉及健康判断的疑问。",
+      "questions": [
+        {
+          "prompt": "不断点头为何不足以证明理解？",
+          "options": [
+            "复述时仍可能暴露不同理解",
+            "点头必然表示拒绝",
+            "工作人员没有使用幻灯片"
+          ],
+          "explanation": "Nhắc lại cho thấy nhầm hai mốc thời gian."
+        },
+        {
+          "prompt": "流程说明如何改善？",
+          "options": [
+            "拆分步骤并换用日常语言",
+            "增加更多难懂术语",
+            "只重复原句声音更大"
+          ],
+          "explanation": "Tách ba bước, dùng lời thường và xác nhận chuyên môn."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "说话者怎样检查理解？",
+      "options": [
+        "用自己的话复述",
+        "只表示点头",
+        "自己猜测术语"
+      ],
+      "explanation": "Lượt ba dùng lời mình nhắc lại."
+    },
+    "speaking": "Thực hành xin giải thích và nhắc lại quy trình bằng lời riêng.",
+    "writingPrompt": "Viết kịch bản giải thích dịch vụ rõ ràng, đánh dấu phần cần chuyên môn."
+  },
+  {
+    "title": "Đánh giá hỗ trợ gia đình",
+    "targets": [
+      "负担",
+      "分工",
+      "疲惫",
+      "轮换",
+      "商量",
+      "支持",
+      "可行",
+      "体谅"
+    ],
+    "pattern": "倘若…就…",
+    "explanation": "倘若…就… đặt giả định để kiểm tra tính khả thi của kế hoạch.",
+    "dialogue": [
+      {
+        "zh": "把所有任务交给一个人行吗？",
+        "py": "Bǎ suǒyǒu rènwu jiāo gěi yí ge rén xíng ma?",
+        "vi": "Giao hết việc cho một người có được không?"
+      },
+      {
+        "zh": "倘若长期没有轮换，就难以持续。",
+        "py": "Tǎngruò chángqī méiyǒu lúnhuàn, jiù nányǐ chíxù.",
+        "vi": "Nếu lâu dài không luân phiên thì khó duy trì."
+      },
+      {
+        "zh": "我们先列出每个人能做的事。",
+        "py": "Wǒmen xiān liè chū měi ge rén néng zuò de shì.",
+        "vi": "Trước liệt kê việc mỗi người làm được."
+      },
+      {
+        "zh": "再商量遇到变化怎样调整。",
+        "py": "Zài shāngliang yù dào biànhuà zěnyàng tiáozhěng.",
+        "vi": "Rồi bàn điều chỉnh khi có thay đổi."
+      }
+    ],
+    "reading": {
+      "passage": "社区照护涉及身体状况、日常习惯、家庭分工和服务可及性，不能仅凭一次交流便断定某个人需要什么。工作人员应先听取本人意愿，区分能够立即提供的生活协助与需要专业人员判断的事项。讨论健康相关的信息时，要说明资料来源和适用范围，避免把个别经验当成人人适用的建议。照护记录既帮助交接，也关系到个人尊严，因此只应在必要范围内使用。对服务成效的评价，除了完成了多少次探访，还要考虑对方是否理解安排、能否表达拒绝，以及生活中最在意的困难是否有所改善。本段用于语言学习中的虚构情境，不提供诊疗结论。一家人原以为住得最近的女儿最方便承担全部探访。她后来说明，路程虽短，工作时间却最不灵活。家人重新列出交通、时间和可承担任务，让远住的儿子负责预约联络，附近亲属轮流陪同。安排不再追求人人做同样的事，而是使总负担更可持续。",
+      "questions": [
+        {
+          "prompt": "原先判断忽略了什么？",
+          "options": [
+            "距离之外的时间限制",
+            "女儿住得较近",
+            "其他人是否知道地址"
+          ],
+          "explanation": "Gần nhà không đồng nghĩa giờ làm linh hoạt."
+        },
+        {
+          "prompt": "新的分工依据是什么？",
+          "options": [
+            "各自可用时间和能承担的任务",
+            "所有人必须做完全相同的事",
+            "只看年龄大小"
+          ],
+          "explanation": "Phân công theo thời gian, giao thông và nhiệm vụ."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "长期安排应考虑什么？",
+      "options": [
+        "轮换与可持续性",
+        "只看路程",
+        "避免讨论变化"
+      ],
+      "explanation": "Lượt hai nhắc luân phiên để duy trì."
+    },
+    "speaking": "Thương lượng phân công khác nhau nhưng có lý do rõ.",
+    "writingPrompt": "Viết kế hoạch tuần cùng phương án đổi ca khi phát sinh."
+  },
+  {
+    "title": "Truyền đạt kinh nghiệm có giới hạn",
+    "targets": [
+      "经验",
+      "适用",
+      "核实",
+      "来源",
+      "传播",
+      "误导",
+      "个别",
+      "审慎"
+    ],
+    "pattern": "不能把…当作…",
+    "explanation": "不能把…当作… cảnh báo đồng nhất hai loại thông tin khác nhau.",
+    "dialogue": [
+      {
+        "zh": "朋友的经验能推荐给所有人吗？",
+        "py": "Péngyou de jīngyàn néng tuījiàn gěi suǒyǒu rén ma?",
+        "vi": "Có thể giới thiệu kinh nghiệm bạn cho mọi người không?"
+      },
+      {
+        "zh": "不能把个别经验当作普遍建议。",
+        "py": "Bù néng bǎ gèbié jīngyàn dàngzuò pǔbiàn jiànyì.",
+        "vi": "Không thể coi kinh nghiệm cá nhân là lời khuyên phổ quát."
+      },
+      {
+        "zh": "分享时要讲清适用限制。",
+        "py": "Fēnxiǎng shí yào jiǎng qīng shìyòng xiànzhì.",
+        "vi": "Khi chia sẻ phải nói rõ giới hạn áp dụng."
+      },
+      {
+        "zh": "涉及健康判断的事应请专业人员核实。",
+        "py": "Shèjí jiànkāng pànduàn de shì yīng qǐng zhuānyè rényuán héshí.",
+        "vi": "Việc liên quan nhận định sức khỏe cần người chuyên môn xác nhận."
+      }
+    ],
+    "reading": {
+      "passage": "社区照护涉及身体状况、日常习惯、家庭分工和服务可及性，不能仅凭一次交流便断定某个人需要什么。工作人员应先听取本人意愿，区分能够立即提供的生活协助与需要专业人员判断的事项。讨论健康相关的信息时，要说明资料来源和适用范围，避免把个别经验当成人人适用的建议。照护记录既帮助交接，也关系到个人尊严，因此只应在必要范围内使用。对服务成效的评价，除了完成了多少次探访，还要考虑对方是否理解安排、能否表达拒绝，以及生活中最在意的困难是否有所改善。本段用于语言学习中的虚构情境，不提供诊疗结论。居民群里有人分享改变生活习惯后的个人感受，转发者却把标题改成所有人都应该照做。管理员保留了分享者描述自身经历的部分，删去普遍保证，并补充该经历不代表适用于其他人。讨论由互相争执谁更懂健康，转向辨认信息属于个人叙述还是经过专业核实的建议。",
+      "questions": [
+        {
+          "prompt": "转发标题造成了什么变化？",
+          "options": [
+            "把个人经历扩大成普遍要求",
+            "补充了专业核实结果",
+            "准确保留原有范围"
+          ],
+          "explanation": "Tiêu đề đổi biến trải nghiệm thành yêu cầu cho tất cả."
+        },
+        {
+          "prompt": "管理员引导大家区分什么？",
+          "options": [
+            "个人叙述与专业核实建议",
+            "年轻人与老年人",
+            "线上与线下的价格"
+          ],
+          "explanation": "Đoạn cuối phân loại bản chất thông tin."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "个别经验不能直接当作什么？",
+      "options": [
+        "普遍建议",
+        "个人叙述",
+        "讨论素材"
+      ],
+      "explanation": "Lượt hai nêu rõ điều này."
+    },
+    "speaking": "Luyện chia sẻ trải nghiệm bằng cách nói có giới hạn phạm vi.",
+    "writingPrompt": "Viết lại tiêu đề và lời giới thiệu sao cho giữ đúng nguồn thông tin."
+  },
+  {
+    "title": "Lời từ chối gián tiếp",
+    "targets": [
+      "委婉",
+      "直率",
+      "期待",
+      "误解",
+      "含义",
+      "偏好",
+      "澄清",
+      "协调"
+    ],
+    "pattern": "未必…",
+    "explanation": "未必 phủ định suy luận chắc chắn từ một dấu hiệu giao tiếp.",
+    "dialogue": [
+      {
+        "zh": "他说再考虑一下，就是答应了吗？",
+        "py": "Tā shuō zài kǎolǜ yíxià, jiù shì dāying le ma?",
+        "vi": "Anh ấy nói nghĩ thêm, tức đồng ý rồi sao?"
+      },
+      {
+        "zh": "再考虑一下未必意味着同意。",
+        "py": "Zài kǎolǜ yíxià wèibì yìwèizhe tóngyì.",
+        "vi": "Nghĩ thêm chưa chắc nghĩa là đồng ý."
+      },
+      {
+        "zh": "我可以问他何时方便确认。",
+        "py": "Wǒ kěyǐ wèn tā héshí fāngbiàn quèrèn.",
+        "vi": "Tôi có thể hỏi lúc nào tiện xác nhận."
+      },
+      {
+        "zh": "把期限说清楚，也给对方拒绝的空间。",
+        "py": "Bǎ qīxiàn shuō qīngchu, yě gěi duìfāng jùjué de kōngjiān.",
+        "vi": "Nói rõ thời hạn và chừa chỗ từ chối."
+      }
+    ],
+    "reading": {
+      "passage": "跨文化交流中的误解，常常来自双方对礼貌、时间或直接表达的不同期待，而不一定来自恶意。同一群体内部也存在个人差异，不能因为某人的一次做法就替整种文化下定义。遇到困惑时，具体询问对方希望怎样安排，比猜测民族性格更有帮助。说明自己的习惯，也应把它表达为可讨论的偏好，而不是唯一正确的规则。有效沟通既需要理解背景，又需要就眼前的任务形成明确约定；如果只谈文化差异而不确认下一步，误解仍会在实际合作中反复出现。双方能够调整表达、核对含义并保留提出异议的机会，才可能把差异转化为可协调的安排。合作方回应邀请时说有机会再谈，组织者便替他预留了发言位置。临近活动，对方才说明自己从未确认参加。此后组织者不再把客气的回应当成承诺，而是附上明确问题：是否接受邀请，请在周五前确认；如果不方便，也欢迎直接告知。",
+      "questions": [
+        {
+          "prompt": "误解产生在哪里？",
+          "options": [
+            "把礼貌回应当作明确承诺",
+            "双方不知道活动地点",
+            "合作方已签署参加协议"
+          ],
+          "explanation": "有机会再谈 chưa phải xác nhận."
+        },
+        {
+          "prompt": "新的询问方式有什么改进？",
+          "options": [
+            "明确选择和确认期限",
+            "要求对方解释文化背景",
+            "取消拒绝的可能"
+          ],
+          "explanation": "Câu hỏi mới có lựa chọn và hạn xác nhận, cho phép từ chối."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "再考虑一下说明什么？",
+      "options": [
+        "还需确认真实意愿",
+        "已经答应",
+        "一定在拒绝"
+      ],
+      "explanation": "未必 không kết luận chắc cả hai hướng."
+    },
+    "speaking": "Luyện xác nhận lời mời mà vẫn để đối phương từ chối.",
+    "writingPrompt": "Viết thư mời có lựa chọn rõ và thời hạn hợp lý."
+  },
+  {
+    "title": "Thỏa thuận về giờ giấc",
+    "targets": [
+      "守时",
+      "约定",
+      "弹性",
+      "延误",
+      "通知",
+      "默认",
+      "预期",
+      "期限"
+    ],
+    "pattern": "除非…否则…",
+    "explanation": "除非…否则… nêu ngoại lệ và quy tắc khi ngoại lệ không xảy ra.",
+    "dialogue": [
+      {
+        "zh": "会议时间需要再确认吗？",
+        "py": "Huìyì shíjiān xūyào zài quèrèn ma?",
+        "vi": "Cần xác nhận lại giờ họp không?"
+      },
+      {
+        "zh": "除非提前通知，否则按约定时间开始。",
+        "py": "Chúfēi tíqián tōngzhī, fǒuzé àn yuēdìng shíjiān kāishǐ.",
+        "vi": "Trừ khi báo trước, nếu không bắt đầu theo giờ đã hẹn."
+      },
+      {
+        "zh": "迟到的人可以阅读会后记录。",
+        "py": "Chídào de rén kěyǐ yuèdú huìhòu jìlù.",
+        "vi": "Người đến muộn có thể đọc biên bản sau họp."
+      },
+      {
+        "zh": "把规则发给每个人，别只靠默认。",
+        "py": "Bǎ guīzé fā gěi měi ge rén, bié zhǐ kào mòrèn.",
+        "vi": "Gửi quy tắc cho từng người, đừng chỉ mặc định."
+      }
+    ],
+    "reading": {
+      "passage": "跨文化交流中的误解，常常来自双方对礼貌、时间或直接表达的不同期待，而不一定来自恶意。同一群体内部也存在个人差异，不能因为某人的一次做法就替整种文化下定义。遇到困惑时，具体询问对方希望怎样安排，比猜测民族性格更有帮助。说明自己的习惯，也应把它表达为可讨论的偏好，而不是唯一正确的规则。有效沟通既需要理解背景，又需要就眼前的任务形成明确约定；如果只谈文化差异而不确认下一步，误解仍会在实际合作中反复出现。双方能够调整表达、核对含义并保留提出异议的机会，才可能把差异转化为可协调的安排。国际学生项目中，有人把九点理解为可以开始到场，有人理解为已经进入正式讨论。负责人没有把迟到简单归为某一文化的特点，而是明确九点开始议程、八点五十开放交流，若交通延误应给联系人留言。具体约定减少了因不同默认习惯产生的责备。",
+      "questions": [
+        {
+          "prompt": "负责人避免了哪一种概括？",
+          "options": [
+            "把时间理解差异归为固定文化性格",
+            "说明议程开始时间",
+            "为交通延误设联络办法"
+          ],
+          "explanation": "Không quy một hành vi thành bản tính văn hóa."
+        },
+        {
+          "prompt": "八点五十与九点的区分有什么用？",
+          "options": [
+            "区分到场交流和正式议程",
+            "允许所有人九点以后到",
+            "取消原定会议时间"
+          ],
+          "explanation": "Tách thời điểm giao lưu và nghị trình."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "何时按原定时间开始？",
+      "options": [
+        "没有提前变更通知时",
+        "任何人迟到时取消",
+        "交通延误时延后一天"
+      ],
+      "explanation": "除非提前通知，否则 giữ lịch cũ."
+    },
+    "speaking": "Thống nhất giờ đến, giờ bắt đầu và cách báo chậm.",
+    "writingPrompt": "Viết thông báo cuộc họp tránh các mặc định mơ hồ."
+  },
+  {
+    "title": "Phản hồi trực tiếp mà tôn trọng",
+    "targets": [
+      "反馈",
+      "尊重",
+      "措辞",
+      "批评",
+      "针对",
+      "人身",
+      "具体",
+      "建设性"
+    ],
+    "pattern": "与其…不如…",
+    "explanation": "与其…不如… hướng phản hồi sang hành động cụ thể.",
+    "dialogue": [
+      {
+        "zh": "怎样指出报告的问题才合适？",
+        "py": "Zěnyàng zhǐchū bàogào de wèntí cái héshì?",
+        "vi": "Nêu vấn đề báo cáo thế nào phù hợp?"
+      },
+      {
+        "zh": "与其评价性格，不如指出具体段落。",
+        "py": "Yǔqí píngjià xìnggé, bùrú zhǐchū jùtǐ duànluò.",
+        "vi": "Thay vì nhận xét tính cách, hãy chỉ đoạn cụ thể."
+      },
+      {
+        "zh": "我会说明哪里缺少依据。",
+        "py": "Wǒ huì shuōmíng nǎlǐ quēshǎo yījù.",
+        "vi": "Tôi sẽ nói chỗ nào thiếu căn cứ."
+      },
+      {
+        "zh": "也请对方解释原来的考虑。",
+        "py": "Yě qǐng duìfāng jiěshì yuánlái de kǎolǜ.",
+        "vi": "Cũng mời họ giải thích ý định ban đầu."
+      }
+    ],
+    "reading": {
+      "passage": "跨文化交流中的误解，常常来自双方对礼貌、时间或直接表达的不同期待，而不一定来自恶意。同一群体内部也存在个人差异，不能因为某人的一次做法就替整种文化下定义。遇到困惑时，具体询问对方希望怎样安排，比猜测民族性格更有帮助。说明自己的习惯，也应把它表达为可讨论的偏好，而不是唯一正确的规则。有效沟通既需要理解背景，又需要就眼前的任务形成明确约定；如果只谈文化差异而不确认下一步，误解仍会在实际合作中反复出现。双方能够调整表达、核对含义并保留提出异议的机会，才可能把差异转化为可协调的安排。一位成员说报告写得太随便，作者觉得自己受到人格评价。讨论改为第三段没有说明样本来源后，双方很快找到可修改的地方。作者解释资料来自内部访谈，评阅者建议补充范围说明。分歧并未消失，但反馈从笼统评价转向可核查的文本问题，也不再需要猜测对方是否故意冒犯。",
+      "questions": [
+        {
+          "prompt": "措辞改变带来了什么？",
+          "options": [
+            "把冲突转向可以修改的具体问题",
+            "证明报告没有任何问题",
+            "要求作者接受人格评价"
+          ],
+          "explanation": "第三段 thiếu nguồn là vấn đề có thể sửa."
+        },
+        {
+          "prompt": "作者解释来源后仍需什么？",
+          "options": [
+            "补充范围说明",
+            "删除全部访谈",
+            "拒绝任何反馈"
+          ],
+          "explanation": "Người bình đề nghị ghi giới hạn tư liệu."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "反馈应针对什么？",
+      "options": [
+        "具体段落及依据",
+        "作者性格",
+        "国籍特点"
+      ],
+      "explanation": "Hội thoại hướng vào đoạn văn."
+    },
+    "speaking": "Đóng vai đưa phản hồi cụ thể và mời giải thích.",
+    "writingPrompt": "Viết ba nhận xét biên tập có bằng chứng, đề nghị và câu hỏi."
+  },
+  {
+    "title": "Giải thích phong tục không rập khuôn",
+    "targets": [
+      "习俗",
+      "个体",
+      "多样",
+      "刻板",
+      "印象",
+      "背景",
+      "灵活",
+      "询问"
+    ],
+    "pattern": "即使…也…",
+    "explanation": "即使…也… giữ nhận định dù điều kiện thường được kỳ vọng khác.",
+    "dialogue": [
+      {
+        "zh": "他来自那里，应该喜欢这种菜吧？",
+        "py": "Tā láizì nàlǐ, yīnggāi xǐhuan zhè zhǒng cài ba?",
+        "vi": "Anh ấy từ đó nên thích món này nhỉ?"
+      },
+      {
+        "zh": "即使来自同一地区，也可能有不同偏好。",
+        "py": "Jíshǐ láizì tóng yì dìqū, yě kěnéng yǒu bùtóng piānhào.",
+        "vi": "Dù cùng vùng cũng có thể có sở thích khác."
+      },
+      {
+        "zh": "直接问饮食需要更稳妥。",
+        "py": "Zhíjiē wèn yǐnshí xūyào gèng wěntuǒ.",
+        "vi": "Hỏi nhu cầu ăn trực tiếp chắc hơn."
+      },
+      {
+        "zh": "还要说明菜单有哪些选择。",
+        "py": "Hái yào shuōmíng càidān yǒu nǎxiē xuǎnzé.",
+        "vi": "Cũng cần nói thực đơn có lựa chọn nào."
+      }
+    ],
+    "reading": {
+      "passage": "跨文化交流中的误解，常常来自双方对礼貌、时间或直接表达的不同期待，而不一定来自恶意。同一群体内部也存在个人差异，不能因为某人的一次做法就替整种文化下定义。遇到困惑时，具体询问对方希望怎样安排，比猜测民族性格更有帮助。说明自己的习惯，也应把它表达为可讨论的偏好，而不是唯一正确的规则。有效沟通既需要理解背景，又需要就眼前的任务形成明确约定；如果只谈文化差异而不确认下一步，误解仍会在实际合作中反复出现。双方能够调整表达、核对含义并保留提出异议的机会，才可能把差异转化为可协调的安排。接待团队根据客人的国籍安排一整桌菜，却没有询问个人需要。有人对某些食材不适应，也有人只是习惯清淡。改进后，报名表询问具体饮食需要，菜单注明主要食材并提供替代选择。团队仍介绍地方饮食的历史，但不再把介绍当成替客人作决定的依据。",
+      "questions": [
+        {
+          "prompt": "改进前的主要问题是什么？",
+          "options": [
+            "用群体印象代替个人询问",
+            "没有介绍地方历史",
+            "提供了过多替代菜品"
+          ],
+          "explanation": "Theo quốc tịch chọn món thay hỏi nhu cầu cá nhân."
+        },
+        {
+          "prompt": "历史介绍与菜单选择是什么关系？",
+          "options": [
+            "介绍背景不能代替个人决定",
+            "介绍后客人必须品尝",
+            "有替代选择就不能介绍文化"
+          ],
+          "explanation": "Có thể giới thiệu văn hóa song vẫn giữ quyền chọn."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "同一地区的人偏好是否必然相同？",
+      "options": [
+        "不必相同",
+        "必然相同",
+        "无法询问"
+      ],
+      "explanation": "Lượt hai chỉ khác biệt cá nhân."
+    },
+    "speaking": "Giới thiệu món ăn rồi hỏi nhu cầu cụ thể của khách.",
+    "writingPrompt": "Viết biểu mẫu đăng ký bữa ăn không dựa trên định kiến quốc tịch."
+  },
+  {
+    "title": "Xử lý bất đồng trong nhóm đa ngôn ngữ",
+    "targets": [
+      "轮流",
+      "发言",
+      "口音",
+      "术语",
+      "复述",
+      "平等",
+      "参与",
+      "记录"
+    ],
+    "pattern": "一方面…另一方面…",
+    "explanation": "一方面…另一方面… tổ chức hai mặt bổ sung của một đề xuất.",
+    "dialogue": [
+      {
+        "zh": "讨论总被说得快的人带走。",
+        "py": "Tǎolùn zǒng bèi shuō de kuài de rén dài zǒu.",
+        "vi": "Thảo luận luôn bị người nói nhanh chi phối."
+      },
+      {
+        "zh": "一方面要控制时长，另一方面要允许书面补充。",
+        "py": "Yì fāngmiàn yào kòngzhì shícháng, lìng yì fāngmiàn yào yǔnxǔ shūmiàn bǔchōng.",
+        "vi": "Một mặt kiểm soát thời lượng, mặt khác cho bổ sung bằng văn bản."
+      },
+      {
+        "zh": "关键术语也应先确认。",
+        "py": "Guānjiàn shùyǔ yě yīng xiān quèrèn.",
+        "vi": "Cũng cần thống nhất thuật ngữ chính trước."
+      },
+      {
+        "zh": "记录最后发给大家核对。",
+        "py": "Jìlù zuìhòu fā gěi dàjiā héduì.",
+        "vi": "Cuối cùng gửi biên bản mọi người kiểm tra."
+      }
+    ],
+    "reading": {
+      "passage": "跨文化交流中的误解，常常来自双方对礼貌、时间或直接表达的不同期待，而不一定来自恶意。同一群体内部也存在个人差异，不能因为某人的一次做法就替整种文化下定义。遇到困惑时，具体询问对方希望怎样安排，比猜测民族性格更有帮助。说明自己的习惯，也应把它表达为可讨论的偏好，而不是唯一正确的规则。有效沟通既需要理解背景，又需要就眼前的任务形成明确约定；如果只谈文化差异而不确认下一步，误解仍会在实际合作中反复出现。双方能够调整表达、核对含义并保留提出异议的机会，才可能把差异转化为可协调的安排。多语团队会议中，表达熟练者常占据较长时间，其他人会后才提出重要异议。主持人安排轮流发言，并允许会后一天内书面补充；关键决定在补充期结束后确认。这样并非降低口头表达的价值，而是避免把语言速度直接当成意见质量，使尚在组织语言的人也有实际参与的机会。",
+      "questions": [
+        {
+          "prompt": "为什么延后确认关键决定？",
+          "options": [
+            "给书面补充留下真实影响空间",
+            "让所有口头意见失效",
+            "因为主持人没有听懂任何话"
+          ],
+          "explanation": "Nếu chốt ngay thì bổ sung không còn tác dụng."
+        },
+        {
+          "prompt": "文章区分了什么？",
+          "options": [
+            "语言速度与意见质量",
+            "会议次数与地点",
+            "书面记录与秘密信息"
+          ],
+          "explanation": "Đoạn cuối cảnh báo đồng nhất nói nhanh với chất lượng ý kiến."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "除了控制时长，还建议什么？",
+      "options": [
+        "允许书面补充",
+        "取消全部发言",
+        "只让熟练者总结"
+      ],
+      "explanation": "Lượt hai nêu bổ sung văn bản."
+    },
+    "speaking": "Chủ trì thảo luận có lượt nói và kỳ bổ sung.",
+    "writingPrompt": "Viết quy trình xác nhận quyết định đảm bảo ý kiến chậm vẫn được xét."
+  },
+  {
+    "title": "Thí điểm trước khi mở rộng",
+    "targets": [
+      "试行",
+      "推广",
+      "机制",
+      "成本",
+      "约束",
+      "反馈",
+      "覆盖",
+      "复查"
+    ],
+    "pattern": "在…基础上",
+    "explanation": "在…基础上 chỉ cơ sở để làm bước tiếp, không tự đảm bảo kết quả.",
+    "dialogue": [
+      {
+        "zh": "试点有效就马上全面推广吗？",
+        "py": "Shìdiǎn yǒuxiào jiù mǎshàng quánmiàn tuīguǎng ma?",
+        "vi": "Thí điểm hiệu quả thì mở rộng ngay sao?"
+      },
+      {
+        "zh": "在核实成本的基础上，再讨论推广范围。",
+        "py": "Zài héshí chéngběn de jīchǔ shàng, zài tǎolùn tuīguǎng fànwéi.",
+        "vi": "Trên cơ sở xác minh chi phí, mới bàn phạm vi mở rộng."
+      },
+      {
+        "zh": "其他街区的条件可能不同。",
+        "py": "Qítā jiēqū de tiáojiàn kěnéng bùtóng.",
+        "vi": "Điều kiện khu khác có thể khác."
+      },
+      {
+        "zh": "先列出成功所依赖的条件。",
+        "py": "Xiān liè chū chénggōng suǒ yīlài de tiáojiàn.",
+        "vi": "Trước liệt kê điều kiện mà thành công dựa vào."
+      }
+    ],
+    "reading": {
+      "passage": "公共方案通常同时影响资源分配、日常便利和不同群体的机会。评价方案不能只问目标是否值得赞同，还要问实际机制怎样运行、由谁承担成本、是否存在被忽略的例外，以及出现偏差后如何调整。一次试行的积极结果可以提供线索，却不能自动证明全面推广后仍有同样效果。公开说明数据范围、保留意见渠道并设置复查时间，有助于把赞成或反对转化为具体问题。公众参与也不只是表达态度，还包括理解约束、提出可比较的替代方案和检查反馈是否真正进入决策。下列情境均为语言学习而虚构，不代表现实中的政策或法律要求。某虚构城区试行夜间图书服务，参与者满意度较高。报告同时指出，试点靠近交通枢纽并有稳定志愿者，偏远地区未必具备相同条件。团队建议分阶段推广，先核算交通与人员成本，再比较不同地点的需求，避免把一个便利地点的经验直接复制到所有地区。",
+      "questions": [
+        {
+          "prompt": "报告为什么强调地点条件？",
+          "options": [
+            "成功可能依赖试点特有条件",
+            "交通枢纽从来没有需求",
+            "满意度已经无效"
+          ],
+          "explanation": "Điểm thí điểm có giao thông và tình nguyện viên thuận lợi."
+        },
+        {
+          "prompt": "分阶段推广的理由是什么？",
+          "options": [
+            "先检验不同地点的可行性",
+            "永远不扩大服务",
+            "只服务原有志愿者"
+          ],
+          "explanation": "Cần xét chi phí và nhu cầu từng nơi."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "讨论推广前应核实什么？",
+      "options": [
+        "成本和成功条件",
+        "宣传口号",
+        "所有居民姓名"
+      ],
+      "explanation": "Hội thoại nhắc chi phí và điều kiện."
+    },
+    "speaking": "Trình bày đánh giá thí điểm với kết quả và giới hạn.",
+    "writingPrompt": "Viết đề xuất mở rộng theo giai đoạn có điều kiện đánh giá."
+  },
+  {
+    "title": "Người chưa có tiếng nói trong khảo sát",
+    "targets": [
+      "代表",
+      "样本",
+      "遗漏",
+      "参与",
+      "意见",
+      "问卷",
+      "便利",
+      "盲点"
+    ],
+    "pattern": "并不意味着…",
+    "explanation": "并不意味着… tách một quan sát khỏi hệ quả bị suy diễn.",
+    "dialogue": [
+      {
+        "zh": "网上问卷几乎没有反对意见。",
+        "py": "Wǎngshàng wènjuàn jīhū méiyǒu fǎnduì yìjiàn.",
+        "vi": "Phiếu mạng hầu như không có ý kiến phản đối."
+      },
+      {
+        "zh": "没有收到反对，并不意味着人人赞成。",
+        "py": "Méiyǒu shōu dào fǎnduì, bìng bù yìwèizhe rénrén zànchéng.",
+        "vi": "Không nhận phản đối không nghĩa ai cũng đồng ý."
+      },
+      {
+        "zh": "没上网的人可能根本没看见。",
+        "py": "Méi shàngwǎng de rén kěnéng gēnběn méi kànjiàn.",
+        "vi": "Người không lên mạng có thể chưa thấy."
+      },
+      {
+        "zh": "我们再提供现场反馈渠道。",
+        "py": "Wǒmen zài tígōng xiànchǎng fǎnkuì qúdào.",
+        "vi": "Ta thêm kênh phản hồi tại chỗ."
+      }
+    ],
+    "reading": {
+      "passage": "公共方案通常同时影响资源分配、日常便利和不同群体的机会。评价方案不能只问目标是否值得赞同，还要问实际机制怎样运行、由谁承担成本、是否存在被忽略的例外，以及出现偏差后如何调整。一次试行的积极结果可以提供线索，却不能自动证明全面推广后仍有同样效果。公开说明数据范围、保留意见渠道并设置复查时间，有助于把赞成或反对转化为具体问题。公众参与也不只是表达态度，还包括理解约束、提出可比较的替代方案和检查反馈是否真正进入决策。下列情境均为语言学习而虚构，不代表现实中的政策或法律要求。管理方只在预约平台发布服务调整问卷，收到的回复多支持网上办理。一名居民提醒，这个平台本来就由熟悉网络的人使用。团队于是增加电话和现场询问，并单独报告不同渠道的参与人数。新增意见没有立即推翻原方案，却揭示了早期调查未覆盖的使用障碍。",
+      "questions": [
+        {
+          "prompt": "原问卷的主要盲点是什么？",
+          "options": [
+            "较难听到不使用平台者的意见",
+            "所有回复都不真实",
+            "问题数量过少必然无效"
+          ],
+          "explanation": "Người không dùng nền tảng khó có mặt trong mẫu."
+        },
+        {
+          "prompt": "分渠道报告人数有何帮助？",
+          "options": [
+            "让读者判断意见覆盖范围",
+            "保证所有群体意见完全一致",
+            "取消对原回复的分析"
+          ],
+          "explanation": "Công bố từng kênh giúp thấy phạm vi tiếp cận."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "没有反对意见能说明人人赞成吗？",
+      "options": [
+        "不能这样推断",
+        "可以直接说明",
+        "一定说明有人作弊"
+      ],
+      "explanation": "Lượt hai phủ định suy diễn."
+    },
+    "speaking": "Giải thích thiên lệch kênh khảo sát bằng ví dụ.",
+    "writingPrompt": "Thiết kế ba kênh lấy ý kiến và cách báo cáo người chưa được tiếp cận."
+  },
+  {
+    "title": "So sánh phương án theo tiêu chí",
+    "targets": [
+      "替代",
+      "权衡",
+      "指标",
+      "优先",
+      "配套",
+      "透明",
+      "评估",
+      "取舍"
+    ],
+    "pattern": "相较于…",
+    "explanation": "相较于… đặt đối tượng so sánh cụ thể; tiêu chí phải thống nhất.",
+    "dialogue": [
+      {
+        "zh": "只比较建设费用够吗？",
+        "py": "Zhǐ bǐjiào jiànshè fèiyòng gòu ma?",
+        "vi": "Chỉ so chi phí xây dựng đủ không?"
+      },
+      {
+        "zh": "相较于初期投入，维护成本同样值得关注。",
+        "py": "Xiāngjiào yú chūqī tóurù, wéihù chéngběn tóngyàng zhíde guānzhù.",
+        "vi": "So với đầu tư đầu, chi phí bảo trì cũng đáng chú ý."
+      },
+      {
+        "zh": "还要看哪些人实际受益。",
+        "py": "Hái yào kàn nǎxiē rén shíjì shòuyì.",
+        "vi": "Cũng cần xem nhóm nào thực được lợi."
+      },
+      {
+        "zh": "我们把评价标准放在同一张表里。",
+        "py": "Wǒmen bǎ píngjià biāozhǔn fàng zài tóng yì zhāng biǎo lǐ.",
+        "vi": "Hãy đặt tiêu chí đánh giá chung một bảng."
+      }
+    ],
+    "reading": {
+      "passage": "公共方案通常同时影响资源分配、日常便利和不同群体的机会。评价方案不能只问目标是否值得赞同，还要问实际机制怎样运行、由谁承担成本、是否存在被忽略的例外，以及出现偏差后如何调整。一次试行的积极结果可以提供线索，却不能自动证明全面推广后仍有同样效果。公开说明数据范围、保留意见渠道并设置复查时间，有助于把赞成或反对转化为具体问题。公众参与也不只是表达态度，还包括理解约束、提出可比较的替代方案和检查反馈是否真正进入决策。下列情境均为语言学习而虚构，不代表现实中的政策或法律要求。虚构社区比较修建大型活动馆与改造多个小场地。前者初期成本较高，却便于集中管理；后者离居民更近，但日常维护分散。讨论先列出服务人数、步行距离、维护资源和特殊需求，再说明各指标如何取舍。表格没有替大家自动决定，却让不同偏好可以围绕相同事实表达。",
+      "questions": [
+        {
+          "prompt": "统一表格的作用是什么？",
+          "options": [
+            "使不同方案在相同标准下比较",
+            "自动消除所有价值分歧",
+            "只显示最便宜的方案"
+          ],
+          "explanation": "Thống nhất tiêu chí cho phép so trên cùng dữ kiện."
+        },
+        {
+          "prompt": "两种方案的差异说明什么？",
+          "options": [
+            "便利与管理成本可能需要权衡",
+            "便宜的方案总是最好",
+            "集中管理没有任何好处"
+          ],
+          "explanation": "Nhà lớn quản tập trung, điểm nhỏ gần dân nhưng bảo trì phân tán."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "除初期投入外还应看什么？",
+      "options": [
+        "维护成本与实际受益者",
+        "宣传页颜色",
+        "方案名称长度"
+      ],
+      "explanation": "Hội thoại nêu hai yếu tố này."
+    },
+    "speaking": "So sánh hai phương án có cùng bộ tiêu chí.",
+    "writingPrompt": "Viết bản đề xuất nêu rõ tiêu chí ưu tiên và phần phải đánh đổi."
+  },
+  {
+    "title": "Phản hồi đã được xử lý ra sao",
+    "targets": [
+      "回应",
+      "采纳",
+      "驳回",
+      "理由",
+      "跟踪",
+      "承诺",
+      "落实",
+      "公开"
+    ],
+    "pattern": "不仅…还…",
+    "explanation": "不仅…还… nâng yêu cầu từ hành động thứ nhất sang trách nhiệm bổ sung.",
+    "dialogue": [
+      {
+        "zh": "收到了意见就算完成参与了吗？",
+        "py": "Shōu dào le yìjiàn jiù suàn wánchéng cānyù le ma?",
+        "vi": "Nhận ý kiến là hoàn thành tham gia sao?"
+      },
+      {
+        "zh": "不仅要收集意见，还要说明处理结果。",
+        "py": "Bùjǐn yào shōují yìjiàn, hái yào shuōmíng chǔlǐ jiéguǒ.",
+        "vi": "Không chỉ thu ý kiến mà còn phải nói kết quả xử lý."
+      },
+      {
+        "zh": "没采纳的建议也需要理由。",
+        "py": "Méi cǎinà de jiànyì yě xūyào lǐyóu.",
+        "vi": "Ý kiến không được nhận cũng cần lý do."
+      },
+      {
+        "zh": "再公布可以检查的后续时间。",
+        "py": "Zài gōngbù kěyǐ jiǎnchá de hòuxù shíjiān.",
+        "vi": "Rồi công bố mốc kiểm tra bước tiếp."
+      }
+    ],
+    "reading": {
+      "passage": "公共方案通常同时影响资源分配、日常便利和不同群体的机会。评价方案不能只问目标是否值得赞同，还要问实际机制怎样运行、由谁承担成本、是否存在被忽略的例外，以及出现偏差后如何调整。一次试行的积极结果可以提供线索，却不能自动证明全面推广后仍有同样效果。公开说明数据范围、保留意见渠道并设置复查时间，有助于把赞成或反对转化为具体问题。公众参与也不只是表达态度，还包括理解约束、提出可比较的替代方案和检查反馈是否真正进入决策。下列情境均为语言学习而虚构，不代表现实中的政策或法律要求。一份活动空间改造意见表收到了许多建议，公布时却只写感谢参与。居民不知道哪条被采纳、哪条因条件限制暂缓。下一轮团队把建议归类，逐项写明回应、责任人和复查日期。参与者仍可能不同意结果，但至少能够依据明确理由提出进一步问题，而不必重复提交同一份意见。",
+      "questions": [
+        {
+          "prompt": "只写感谢参与有什么不足？",
+          "options": [
+            "无法判断意见如何进入决定",
+            "已经透露过多私人资料",
+            "使所有建议自动生效"
+          ],
+          "explanation": "Không rõ ý kiến được nhận hay hoãn vì sao."
+        },
+        {
+          "prompt": "逐项回应怎样改善后续讨论？",
+          "options": [
+            "使追问有明确对象与理由",
+            "保证所有人满意",
+            "取消责任人的任务"
+          ],
+          "explanation": "Có lý do, người phụ trách, ngày xem lại để theo dõi."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "收集意见之后还要做什么？",
+      "options": [
+        "说明处理结果",
+        "立即删除原表",
+        "只增加感谢语"
+      ],
+      "explanation": "Lượt hai nêu kết quả xử lý."
+    },
+    "speaking": "Đóng vai báo cáo phản hồi với lý do chấp nhận hoặc hoãn.",
+    "writingPrompt": "Viết bảng phản hồi bằng đoạn văn: vấn đề, xử lý, lý do, mốc kiểm tra."
+  },
+  {
+    "title": "Tác động ngoài dự kiến",
+    "targets": [
+      "后果",
+      "预料",
+      "转移",
+      "激励",
+      "副作用",
+      "跟踪",
+      "修订",
+      "均衡"
+    ],
+    "pattern": "原本…却…",
+    "explanation": "原本…却… đối chiếu ý định ban đầu và kết quả khác kỳ vọng.",
+    "dialogue": [
+      {
+        "zh": "为什么新安排又带来排队？",
+        "py": "Wèishénme xīn ānpái yòu dài lái páiduì?",
+        "vi": "Sắp xếp mới sao lại gây xếp hàng?"
+      },
+      {
+        "zh": "原本想分散人流，却把需求集中到了同一天。",
+        "py": "Yuánběn xiǎng fēnsàn rénliú, què bǎ xūqiú jízhōng dào le tóng yì tiān.",
+        "vi": "Ban đầu muốn phân tán người nhưng lại dồn nhu cầu cùng ngày."
+      },
+      {
+        "zh": "看来要检查预约规则。",
+        "py": "Kànlái yào jiǎnchá yùyuē guīzé.",
+        "vi": "Có lẽ phải kiểm tra quy tắc hẹn."
+      },
+      {
+        "zh": "调整后也要继续观察。",
+        "py": "Tiáozhěng hòu yě yào jìxù guānchá.",
+        "vi": "Điều chỉnh xong vẫn cần quan sát tiếp."
+      }
+    ],
+    "reading": {
+      "passage": "公共方案通常同时影响资源分配、日常便利和不同群体的机会。评价方案不能只问目标是否值得赞同，还要问实际机制怎样运行、由谁承担成本、是否存在被忽略的例外，以及出现偏差后如何调整。一次试行的积极结果可以提供线索，却不能自动证明全面推广后仍有同样效果。公开说明数据范围、保留意见渠道并设置复查时间，有助于把赞成或反对转化为具体问题。公众参与也不只是表达态度，还包括理解约束、提出可比较的替代方案和检查反馈是否真正进入决策。下列情境均为语言学习而虚构，不代表现实中的政策或法律要求。虚构服务站为减少现场排队，把所有名额固定在周一早上开放。结果居民同时刷新页面，原来的柜台拥挤变成网络预约竞争。团队后来分批释放名额，并保留人工协助。这个例子说明，评价不能只看问题是否离开了原来的地点，还要检查负担是否换了一种形式转移给使用者。",
+      "questions": [
+        {
+          "prompt": "原安排的问题是什么？",
+          "options": [
+            "把排队压力转移到网上竞争",
+            "完全没有人需要服务",
+            "人工协助占用了全部名额"
+          ],
+          "explanation": "Mở cùng lúc làm người dùng tranh suất trực tuyến."
+        },
+        {
+          "prompt": "作者建议怎样评价改善？",
+          "options": [
+            "检查负担是否只是改变形式",
+            "只观察柜台人数",
+            "只统计平台点击量"
+          ],
+          "explanation": "Đoạn cuối kiểm tra chuyển gánh nặng thay vì giải quyết."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "最初想达到什么目的？",
+      "options": [
+        "分散人流",
+        "增加同时刷新",
+        "取消全部预约"
+      ],
+      "explanation": "Lượt hai nêu ý định phân tán."
+    },
+    "speaking": "Trình bày một tác động ngoài dự kiến và cách theo dõi.",
+    "writingPrompt": "Viết báo cáo trước–sau có cả lợi ích và gánh nặng chuyển dịch."
+  },
+  {
+    "title": "Đàm phán nhu cầu phía sau giá",
+    "targets": [
+      "协商",
+      "底线",
+      "让步",
+      "交付",
+      "验收",
+      "需求",
+      "报价",
+      "条件"
+    ],
+    "pattern": "只要…就…",
+    "explanation": "只要…就… nêu điều kiện đủ trong đề nghị cụ thể, không bảo đảm mọi kết quả.",
+    "dialogue": [
+      {
+        "zh": "对方要求降价，我们只能拒绝吗？",
+        "py": "Duìfāng yāoqiú jiàngjià, wǒmen zhǐ néng jùjué ma?",
+        "vi": "Bên kia đòi giảm giá, ta chỉ có thể từ chối sao?"
+      },
+      {
+        "zh": "只要交付时间可以延后，就能讨论新的报价。",
+        "py": "Zhǐyào jiāofù shíjiān kěyǐ yánhòu, jiù néng tǎolùn xīn de bàojià.",
+        "vi": "Chỉ cần có thể lùi giao hàng thì bàn giá mới được."
+      },
+      {
+        "zh": "先确认他们最看重什么。",
+        "py": "Xiān quèrèn tāmen zuì kànzhòng shénme.",
+        "vi": "Trước xác nhận họ coi trọng nhất điều gì."
+      },
+      {
+        "zh": "把条件一起写进记录。",
+        "py": "Bǎ tiáojiàn yìqǐ xiě jìn jìlù.",
+        "vi": "Ghi điều kiện cùng vào biên bản."
+      }
+    ],
+    "reading": {
+      "passage": "商务协商需要把立场背后的需求说清楚。价格、交付期限、质量标准和风险分担彼此关联，某一项让步往往以另一项条件为前提。谈判若只围绕谁输谁赢，就容易忽略双方实际能够合作的空间。形成初步共识后，还应逐项核对含义、责任与验收方式，避免相同词语掩盖不同理解。对尚未确认的条件，可以明确标为待核实，而不必为了显得有把握而作出无法履行的承诺。稳定合作并不依靠永远没有分歧，而在于出现偏差时双方知道如何沟通、依据什么记录查明情况，以及通过什么步骤修订安排。以下均为虚构业务语言情境。买方要求降低印刷费用，供应方起初认为对方只想压价。询问后发现，买方主要担心首批数量过大导致库存积压。双方改为分两批印制，单价变化不大，但首次投入减少。这个结果来自重新理解需求，而不是在原有价格上反复争论。",
+      "questions": [
+        {
+          "prompt": "询问需求后发现的核心顾虑是什么？",
+          "options": [
+            "首批库存与投入压力",
+            "印刷颜色不够鲜艳",
+            "供应方完全没有产能"
+          ],
+          "explanation": "Bên mua sợ lượng ban đầu lớn làm tồn kho."
+        },
+        {
+          "prompt": "分批方案为何有合作空间？",
+          "options": [
+            "改变首次投入而非只争单价",
+            "让单价必然降到最低",
+            "把全部风险交给第三方"
+          ],
+          "explanation": "Hai đợt giảm đầu tư đầu, giá đơn vị ít đổi."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "什么条件下可以谈新报价？",
+      "options": [
+        "交付时间能够延后",
+        "立刻增加首批数量",
+        "取消所有记录"
+      ],
+      "explanation": "Hội thoại gắn giá mới với lùi thời hạn."
+    },
+    "speaking": "Đàm phán ba yếu tố giá, số lượng và thời gian.",
+    "writingPrompt": "Viết biên bản nhu cầu thật và đề nghị có điều kiện."
+  },
+  {
+    "title": "Định nghĩa chất lượng để nghiệm thu",
+    "targets": [
+      "质量",
+      "标准",
+      "验收",
+      "偏差",
+      "样品",
+      "一致",
+      "缺陷",
+      "核对"
+    ],
+    "pattern": "所谓…是指…",
+    "explanation": "所谓…是指… định nghĩa thuật ngữ trong phạm vi thỏa thuận.",
+    "dialogue": [
+      {
+        "zh": "优质产品这个说法够清楚吗？",
+        "py": "Yōuzhì chǎnpǐn zhège shuōfǎ gòu qīngchu ma?",
+        "vi": "Nói sản phẩm chất lượng cao đã rõ chưa?"
+      },
+      {
+        "zh": "所谓合格，是指符合双方确认的样品标准。",
+        "py": "Suǒwèi hégé, shì zhǐ fúhé shuāngfāng quèrèn de yàngpǐn biāozhǔn.",
+        "vi": "Đạt yêu cầu nghĩa là phù hợp chuẩn mẫu hai bên xác nhận."
+      },
+      {
+        "zh": "哪些项目需要逐项检查？",
+        "py": "Nǎxiē xiàngmù xūyào zhúxiàng jiǎnchá?",
+        "vi": "Những mục nào cần kiểm từng mục?"
+      },
+      {
+        "zh": "尺寸和颜色都应记录允许偏差。",
+        "py": "Chǐcùn hé yánsè dōu yīng jìlù yǔnxǔ piānchā.",
+        "vi": "Kích thước và màu đều cần ghi sai lệch cho phép."
+      }
+    ],
+    "reading": {
+      "passage": "商务协商需要把立场背后的需求说清楚。价格、交付期限、质量标准和风险分担彼此关联，某一项让步往往以另一项条件为前提。谈判若只围绕谁输谁赢，就容易忽略双方实际能够合作的空间。形成初步共识后，还应逐项核对含义、责任与验收方式，避免相同词语掩盖不同理解。对尚未确认的条件，可以明确标为待核实，而不必为了显得有把握而作出无法履行的承诺。稳定合作并不依靠永远没有分歧，而在于出现偏差时双方知道如何沟通、依据什么记录查明情况，以及通过什么步骤修订安排。以下均为虚构业务语言情境。设计团队和厂家都承诺保证质量，但成品到货后对颜色深浅产生争议。双方发现邮件只写接近效果图，没有确认实体样品。下一批合作先保存共同确认的样品，记录尺寸与颜色的检查方式，再说明偏差如何处理。抽象赞许因此转化为双方能够执行和核对的步骤。",
+      "questions": [
+        {
+          "prompt": "争议为何容易发生？",
+          "options": [
+            "未把抽象质量要求转成共同标准",
+            "双方从未讨论价格",
+            "所有效果图都不能使用"
+          ],
+          "explanation": "Chỉ nói gần ảnh thiết kế, không có mẫu chung."
+        },
+        {
+          "prompt": "实体样品与检查方式有什么作用？",
+          "options": [
+            "让验收依据可以共同核对",
+            "保证永远没有任何缺陷",
+            "取代全部沟通记录"
+          ],
+          "explanation": "Mẫu và quy trình tạo cơ sở kiểm chung."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "合格在对话中指什么？",
+      "options": [
+        "符合共同确认的样品标准",
+        "价格最高",
+        "厂家口头称赞"
+      ],
+      "explanation": "Lượt hai định nghĩa rõ."
+    },
+    "speaking": "Giải thích tiêu chí nghiệm thu sao cho hai bên hiểu giống nhau.",
+    "writingPrompt": "Viết định nghĩa một tiêu chuẩn gồm đối tượng, cách đo, mức lệch và xử lý."
+  },
+  {
+    "title": "Cam kết khi chưa biết đủ",
+    "targets": [
+      "承诺",
+      "核实",
+      "产能",
+      "排期",
+      "不确定",
+      "缓冲",
+      "履行",
+      "坦诚"
+    ],
+    "pattern": "在…之前",
+    "explanation": "在…之前 đặt thứ tự xác minh trước cam kết.",
+    "dialogue": [
+      {
+        "zh": "客户希望今天就得到保证。",
+        "py": "Kèhù xīwàng jīntiān jiù dédào bǎozhèng.",
+        "vi": "Khách muốn có đảm bảo ngay hôm nay."
+      },
+      {
+        "zh": "在核实产能之前，不能承诺最终日期。",
+        "py": "Zài héshí chǎnnéng zhīqián, bù néng chéngnuò zuìzhōng rìqī.",
+        "vi": "Trước khi xác minh năng lực chưa thể cam kết ngày cuối."
+      },
+      {
+        "zh": "我们可以先给出确认的时间点。",
+        "py": "Wǒmen kěyǐ xiān gěi chū quèrèn de shíjiān diǎn.",
+        "vi": "Ta có thể đưa thời điểm xác nhận trước."
+      },
+      {
+        "zh": "这比随口答应更有帮助。",
+        "py": "Zhè bǐ suíkǒu dāying gèng yǒu bāngzhù.",
+        "vi": "Điều đó hữu ích hơn hứa miệng tùy tiện."
+      }
+    ],
+    "reading": {
+      "passage": "商务协商需要把立场背后的需求说清楚。价格、交付期限、质量标准和风险分担彼此关联，某一项让步往往以另一项条件为前提。谈判若只围绕谁输谁赢，就容易忽略双方实际能够合作的空间。形成初步共识后，还应逐项核对含义、责任与验收方式，避免相同词语掩盖不同理解。对尚未确认的条件，可以明确标为待核实，而不必为了显得有把握而作出无法履行的承诺。稳定合作并不依靠永远没有分歧，而在于出现偏差时双方知道如何沟通、依据什么记录查明情况，以及通过什么步骤修订安排。以下均为虚构业务语言情境。销售人员为争取订单，差点答应下周全部交付。生产负责人说明，关键材料尚未到货，现有排期也没有核实。团队转而承诺当天确认库存、次日上午回复可行日期，并把提前交付的部分单独列出。没有给出虚假的确定性，并不意味着停止服务，而是把不确定事项转成可跟踪的确认步骤。",
+      "questions": [
+        {
+          "prompt": "团队真正承诺了什么？",
+          "options": [
+            "核实并回复的时间步骤",
+            "下周必定全部交付",
+            "材料一定当天到货"
+          ],
+          "explanation": "Họ hẹn kiểm tồn và trả lời lịch khả thi."
+        },
+        {
+          "prompt": "作者如何理解诚实说明不确定性？",
+          "options": [
+            "可以通过明确下一步继续服务",
+            "等于拒绝一切合作",
+            "比任何确认都没有价值"
+          ],
+          "explanation": "Đoạn cuối chuyển thiếu chắc chắn thành bước theo dõi."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "最终日期之前需核实什么？",
+      "options": [
+        "产能",
+        "客户的个人生活",
+        "广告标题"
+      ],
+      "explanation": "Lượt hai nói xác minh năng lực sản xuất."
+    },
+    "speaking": "Luyện trả lời yêu cầu gấp bằng phần biết, phần chưa biết, mốc xác nhận.",
+    "writingPrompt": "Viết email trạng thái không hứa quá khả năng thực hiện."
+  },
+  {
+    "title": "Xử lý sai lệch bằng hồ sơ",
+    "targets": [
+      "偏差",
+      "追溯",
+      "记录",
+      "责任",
+      "补救",
+      "协调",
+      "证据",
+      "复盘"
+    ],
+    "pattern": "既然…就…",
+    "explanation": "既然…就… suy từ tình huống đã chấp nhận sang hành động cần làm.",
+    "dialogue": [
+      {
+        "zh": "双方都说不是自己的问题。",
+        "py": "Shuāngfāng dōu shuō bú shì zìjǐ de wèntí.",
+        "vi": "Hai bên đều nói không phải lỗi mình."
+      },
+      {
+        "zh": "既然存在分歧，就先核对共同记录。",
+        "py": "Jìrán cúnzài fēnqí, jiù xiān héduì gòngtóng jìlù.",
+        "vi": "Đã có bất đồng thì trước kiểm hồ sơ chung."
+      },
+      {
+        "zh": "先解决客户眼前的困难。",
+        "py": "Xiān jiějué kèhù yǎnqián de kùnnan.",
+        "vi": "Trước giải quyết khó khăn trước mắt của khách."
+      },
+      {
+        "zh": "责任分析和补救可以分开推进。",
+        "py": "Zérèn fēnxī hé bǔjiù kěyǐ fēnkāi tuījìn.",
+        "vi": "Phân tích trách nhiệm và khắc phục có thể tiến hành riêng."
+      }
+    ],
+    "reading": {
+      "passage": "商务协商需要把立场背后的需求说清楚。价格、交付期限、质量标准和风险分担彼此关联，某一项让步往往以另一项条件为前提。谈判若只围绕谁输谁赢，就容易忽略双方实际能够合作的空间。形成初步共识后，还应逐项核对含义、责任与验收方式，避免相同词语掩盖不同理解。对尚未确认的条件，可以明确标为待核实，而不必为了显得有把握而作出无法履行的承诺。稳定合作并不依靠永远没有分歧，而在于出现偏差时双方知道如何沟通、依据什么记录查明情况，以及通过什么步骤修订安排。以下均为虚构业务语言情境。到货数量与订单不符，买卖双方最初争论谁更粗心。物流记录显示中途分了两批，但收货通知只说明第一批。双方先补发完整追踪信息，让客户知道余货位置，再复查通知为何缺失。把补救与责任核查并行推进，使问题不必等到所有争议结束后才得到实际处理。",
+      "questions": [
+        {
+          "prompt": "记录核对发现了什么？",
+          "options": [
+            "货物分批而通知不完整",
+            "订单从未存在",
+            "客户故意隐藏余货"
+          ],
+          "explanation": "Vận chuyển hai đợt nhưng báo chỉ đợt đầu."
+        },
+        {
+          "prompt": "并行处理的好处是什么？",
+          "options": [
+            "补救不必等待责任争论结束",
+            "可以永远不分析原因",
+            "自动免除全部责任"
+          ],
+          "explanation": "Khắc phục khó khăn trước trong lúc tiếp tục xác minh."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "分歧出现先核对什么？",
+      "options": [
+        "共同记录",
+        "双方性格",
+        "过去的广告"
+      ],
+      "explanation": "Hội thoại nêu hồ sơ chung."
+    },
+    "speaking": "Đóng vai điều phối sự cố, tách nhu cầu tức thời và điều tra nguyên nhân.",
+    "writingPrompt": "Viết thông báo sự cố có dữ kiện đã xác minh và hành động khắc phục."
+  },
+  {
+    "title": "Duy trì quan hệ sau bất đồng",
+    "targets": [
+      "互信",
+      "长期",
+      "让步",
+      "对等",
+      "边界",
+      "修订",
+      "复盘",
+      "合作"
+    ],
+    "pattern": "并不是…就…",
+    "explanation": "并不是…就… phủ định suy luận tự động giữa điều kiện và kết quả.",
+    "dialogue": [
+      {
+        "zh": "合作多年就不用核对了吗？",
+        "py": "Hézuò duō nián jiù bú yòng héduì le ma?",
+        "vi": "Hợp tác nhiều năm thì khỏi kiểm nữa sao?"
+      },
+      {
+        "zh": "并不是关系熟悉就可以省略确认。",
+        "py": "Bìng bú shì guānxi shúxī jiù kěyǐ shěnglüè quèrèn.",
+        "vi": "Không phải quan hệ quen là bỏ xác nhận được."
+      },
+      {
+        "zh": "清楚的边界反而保护互信。",
+        "py": "Qīngchu de biānjiè fǎn'ér bǎohù hùxìn.",
+        "vi": "Ranh giới rõ lại bảo vệ tin cậy."
+      },
+      {
+        "zh": "每次变更都留下共同认可的记录。",
+        "py": "Měi cì biàngēng dōu liú xià gòngtóng rènkě de jìlù.",
+        "vi": "Mỗi thay đổi đều lưu hồ sơ cùng chấp nhận."
+      }
+    ],
+    "reading": {
+      "passage": "商务协商需要把立场背后的需求说清楚。价格、交付期限、质量标准和风险分担彼此关联，某一项让步往往以另一项条件为前提。谈判若只围绕谁输谁赢，就容易忽略双方实际能够合作的空间。形成初步共识后，还应逐项核对含义、责任与验收方式，避免相同词语掩盖不同理解。对尚未确认的条件，可以明确标为待核实，而不必为了显得有把握而作出无法履行的承诺。稳定合作并不依靠永远没有分歧，而在于出现偏差时双方知道如何沟通、依据什么记录查明情况，以及通过什么步骤修订安排。以下均为虚构业务语言情境。两家长期合作的团队习惯电话临时改规格，直到一次交付产生争议才发现双方记忆不同。复盘后，他们没有把核对程序视为不信任，而是约定变更后发送简短确认，未回复的事项继续标为待定。关系仍依赖善意，但善意不再承担代替准确记录的任务。",
+      "questions": [
+        {
+          "prompt": "确认程序为何能保护关系？",
+          "options": [
+            "减少记忆差异造成的误解",
+            "证明双方完全不信任",
+            "取消一切电话沟通"
+          ],
+          "explanation": "Hồ sơ ngắn giảm khác biệt ký ức."
+        },
+        {
+          "prompt": "未回复事项如何处理？",
+          "options": [
+            "继续标为待定",
+            "自动视为接受",
+            "立即取消全部合作"
+          ],
+          "explanation": "Đoạn tình huống nêu未回复 vẫn待定。"
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "熟悉关系是否允许省略确认？",
+      "options": [
+        "不能自动省略",
+        "总是可以",
+        "只能口头确认"
+      ],
+      "explanation": "Lượt hai phủ định bỏ xác nhận vì quen."
+    },
+    "speaking": "Giải thích quy trình xác nhận theo giọng hợp tác, tránh quy kết.",
+    "writingPrompt": "Viết quy tắc thay đổi thỏa thuận ngắn gọn và dễ thực hiện."
+  },
+  {
+    "title": "Đọc điều kiện áp dụng",
+    "targets": [
+      "条款",
+      "适用",
+      "前提",
+      "例外",
+      "责任",
+      "程序",
+      "摘要",
+      "正式"
+    ],
+    "pattern": "凡符合…者…",
+    "explanation": "凡符合…者… là văn viết chỉ nhóm đáp ứng điều kiện, không bao gồm mọi người.",
+    "dialogue": [
+      {
+        "zh": "通知是不是允许所有人申请？",
+        "py": "Tōngzhī shì bu shì yǔnxǔ suǒyǒu rén shēnqǐng?",
+        "vi": "Thông báo cho tất cả nộp sao?"
+      },
+      {
+        "zh": "凡符合所列条件者，均可提交材料。",
+        "py": "Fán fúhé suǒ liè tiáojiàn zhě, jūn kě tíjiāo cáiliào.",
+        "vi": "Người đáp ứng điều kiện đã liệt kê đều có thể nộp hồ sơ."
+      },
+      {
+        "zh": "那就要先读完整的条件。",
+        "py": "Nà jiù yào xiān dú wánzhěng de tiáojiàn.",
+        "vi": "Vậy phải đọc đầy đủ điều kiện trước."
+      },
+      {
+        "zh": "不清楚的地方向发布方核实。",
+        "py": "Bù qīngchu de dìfang xiàng fābù fāng héshí.",
+        "vi": "Chỗ chưa rõ xác minh với bên ban hành."
+      }
+    ],
+    "reading": {
+      "passage": "阅读涉及规则和责任的文本时，需要区分原则、适用条件、程序和例外。日常讨论里的合理期待，不一定已经写成可直接执行的条款；一份通俗摘要也可能省略重要限制。学习者应练习追问谁承担何种责任、在什么时间完成、出现争议时通过什么渠道核实，而不是只记住几个看似严厉的词语。对尚未确认的规定，准确表达不确定性比套用熟悉说法更负责任。下列内容都是虚构的语言训练材料，不陈述任何现行法律结论；真实事务必须查阅适用的正式文本，并在需要时向合格专业人士咨询。虚构社团通知写凡符合登记条件者均可借用设备，摘要却被转述为所有居民都可以随时使用。管理员请申请者查看原文，说明登记、预约和保管三类要求分别对应不同步骤。解释没有擅自增加条件，只把被摘要省略的部分重新放回程序。",
+      "questions": [
+        {
+          "prompt": "转述扩大了哪一范围？",
+          "options": [
+            "把符合条件者扩大为所有居民",
+            "把设备扩大为建筑",
+            "把登记改成收费"
+          ],
+          "explanation": "Từ nhóm đáp ứng điều kiện thành mọi cư dân."
+        },
+        {
+          "prompt": "管理员怎样澄清？",
+          "options": [
+            "按原文区分不同步骤的要求",
+            "临时创造新限制",
+            "只要求相信口头解释"
+          ],
+          "explanation": "Theo bản gốc tách đăng ký, đặt hẹn, giữ thiết bị."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "谁可提交材料？",
+      "options": [
+        "符合所列条件者",
+        "任何未读条件者",
+        "只有发布者本人"
+      ],
+      "explanation": "Lượt hai giới hạn rõ đối tượng."
+    },
+    "speaking": "Giải thích thông báo theo đối tượng, điều kiện và thủ tục.",
+    "writingPrompt": "Viết tóm tắt quy tắc hư cấu nhưng giữ nguyên phạm vi và ngoại lệ."
+  },
+  {
+    "title": "Cam kết và trách nhiệm được giao",
+    "targets": [
+      "授权",
+      "职责",
+      "承担",
+      "委托",
+      "确认",
+      "范围",
+      "越权",
+      "移交"
+    ],
+    "pattern": "仅限于…",
+    "explanation": "仅限于… giới hạn quyền hoặc hành động trong phạm vi cụ thể.",
+    "dialogue": [
+      {
+        "zh": "他负责收件，也能批准申请吗？",
+        "py": "Tā fùzé shōujiàn, yě néng pīzhǔn shēnqǐng ma?",
+        "vi": "Anh ấy nhận hồ sơ cũng duyệt được sao?"
+      },
+      {
+        "zh": "他的职责仅限于核对材料是否齐全。",
+        "py": "Tā de zhízé jǐn xiàn yú héduì cáiliào shìfǒu qíquán.",
+        "vi": "Nhiệm vụ anh ấy chỉ kiểm hồ sơ đủ hay chưa."
+      },
+      {
+        "zh": "审批需要交给指定负责人。",
+        "py": "Shěnpī xūyào jiāo gěi zhǐdìng fùzérén.",
+        "vi": "Phê duyệt cần người được chỉ định."
+      },
+      {
+        "zh": "我们把两个步骤写清楚。",
+        "py": "Wǒmen bǎ liǎng ge bùzhòu xiě qīngchu.",
+        "vi": "Ta ghi rõ hai bước."
+      }
+    ],
+    "reading": {
+      "passage": "阅读涉及规则和责任的文本时，需要区分原则、适用条件、程序和例外。日常讨论里的合理期待，不一定已经写成可直接执行的条款；一份通俗摘要也可能省略重要限制。学习者应练习追问谁承担何种责任、在什么时间完成、出现争议时通过什么渠道核实，而不是只记住几个看似严厉的词语。对尚未确认的规定，准确表达不确定性比套用熟悉说法更负责任。下列内容都是虚构的语言训练材料，不陈述任何现行法律结论；真实事务必须查阅适用的正式文本，并在需要时向合格专业人士咨询。虚构协会安排志愿者收取活动申请，有人误以为收件回执已经代表批准。协会修改回执，明确材料已收到、尚待审核，并标出负责后续决定的联系人。收件者仍可帮助检查缺项，却不代替负责人作出结果承诺。",
+      "questions": [
+        {
+          "prompt": "误解来自什么？",
+          "options": [
+            "把收到材料等同于批准",
+            "没有人负责收件",
+            "所有申请都缺项"
+          ],
+          "explanation": "Biên nhận không đồng nghĩa duyệt."
+        },
+        {
+          "prompt": "回执应明确区分什么？",
+          "options": [
+            "收件状态与审核决定",
+            "申请者年龄与职业",
+            "材料颜色与大小"
+          ],
+          "explanation": "Trạng thái nhận và quyết định xét duyệt tách riêng."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "收件者职责范围是什么？",
+      "options": [
+        "核对材料齐全程度",
+        "决定最终批准",
+        "承诺全部申请成功"
+      ],
+      "explanation": "Lượt hai giới hạn trách nhiệm."
+    },
+    "speaking": "Đóng vai giải thích mình được làm gì và chuyển ai phần tiếp.",
+    "writingPrompt": "Viết biên nhận hư cấu phân biệt đã nhận, đang xét và người phụ trách."
+  },
+  {
+    "title": "Khiếu nại có chứng cứ và yêu cầu rõ",
+    "targets": [
+      "申诉",
+      "诉求",
+      "凭据",
+      "时间线",
+      "事实",
+      "核实",
+      "回应",
+      "渠道"
+    ],
+    "pattern": "依据…",
+    "explanation": "依据… giới thiệu căn cứ cho yêu cầu; cần nêu rõ tài liệu liên quan.",
+    "dialogue": [
+      {
+        "zh": "怎样写反馈才容易核实？",
+        "py": "Zěnyàng xiě fǎnkuì cái róngyì héshí?",
+        "vi": "Viết phản hồi sao dễ kiểm tra?"
+      },
+      {
+        "zh": "依据现有凭据，先列出发生的时间和事项。",
+        "py": "Yījù xiànyǒu píngjù, xiān liè chū fāshēng de shíjiān hé shìxiàng.",
+        "vi": "Dựa chứng từ hiện có, liệt kê thời gian và sự việc trước."
+      },
+      {
+        "zh": "再说明希望得到怎样的回应。",
+        "py": "Zài shuōmíng xīwàng dédào zěnyàng de huíyìng.",
+        "vi": "Rồi nói muốn nhận phản hồi gì."
+      },
+      {
+        "zh": "不要把猜测写成已经证实的事实。",
+        "py": "Bú yào bǎ cāicè xiě chéng yǐjīng zhèngshí de shìshí.",
+        "vi": "Đừng viết suy đoán thành sự thật đã chứng minh."
+      }
+    ],
+    "reading": {
+      "passage": "阅读涉及规则和责任的文本时，需要区分原则、适用条件、程序和例外。日常讨论里的合理期待，不一定已经写成可直接执行的条款；一份通俗摘要也可能省略重要限制。学习者应练习追问谁承担何种责任、在什么时间完成、出现争议时通过什么渠道核实，而不是只记住几个看似严厉的词语。对尚未确认的规定，准确表达不确定性比套用熟悉说法更负责任。下列内容都是虚构的语言训练材料，不陈述任何现行法律结论；真实事务必须查阅适用的正式文本，并在需要时向合格专业人士咨询。虚构读者反馈借阅记录有误，最初写工作人员故意为难自己。朋友建议改为列明借书日期、归还回执与系统显示差异，请求核查并更正。修改后的文字仍然表达不满，却把主观动机判断与可核实事实分开，也让接收者知道下一步需要查什么。",
+      "questions": [
+        {
+          "prompt": "修改后为什么更便于处理？",
+          "options": [
+            "事实时间线和请求明确",
+            "完全删掉了不满",
+            "已经证明工作人员故意出错"
+          ],
+          "explanation": "Có mốc và chứng từ cùng yêu cầu kiểm và sửa."
+        },
+        {
+          "prompt": "哪一内容未被凭据直接证明？",
+          "options": [
+            "工作人员故意为难的动机",
+            "借书日期",
+            "系统记录存在差异"
+          ],
+          "explanation": "Động cơ cố ý chưa có bằng chứng."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "先写什么再写诉求？",
+      "options": [
+        "有凭据的时间和事项",
+        "对方人格评价",
+        "未经证实的传闻"
+      ],
+      "explanation": "Lượt hai nêu liệt kê thời gian, sự việc."
+    },
+    "speaking": "Trình bày phản hồi gồm dữ kiện, phần chưa rõ và yêu cầu.",
+    "writingPrompt": "Viết bản phản hồi ẩn danh hư cấu bằng giọng khách quan, tách suy luận."
+  },
+  {
+    "title": "Tóm tắt quy định mà giữ ngoại lệ",
+    "targets": [
+      "例外",
+      "概括",
+      "限制",
+      "附件",
+      "生效",
+      "版本",
+      "对照",
+      "引用"
+    ],
+    "pattern": "除…之外",
+    "explanation": "除…之外 xác định phạm vi ngoại trừ, cần đọc trọn vế sau.",
+    "dialogue": [
+      {
+        "zh": "摘要里能删掉例外吗？",
+        "py": "Zhāiyào lǐ néng shān diào lìwài ma?",
+        "vi": "Tóm tắt có thể bỏ ngoại lệ không?"
+      },
+      {
+        "zh": "除已注明的例外之外，其他情形才按一般流程办理。",
+        "py": "Chú yǐ zhùmíng de lìwài zhīwài, qítā qíngxíng cái àn yìbān liúchéng bànlǐ.",
+        "vi": "Ngoài ngoại lệ đã ghi, trường hợp khác mới theo quy trình chung."
+      },
+      {
+        "zh": "不写例外会改变适用范围。",
+        "py": "Bù xiě lìwài huì gǎibiàn shìyòng fànwéi.",
+        "vi": "Không ghi ngoại lệ sẽ đổi phạm vi."
+      },
+      {
+        "zh": "还要核对摘要对应哪个版本。",
+        "py": "Hái yào héduì zhāiyào duìyìng nǎ ge bǎnběn.",
+        "vi": "Cũng cần đối chiếu tóm tắt thuộc phiên bản nào."
+      }
+    ],
+    "reading": {
+      "passage": "阅读涉及规则和责任的文本时，需要区分原则、适用条件、程序和例外。日常讨论里的合理期待，不一定已经写成可直接执行的条款；一份通俗摘要也可能省略重要限制。学习者应练习追问谁承担何种责任、在什么时间完成、出现争议时通过什么渠道核实，而不是只记住几个看似严厉的词语。对尚未确认的规定，准确表达不确定性比套用熟悉说法更负责任。下列内容都是虚构的语言训练材料，不陈述任何现行法律结论；真实事务必须查阅适用的正式文本，并在需要时向合格专业人士咨询。虚构场馆一般要求提前预约，但通知附件另列紧急维修人员的进入流程。简报只保留一般要求，导致接待者把维修人员也引向普通队列。修订时工作人员补上例外入口，并注明对应通知版本，让摘要继续保持简洁，同时不改变原有适用结构。",
+      "questions": [
+        {
+          "prompt": "简报遗漏造成了什么？",
+          "options": [
+            "把例外情形错误纳入一般流程",
+            "让所有预约失效",
+            "改变了维修人员的身份"
+          ],
+          "explanation": "Bỏ phụ lục làm nhóm sửa khẩn xếp luồng thường."
+        },
+        {
+          "prompt": "注明版本有何作用？",
+          "options": [
+            "便于核对摘要与原文是否对应",
+            "使摘要自动成为正式规定",
+            "允许随意改动条件"
+          ],
+          "explanation": "Phiên bản giúp kiểm tương ứng nguyên văn."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "删去例外可能改变什么？",
+      "options": [
+        "适用范围",
+        "字体大小",
+        "通知纸张"
+      ],
+      "explanation": "Lượt ba nêu phạm vi áp dụng."
+    },
+    "speaking": "Giải thích quy tắc chung và ngoại lệ bằng ví dụ hư cấu.",
+    "writingPrompt": "Viết tóm tắt 150 chữ giữ đối tượng, quy trình, ngoại lệ và phiên bản."
+  },
+  {
+    "title": "Trách nhiệm khi chia sẻ thông tin",
+    "targets": [
+      "核实",
+      "传播",
+      "失实",
+      "更正",
+      "依据",
+      "审慎",
+      "辨认",
+      "来源"
+    ],
+    "pattern": "宁可…也不…",
+    "explanation": "宁可…也不… thể hiện lựa chọn ưu tiên khi phải đánh đổi.",
+    "dialogue": [
+      {
+        "zh": "消息还没核实，要不要先转发？",
+        "py": "Xiāoxi hái méi héshí, yào bu yào xiān zhuǎnfā?",
+        "vi": "Tin chưa xác minh, có gửi trước không?"
+      },
+      {
+        "zh": "宁可晚一点确认，也不把猜测当成事实传播。",
+        "py": "Nìngkě wǎn yìdiǎn quèrèn, yě bù bǎ cāicè dàng chéng shìshí chuánbō.",
+        "vi": "Thà xác nhận chậm chút cũng không truyền suy đoán như sự thật."
+      },
+      {
+        "zh": "如果已经转错了呢？",
+        "py": "Rúguǒ yǐjīng zhuǎn cuò le ne?",
+        "vi": "Nếu đã gửi nhầm thì sao?"
+      },
+      {
+        "zh": "应在原来的渠道清楚更正。",
+        "py": "Yīng zài yuánlái de qúdào qīngchu gēngzhèng.",
+        "vi": "Nên cải chính rõ ở kênh cũ."
+      }
+    ],
+    "reading": {
+      "passage": "阅读涉及规则和责任的文本时，需要区分原则、适用条件、程序和例外。日常讨论里的合理期待，不一定已经写成可直接执行的条款；一份通俗摘要也可能省略重要限制。学习者应练习追问谁承担何种责任、在什么时间完成、出现争议时通过什么渠道核实，而不是只记住几个看似严厉的词语。对尚未确认的规定，准确表达不确定性比套用熟悉说法更负责任。下列内容都是虚构的语言训练材料，不陈述任何现行法律结论；真实事务必须查阅适用的正式文本，并在需要时向合格专业人士咨询。虚构社团群里出现活动取消的传闻，成员发现来源只是截去日期的旧通知。他没有把截图重新发到更多群，而是联系主办方确认，再在原讨论位置说明截图属于旧场次，并附上当前通知。更正若只发在无人阅读的新位置，原有误解仍可能持续。",
+      "questions": [
+        {
+          "prompt": "传闻的关键问题是什么？",
+          "options": [
+            "旧通知被去掉日期当作当前消息",
+            "主办方明确宣布取消",
+            "截图内容完全无法辨认"
+          ],
+          "explanation": "Nguồn cũ cắt ngày bị coi là thông tin hiện tại."
+        },
+        {
+          "prompt": "为什么强调原讨论位置更正？",
+          "options": [
+            "使原先接触误解的人能看到回应",
+            "让传闻传播得更广",
+            "避免说明错误来自哪里"
+          ],
+          "explanation": "Đúng kênh giúp người nhận tin sai gặp cải chính."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "未核实时说话者优先做什么？",
+      "options": [
+        "等待确认",
+        "扩大转发",
+        "删除消息日期"
+      ],
+      "explanation": "Lượt hai chọn xác nhận trước truyền."
+    },
+    "speaking": "Thực hành cải chính ngắn, chỉ rõ lỗi và nguồn hiện tại.",
+    "writingPrompt": "Viết thông báo sửa tin hư cấu có thời điểm, phạm vi và căn cứ."
+  },
+  {
+    "title": "Tỷ lệ tăng vì mẫu số đổi",
+    "targets": [
+      "比例",
+      "分母",
+      "分子",
+      "口径",
+      "变动",
+      "基数",
+      "绝对",
+      "相对"
+    ],
+    "pattern": "既可能…也可能…",
+    "explanation": "既可能…也可能… nêu các khả năng cần phân biệt bằng dữ liệu.",
+    "dialogue": [
+      {
+        "zh": "比例上升就说明人数增加吗？",
+        "py": "Bǐlì shàngshēng jiù shuōmíng rénshù zēngjiā ma?",
+        "vi": "Tỷ lệ tăng nghĩa là số người tăng sao?"
+      },
+      {
+        "zh": "既可能是人数增加，也可能是总数减少。",
+        "py": "Jì kěnéng shì rénshù zēngjiā, yě kěnéng shì zǒngshù jiǎnshǎo.",
+        "vi": "Có thể số người tăng, cũng có thể tổng số giảm."
+      },
+      {
+        "zh": "我们需要同时看两个数。",
+        "py": "Wǒmen xūyào tóngshí kàn liǎng ge shù.",
+        "vi": "Ta cần xem cả hai số."
+      },
+      {
+        "zh": "还要确认统计范围一致。",
+        "py": "Hái yào quèrèn tǒngjì fànwéi yízhì.",
+        "vi": "Cũng cần xác nhận phạm vi thống kê giống nhau."
+      }
+    ],
+    "reading": {
+      "passage": "面对数字时，首先需要知道每个数字代表什么、分母是什么，以及比较是否使用相同的时间和人群。比例上升可能来自分子增加，也可能来自分母缩小；平均数改善也可能掩盖部分群体的处境恶化。图表中的趋势能够提示问题，却不自动给出原因。负责任的解读会同时呈现数据来源、统计口径、缺失情况与不确定性，不把小幅变化包装成确定转折。读者还应问：如果采用另一种合理的分类方式，结论是否依然成立？这些问题并非为了否定数字，而是为了让数字真正帮助判断，避免看似精确的表达替未经检验的推理提供权威。虚构读书会去年有十名新成员，总人数一百；今年新成员仍为十名，总人数降为五十。新成员比例从十分之一变为五分之一，宣传稿却写吸引新成员能力翻倍。编辑保留比例变化，同时补充绝对人数未变，使读者看到增长主要来自分母缩小。",
+      "questions": [
+        {
+          "prompt": "比例变化的直接原因是什么？",
+          "options": [
+            "新成员人数不变而总人数减少",
+            "新成员人数翻倍",
+            "总人数翻倍"
+          ],
+          "explanation": "10/100 thành10/50, tử giữ mẫu giảm."
+        },
+        {
+          "prompt": "宣传稿哪里超出数据？",
+          "options": [
+            "把比例变化解释为吸引能力翻倍",
+            "指出今年有十名新成员",
+            "说明总人数下降"
+          ],
+          "explanation": "Không đo khả năng thu hút, chỉ biết tỷ lệ và tổng số."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "比例上升可能由什么造成？",
+      "options": [
+        "分子增加或分母减少",
+        "只能由人数增加",
+        "只能由统计错误"
+      ],
+      "explanation": "Hội thoại nêu hai khả năng."
+    },
+    "speaking": "Giải thích cùng dữ kiện bằng số tuyệt đối và tỷ lệ.",
+    "writingPrompt": "Viết lại tiêu đề quảng bá để không suy diễn vượt dữ liệu."
+  },
+  {
+    "title": "Trung bình che giấu phân bố",
+    "targets": [
+      "平均",
+      "分布",
+      "中位",
+      "极端",
+      "差异",
+      "群体",
+      "掩盖",
+      "分层"
+    ],
+    "pattern": "即便…也…",
+    "explanation": "即便…也… giữ nhu cầu kiểm tra dù chỉ báo tổng thể cải thiện.",
+    "dialogue": [
+      {
+        "zh": "平均等待时间缩短了。",
+        "py": "Píngjūn děngdài shíjiān suōduǎn le.",
+        "vi": "Thời gian chờ trung bình ngắn lại."
+      },
+      {
+        "zh": "即便平均数改善，也要看不同群体的分布。",
+        "py": "Jíbiàn píngjūnshù gǎishàn, yě yào kàn bùtóng qúntǐ de fēnbù.",
+        "vi": "Dù trung bình cải thiện cũng cần xem phân bố từng nhóm."
+      },
+      {
+        "zh": "有人可能反而等得更久。",
+        "py": "Yǒu rén kěnéng fǎn'ér děng de gèng jiǔ.",
+        "vi": "Có người có thể lại chờ lâu hơn."
+      },
+      {
+        "zh": "把最长等待和分组结果一起列出。",
+        "py": "Bǎ zuì cháng děngdài hé fēnzǔ jiéguǒ yìqǐ liè chū.",
+        "vi": "Liệt kê cả chờ lâu nhất và kết quả nhóm."
+      }
+    ],
+    "reading": {
+      "passage": "面对数字时，首先需要知道每个数字代表什么、分母是什么，以及比较是否使用相同的时间和人群。比例上升可能来自分子增加，也可能来自分母缩小；平均数改善也可能掩盖部分群体的处境恶化。图表中的趋势能够提示问题，却不自动给出原因。负责任的解读会同时呈现数据来源、统计口径、缺失情况与不确定性，不把小幅变化包装成确定转折。读者还应问：如果采用另一种合理的分类方式，结论是否依然成立？这些问题并非为了否定数字，而是为了让数字真正帮助判断，避免看似精确的表达替未经检验的推理提供权威。服务站把简单业务移到自助设备，整体平均等待时间下降。复杂业务窗口却减少了人员，办理这类事项的人等待更久。报告若只写平均数，就会把负担集中到少数人的变化隐藏起来。团队后来分别公布简单与复杂业务的等待分布，并检查极长等待出现的原因。",
+      "questions": [
+        {
+          "prompt": "平均数掩盖了什么？",
+          "options": [
+            "复杂业务使用者等待更久",
+            "所有人都同时受益",
+            "自助设备从未使用"
+          ],
+          "explanation": "Nhóm nghiệp vụ phức tạp chịu đợi dài hơn."
+        },
+        {
+          "prompt": "分组报告的意义是什么？",
+          "options": [
+            "揭示总体改善下的不同处境",
+            "让平均数变得毫无用途",
+            "保证立即消除排队"
+          ],
+          "explanation": "Phân nhóm bổ sung, không hủy ý nghĩa trung bình."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "平均数之外建议列出什么？",
+      "options": [
+        "分组结果和最长等待",
+        "工作人员爱好",
+        "设备颜色"
+      ],
+      "explanation": "Lượt cuối nêu hai chỉ báo."
+    },
+    "speaking": "Trình bày báo cáo gồm trung bình và nhóm bị bất lợi.",
+    "writingPrompt": "Viết nhận xét dữ liệu phân bố, tránh kết luận tất cả đều cải thiện."
+  },
+  {
+    "title": "Tương quan chưa nói nguyên nhân",
+    "targets": [
+      "相关",
+      "因果",
+      "同期",
+      "干扰",
+      "变量",
+      "解释",
+      "证据",
+      "控制"
+    ],
+    "pattern": "不能据此…",
+    "explanation": "不能据此… giới hạn kết luận mà căn cứ hiện tại cho phép.",
+    "dialogue": [
+      {
+        "zh": "两个趋势同时上升，能说明因果吗？",
+        "py": "Liǎng ge qūshì tóngshí shàngshēng, néng shuōmíng yīnguǒ ma?",
+        "vi": "Hai xu hướng cùng tăng chứng minh nhân quả không?"
+      },
+      {
+        "zh": "不能据此认定其中一个导致了另一个。",
+        "py": "Bù néng jùcǐ rèndìng qízhōng yí ge dǎozhì le lìng yí ge.",
+        "vi": "Không thể dựa đó nhận cái này gây cái kia."
+      },
+      {
+        "zh": "也许还有共同影响因素。",
+        "py": "Yěxǔ hái yǒu gòngtóng yǐngxiǎng yīnsù.",
+        "vi": "Có lẽ còn yếu tố ảnh hưởng chung."
+      },
+      {
+        "zh": "需要新的比较来检验解释。",
+        "py": "Xūyào xīn de bǐjiào lái jiǎnyàn jiěshì.",
+        "vi": "Cần so sánh mới để kiểm tra giải thích."
+      }
+    ],
+    "reading": {
+      "passage": "面对数字时，首先需要知道每个数字代表什么、分母是什么，以及比较是否使用相同的时间和人群。比例上升可能来自分子增加，也可能来自分母缩小；平均数改善也可能掩盖部分群体的处境恶化。图表中的趋势能够提示问题，却不自动给出原因。负责任的解读会同时呈现数据来源、统计口径、缺失情况与不确定性，不把小幅变化包装成确定转折。读者还应问：如果采用另一种合理的分类方式，结论是否依然成立？这些问题并非为了否定数字，而是为了让数字真正帮助判断，避免看似精确的表达替未经检验的推理提供权威。虚构商场发现冰饮销量和空调使用时间同月增加，便想把冰饮宣传成延长购物时间的原因。分析员指出，高温可能同时增加两者，而且没有记录顾客停留时长。她建议先核对实际测量项目，再提出可检验的问题，而不是从同时变化直接跳到宣传结论。",
+      "questions": [
+        {
+          "prompt": "哪一个共同因素被提出？",
+          "options": [
+            "高温",
+            "会员年龄",
+            "店铺字体"
+          ],
+          "explanation": "Nhiệt độ cao có thể làm cả hai tăng."
+        },
+        {
+          "prompt": "原宣传结论还缺哪类测量？",
+          "options": [
+            "顾客实际停留时长",
+            "冰饮的名称",
+            "空调的品牌"
+          ],
+          "explanation": "Chưa ghi thời gian ở lại, dù định giải thích nó."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "同时上升是否足够证明因果？",
+      "options": [
+        "不足够",
+        "足够",
+        "一定说明相反因果"
+      ],
+      "explanation": "Lượt hai giới hạn nhận định."
+    },
+    "speaking": "Giải thích một tương quan với hai nguyên nhân khả dĩ.",
+    "writingPrompt": "Viết câu hỏi kiểm định và phân biệt biến thực đo với biến chưa đo."
+  },
+  {
+    "title": "Đồ thị và mốc thời gian",
+    "targets": [
+      "坐标",
+      "刻度",
+      "截断",
+      "趋势",
+      "波动",
+      "区间",
+      "基准",
+      "视觉"
+    ],
+    "pattern": "从…来看",
+    "explanation": "从…来看 giới hạn góc nhìn phân tích, không thay toàn bộ bằng chứng.",
+    "dialogue": [
+      {
+        "zh": "这张图看起来增长很快。",
+        "py": "Zhè zhāng tú kàn qǐlái zēngzhǎng hěn kuài.",
+        "vi": "Đồ thị này trông tăng rất nhanh."
+      },
+      {
+        "zh": "从坐标刻度来看，视觉差异被放大了。",
+        "py": "Cóng zuòbiāo kèdù lái kàn, shìjué chāyì bèi fàngdà le.",
+        "vi": "Xét thang trục, khác biệt thị giác đã bị phóng đại."
+      },
+      {
+        "zh": "我们换成相同基准比较。",
+        "py": "Wǒmen huàn chéng xiāngtóng jīzhǔn bǐjiào.",
+        "vi": "Ta đổi về cùng mốc để so."
+      },
+      {
+        "zh": "也要保留原始数值。",
+        "py": "Yě yào bǎoliú yuánshǐ shùzhí.",
+        "vi": "Cũng giữ số gốc."
+      }
+    ],
+    "reading": {
+      "passage": "面对数字时，首先需要知道每个数字代表什么、分母是什么，以及比较是否使用相同的时间和人群。比例上升可能来自分子增加，也可能来自分母缩小；平均数改善也可能掩盖部分群体的处境恶化。图表中的趋势能够提示问题，却不自动给出原因。负责任的解读会同时呈现数据来源、统计口径、缺失情况与不确定性，不把小幅变化包装成确定转折。读者还应问：如果采用另一种合理的分类方式，结论是否依然成立？这些问题并非为了否定数字，而是为了让数字真正帮助判断，避免看似精确的表达替未经检验的推理提供权威。两份海报使用相同数据，一份纵轴从零开始，另一份截取很窄的区间。后者的小幅变化看起来像陡然跃升。编辑没有指控所有截断坐标都错误，而是要求清楚标注刻度、显示原值，并说明为什么选取该区间。读者应能同时看到细微变化和它在整体规模中的位置。",
+      "questions": [
+        {
+          "prompt": "两图视觉差异来自什么？",
+          "options": [
+            "纵轴显示区间不同",
+            "原始数据完全不同",
+            "日期顺序被倒转"
+          ],
+          "explanation": "Hai biểu đồ cùng dữ kiện nhưng khoảng trục khác."
+        },
+        {
+          "prompt": "编辑提出的原则是什么？",
+          "options": [
+            "标注刻度并保留整体尺度信息",
+            "任何坐标都必须隐藏",
+            "细微变化不能展示"
+          ],
+          "explanation": "Minh bạch thang và số gốc, không cấm mọi trục cắt."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "对话从哪个角度检查图？",
+      "options": [
+        "坐标刻度",
+        "海报颜色",
+        "标题作者"
+      ],
+      "explanation": "Lượt hai xem刻度。"
+    },
+    "speaking": "Mô tả cùng dữ liệu ở hai thang và giới hạn cách nhìn.",
+    "writingPrompt": "Viết chú thích đồ thị gồm đơn vị, mốc, khoảng trục và số nguồn."
+  },
+  {
+    "title": "Điều chưa biết cũng là thông tin",
+    "targets": [
+      "缺失",
+      "不确定",
+      "置信",
+      "样本",
+      "波动",
+      "估计",
+      "暂定",
+      "披露"
+    ],
+    "pattern": "尚待…",
+    "explanation": "尚待… diễn đạt việc vẫn cần hoàn thành, phù hợp văn nghiên cứu.",
+    "dialogue": [
+      {
+        "zh": "空白数据能直接填零吗？",
+        "py": "Kòngbái shùjù néng zhíjiē tián líng ma?",
+        "vi": "Dữ liệu trống có điền không ngay được không?"
+      },
+      {
+        "zh": "空白的含义尚待核实，不能直接当成零。",
+        "py": "Kòngbái de hányì shàng dài héshí, bù néng zhíjiē dàng chéng líng.",
+        "vi": "Ý nghĩa ô trống còn cần xác minh, không coi ngay là không."
+      },
+      {
+        "zh": "可能是没发生，也可能没上报。",
+        "py": "Kěnéng shì méi fāshēng, yě kěnéng méi shàngbào.",
+        "vi": "Có thể không xảy ra, có thể chưa báo."
+      },
+      {
+        "zh": "报告中先标明缺失范围。",
+        "py": "Bàogào zhōng xiān biāomíng quēshī fànwéi.",
+        "vi": "Trong báo cáo trước ghi rõ phạm vi thiếu."
+      }
+    ],
+    "reading": {
+      "passage": "面对数字时，首先需要知道每个数字代表什么、分母是什么，以及比较是否使用相同的时间和人群。比例上升可能来自分子增加，也可能来自分母缩小；平均数改善也可能掩盖部分群体的处境恶化。图表中的趋势能够提示问题，却不自动给出原因。负责任的解读会同时呈现数据来源、统计口径、缺失情况与不确定性，不把小幅变化包装成确定转折。读者还应问：如果采用另一种合理的分类方式，结论是否依然成立？这些问题并非为了否定数字，而是为了让数字真正帮助判断，避免看似精确的表达替未经检验的推理提供权威。一份虚构服务统计表有几天没有记录，汇总者把空白当零，结果显示需求明显下降。核对后发现那几天只是系统未同步。团队重新区分确认为零、尚未上报和无法取得三种状态，并在总计旁标明覆盖日期。缺失不再被悄悄转换成看似确定的好消息。",
+      "questions": [
+        {
+          "prompt": "原汇总出现了哪种错误？",
+          "options": [
+            "把未上报当成实际为零",
+            "把所有零都当作增长",
+            "把日期记录得过于详细"
+          ],
+          "explanation": "Chưa đồng bộ bị điền0 làm giảm giả."
+        },
+        {
+          "prompt": "三种状态的区分有什么价值？",
+          "options": [
+            "保留真实的不确定性",
+            "让每个总计必然更小",
+            "保证以后永不缺失"
+          ],
+          "explanation": "Tách confirmed0, chưa báo, không lấy được giữ đúng điều chưa biết."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "空白可能表示什么？",
+      "options": [
+        "未发生或未上报等不同状态",
+        "必然没有需求",
+        "必然系统正常"
+      ],
+      "explanation": "Lượt ba nêu nhiều khả năng."
+    },
+    "speaking": "Giải thích vì sao thiếu dữ liệu khác với giá trị bằng không.",
+    "writingPrompt": "Viết ghi chú báo cáo phản ánh kỳ bao phủ và phần chưa xác minh."
+  },
+  {
+    "title": "Di sản đang sống cùng cư dân",
+    "targets": [
+      "遗产",
+      "传承",
+      "居民",
+      "修缮",
+      "承载",
+      "开发",
+      "维护",
+      "生活"
+    ],
+    "pattern": "不只是…更是…",
+    "explanation": "不只是…更是… mở từ thuộc tính dễ thấy sang tầng ý nghĩa sâu hơn.",
+    "dialogue": [
+      {
+        "zh": "老街只要外观漂亮就够了吗？",
+        "py": "Lǎojiē zhǐyào wàiguān piàoliang jiù gòu le ma?",
+        "vi": "Phố cổ chỉ cần đẹp bên ngoài đủ sao?"
+      },
+      {
+        "zh": "老街不只是景观，更是居民生活的空间。",
+        "py": "Lǎojiē bù zhǐ shì jǐngguān, gèng shì jūmín shēnghuó de kōngjiān.",
+        "vi": "Phố cổ không chỉ cảnh quan, còn là không gian sống cư dân."
+      },
+      {
+        "zh": "修缮方案应听取住户意见。",
+        "py": "Xiūshàn fāng'àn yīng tīngqǔ zhùhù yìjiàn.",
+        "vi": "Kế hoạch sửa cần nghe hộ dân."
+      },
+      {
+        "zh": "也要保留日常通行的需要。",
+        "py": "Yě yào bǎoliú rìcháng tōngxíng de xūyào.",
+        "vi": "Cũng giữ nhu cầu đi lại thường ngày."
+      }
+    ],
+    "reading": {
+      "passage": "文化遗产既包含可观看的建筑和器物，也连接着仍在生活的人、技艺的传承方式与社区对自身历史的解释。旅游开发可以带来维护资源，却也可能改变居民使用空间的机会。保护若只保留外观而排除原有生活，容易把真实文化变成固定表演；反过来，拒绝任何变化也未必能解决修缮和传承的困难。可持续的安排需要让居民、传承者和访客理解彼此需求，明确收益如何用于维护、活动规模怎样受到承载条件限制，以及解释材料由谁参与撰写。评价不只看游客数量，还应看文化关系能否继续在当地生活中发展。虚构老街修缮后吸引许多游客，但门前被拍照队伍占据，居民买菜回家都需要绕行。管理者后来为拍照设置边界，保留通道并请住户参与制定时段。街道的历史价值没有因此减少，反而因为居民仍能生活其中而保持了与当下的联系。",
+      "questions": [
+        {
+          "prompt": "调整首先回应什么问题？",
+          "options": [
+            "游客活动挤占居民通行",
+            "街道没有任何历史价值",
+            "居民拒绝所有修缮"
+          ],
+          "explanation": "Chụp ảnh chiếm lối về nhà."
+        },
+        {
+          "prompt": "作者怎样理解文化价值？",
+          "options": [
+            "与居民持续生活的联系有关",
+            "只取决于拍照人数",
+            "必须完全停止变化"
+          ],
+          "explanation": "Đời sống còn tiếp nối giúp di sản gắn hiện tại."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "老街除了景观还是什么？",
+      "options": [
+        "居民生活空间",
+        "只用于演出场地",
+        "游客私人财产"
+      ],
+      "explanation": "Lượt hai nêu không gian sống."
+    },
+    "speaking": "Trình bày kế hoạch khách tham quan có giữ nhu cầu cư dân.",
+    "writingPrompt": "Viết góp ý sửa phố cổ với hai tiêu chí văn hóa và sinh hoạt."
+  },
+  {
+    "title": "Người truyền nghề có quyền kể chuyện",
+    "targets": [
+      "技艺",
+      "师承",
+      "讲述",
+      "署名",
+      "改编",
+      "收益",
+      "尊重",
+      "参与"
+    ],
+    "pattern": "由…来…",
+    "explanation": "由…来… xác định chủ thể thực hiện hoặc quyết định.",
+    "dialogue": [
+      {
+        "zh": "介绍手艺的文字谁来写？",
+        "py": "Jièshào shǒuyì de wénzì shuí lái xiě?",
+        "vi": "Ai viết giới thiệu nghề thủ công?"
+      },
+      {
+        "zh": "由传承者来核对技艺的来历。",
+        "py": "Yóu chuánchéngzhě lái héduì jìyì de láilì.",
+        "vi": "Để người truyền nghề kiểm nguồn gốc kỹ nghệ."
+      },
+      {
+        "zh": "宣传团队可以帮助整理。",
+        "py": "Xuānchuán tuánduì kěyǐ bāngzhù zhěnglǐ.",
+        "vi": "Nhóm truyền thông có thể giúp biên tập."
+      },
+      {
+        "zh": "但不能替他们编造传奇。",
+        "py": "Dàn bù néng tì tāmen biānzào chuánqí.",
+        "vi": "Nhưng không bịa huyền thoại thay họ."
+      }
+    ],
+    "reading": {
+      "passage": "文化遗产既包含可观看的建筑和器物，也连接着仍在生活的人、技艺的传承方式与社区对自身历史的解释。旅游开发可以带来维护资源，却也可能改变居民使用空间的机会。保护若只保留外观而排除原有生活，容易把真实文化变成固定表演；反过来，拒绝任何变化也未必能解决修缮和传承的困难。可持续的安排需要让居民、传承者和访客理解彼此需求，明确收益如何用于维护、活动规模怎样受到承载条件限制，以及解释材料由谁参与撰写。评价不只看游客数量，还应看文化关系能否继续在当地生活中发展。一家作坊被宣传为千年不变的秘技，师傅却说现在的工具和分工经过多次改进。策展团队请他参与说明，把传承解释为持续学习和调整，而不是拒绝变化。展签注明师承、材料和当代改进，也说明体验活动收入如何支持学徒培养。",
+      "questions": [
+        {
+          "prompt": "师傅反对哪一种叙述？",
+          "options": [
+            "把技艺描写成从未变化的神秘传统",
+            "说明工具曾经改进",
+            "公开学徒培养方式"
+          ],
+          "explanation": "Ông phản đối千年不变 trong khi đã đổi nhiều lần."
+        },
+        {
+          "prompt": "新的说明怎样理解传承？",
+          "options": [
+            "通过学习与调整延续",
+            "只能复制最早工具",
+            "必须隐藏当代分工"
+          ],
+          "explanation": "Truyền thừa là học và điều chỉnh liên tục."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "谁应核对来历？",
+      "options": [
+        "传承者",
+        "完全不熟悉者",
+        "只看宣传标题者"
+      ],
+      "explanation": "Lượt hai由传承者来核对。"
+    },
+    "speaking": "Phỏng vấn người làm nghề và xác nhận cách dẫn lời.",
+    "writingPrompt": "Viết giới thiệu nghề có nguồn, người tham gia và thay đổi đương đại."
+  },
+  {
+    "title": "Giới hạn số khách và trải nghiệm",
+    "targets": [
+      "限流",
+      "承载",
+      "拥挤",
+      "预约",
+      "体验",
+      "损耗",
+      "分流",
+      "平衡"
+    ],
+    "pattern": "与其…不如…",
+    "explanation": "与其…不如… so lựa chọn theo mục tiêu bảo tồn cụ thể.",
+    "dialogue": [
+      {
+        "zh": "增加游客一定能改善体验吗？",
+        "py": "Zēngjiā yóukè yídìng néng gǎishàn tǐyàn ma?",
+        "vi": "Thêm khách chắc cải thiện trải nghiệm sao?"
+      },
+      {
+        "zh": "与其一味增加人数，不如先检查承载能力。",
+        "py": "Yǔqí yíwèi zēngjiā rénshù, bùrú xiān jiǎnchá chéngzài nénglì.",
+        "vi": "Thay vì chỉ tăng số người, hãy kiểm sức chứa trước."
+      },
+      {
+        "zh": "拥挤也会增加遗址损耗。",
+        "py": "Yōngjǐ yě huì zēngjiā yízhǐ sǔnhào.",
+        "vi": "Chen chúc còn tăng hao mòn di tích."
+      },
+      {
+        "zh": "分时预约可以先试行。",
+        "py": "Fēnshí yùyuē kěyǐ xiān shìxíng.",
+        "vi": "Có thể thử đặt hẹn theo khung giờ."
+      }
+    ],
+    "reading": {
+      "passage": "文化遗产既包含可观看的建筑和器物，也连接着仍在生活的人、技艺的传承方式与社区对自身历史的解释。旅游开发可以带来维护资源，却也可能改变居民使用空间的机会。保护若只保留外观而排除原有生活，容易把真实文化变成固定表演；反过来，拒绝任何变化也未必能解决修缮和传承的困难。可持续的安排需要让居民、传承者和访客理解彼此需求，明确收益如何用于维护、活动规模怎样受到承载条件限制，以及解释材料由谁参与撰写。评价不只看游客数量，还应看文化关系能否继续在当地生活中发展。一处虚构遗址在节日接待人数创新高，讲解却因人群拥挤频繁中断，地面维护压力也上升。管理者试行分时预约和周边分流，收入短期未明显增加，但参观者能听完讲解，维护人员也有固定检查间隙。评价因此从单一人数转向体验与保护条件。",
+      "questions": [
+        {
+          "prompt": "人数创新高为何未必代表成功？",
+          "options": [
+            "体验与维护条件同时恶化",
+            "游客从未听讲解",
+            "遗址不需要维护"
+          ],
+          "explanation": "Khách đông làm gián đoạn thuyết minh, tăng bảo trì."
+        },
+        {
+          "prompt": "试行后的改善体现在哪里？",
+          "options": [
+            "讲解完成度和检查间隙",
+            "所有收入立即翻倍",
+            "取消参观者预约"
+          ],
+          "explanation": "Có thể nghe trọn thuyết minh, có thời gian kiểm."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "先检查什么再增加人数？",
+      "options": [
+        "承载能力",
+        "广告点击",
+        "纪念品颜色"
+      ],
+      "explanation": "Hội thoại nêu sức chịu tải."
+    },
+    "speaking": "Báo cáo tham quan bằng số khách, trải nghiệm và hao mòn.",
+    "writingPrompt": "Viết đề xuất thử phân khung giờ và tiêu chí đánh giá."
+  },
+  {
+    "title": "Du lịch và phân chia lợi ích",
+    "targets": [
+      "收益",
+      "分配",
+      "维护",
+      "就业",
+      "租金",
+      "外流",
+      "受益",
+      "透明"
+    ],
+    "pattern": "若…则…",
+    "explanation": "若…则… giả định văn viết để chỉ hệ quả có điều kiện.",
+    "dialogue": [
+      {
+        "zh": "游客多了，居民都会受益吗？",
+        "py": "Yóukè duō le, jūmín dōu huì shòuyì ma?",
+        "vi": "Khách đông thì mọi cư dân đều được lợi sao?"
+      },
+      {
+        "zh": "若收益分配不清，则难以判断谁真正受益。",
+        "py": "Ruò shōuyì fēnpèi bù qīng, zé nányǐ pànduàn shuí zhēnzhèng shòuyì.",
+        "vi": "Nếu phân chia thu nhập chưa rõ thì khó biết ai thực được lợi."
+      },
+      {
+        "zh": "还要看租金和生活成本。",
+        "py": "Hái yào kàn zūjīn hé shēnghuó chéngběn.",
+        "vi": "Cũng cần xem giá thuê và chi phí sống."
+      },
+      {
+        "zh": "公开维护支出能帮助讨论。",
+        "py": "Gōngkāi wéihù zhīchū néng bāngzhù tǎolùn.",
+        "vi": "Công bố chi bảo trì giúp thảo luận."
+      }
+    ],
+    "reading": {
+      "passage": "文化遗产既包含可观看的建筑和器物，也连接着仍在生活的人、技艺的传承方式与社区对自身历史的解释。旅游开发可以带来维护资源，却也可能改变居民使用空间的机会。保护若只保留外观而排除原有生活，容易把真实文化变成固定表演；反过来，拒绝任何变化也未必能解决修缮和传承的困难。可持续的安排需要让居民、传承者和访客理解彼此需求，明确收益如何用于维护、活动规模怎样受到承载条件限制，以及解释材料由谁参与撰写。评价不只看游客数量，还应看文化关系能否继续在当地生活中发展。村落旅游带来新岗位，也推高了沿街房租。有店面的家庭获利较多，没有经营条件的住户却主要承担拥挤与成本上涨。村民讨论将部分公共活动收入用于巷道维护和公共设施，并公开收支。方案没有消除全部差异，但使受益与负担能够被具体讨论。",
+      "questions": [
+        {
+          "prompt": "为什么不能笼统说全村都受益？",
+          "options": [
+            "不同家庭获得收益与承担成本不同",
+            "旅游没有创造任何岗位",
+            "每户租金完全一样"
+          ],
+          "explanation": "Có nhà kinh doanh hưởng lợi, hộ khác chịu giá và đông."
+        },
+        {
+          "prompt": "公开收支主要帮助什么？",
+          "options": [
+            "讨论公共收益如何回应共同负担",
+            "保证所有家庭收入相同",
+            "让经营活动停止"
+          ],
+          "explanation": "Minh bạch để bàn phân bổ cho gánh chung."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "收益分配不清会怎样？",
+      "options": [
+        "难判断真正受益者",
+        "必然人人平等",
+        "自动降低生活成本"
+      ],
+      "explanation": "Lượt hai nêu khó xác định nhóm hưởng lợi."
+    },
+    "speaking": "Trình bày lợi ích và chi phí theo từng nhóm.",
+    "writingPrompt": "Viết nhận xét dự án du lịch có cơ chế công bố thu chi cộng đồng."
+  },
+  {
+    "title": "Kể lịch sử với nhiều tiếng nói",
+    "targets": [
+      "史料",
+      "记忆",
+      "口述",
+      "分歧",
+      "版本",
+      "展陈",
+      "核对",
+      "多元"
+    ],
+    "pattern": "既要…也要…",
+    "explanation": "既要…也要… hai yêu cầu cùng cần đáp ứng.",
+    "dialogue": [
+      {
+        "zh": "两位老人对历史说法不同。",
+        "py": "Liǎng wèi lǎorén duì lìshǐ shuōfǎ bùtóng.",
+        "vi": "Hai cụ kể lịch sử khác nhau."
+      },
+      {
+        "zh": "既要尊重口述记忆，也要核对现存史料。",
+        "py": "Jì yào zūnzhòng kǒushù jìyì, yě yào héduì xiàncún shǐliào.",
+        "vi": "Vừa tôn trọng ký ức kể miệng vừa đối chiếu sử liệu hiện có."
+      },
+      {
+        "zh": "无法确认的地方可以注明。",
+        "py": "Wúfǎ quèrèn de dìfang kěyǐ zhùmíng.",
+        "vi": "Chỗ chưa xác nhận có thể ghi rõ."
+      },
+      {
+        "zh": "不必为了故事整齐而删去分歧。",
+        "py": "Búbì wèile gùshi zhěngqí ér shānqù fēnqí.",
+        "vi": "Không cần vì chuyện gọn đẹp mà xóa bất đồng."
+      }
+    ],
+    "reading": {
+      "passage": "文化遗产既包含可观看的建筑和器物，也连接着仍在生活的人、技艺的传承方式与社区对自身历史的解释。旅游开发可以带来维护资源，却也可能改变居民使用空间的机会。保护若只保留外观而排除原有生活，容易把真实文化变成固定表演；反过来，拒绝任何变化也未必能解决修缮和传承的困难。可持续的安排需要让居民、传承者和访客理解彼此需求，明确收益如何用于维护、活动规模怎样受到承载条件限制，以及解释材料由谁参与撰写。评价不只看游客数量，还应看文化关系能否继续在当地生活中发展。社区展览准备介绍旧码头，一位居民记得工人先建仓库，另一位记得先修道路。策展者查阅地图和旧报，确认年份仍有缺口，于是在展签中分别呈现口述版本与可核实记录。展览没有给出虚假的完整时间线，却让访客看见地方记忆怎样与档案相互补充。",
+      "questions": [
+        {
+          "prompt": "策展者为什么保留不同版本？",
+          "options": [
+            "现有资料尚不能消除全部分歧",
+            "认为任何史料都不可信",
+            "希望制造没有依据的争议"
+          ],
+          "explanation": "Bản đồ báo cũ còn thiếu năm nên chưa thể chốt."
+        },
+        {
+          "prompt": "展览的价值体现在哪里？",
+          "options": [
+            "展示记忆与档案互相补充的过程",
+            "保证给出唯一完整时间线",
+            "只保留最动人的故事"
+          ],
+          "explanation": "Đoạn cuối nhấn quá trình đối chiếu."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "两种要求是什么？",
+      "options": [
+        "尊重口述并核对史料",
+        "只信口述",
+        "只删争议"
+      ],
+      "explanation": "Lượt hai既要…也要…。"
+    },
+    "speaking": "Giới thiệu hai phiên bản lịch sử cùng phần đã xác nhận.",
+    "writingPrompt": "Viết nhãn triển lãm phân biệt ký ức, hồ sơ và khoảng trống."
+  },
+  {
+    "title": "Mở đầu từ câu hỏi của người nghe",
+    "targets": [
+      "听众",
+      "背景",
+      "核心",
+      "结构",
+      "导入",
+      "重点",
+      "目的",
+      "衔接"
+    ],
+    "pattern": "之所以…是因为…",
+    "explanation": "之所以…是因为… giải thích lựa chọn cấu trúc bằng nhu cầu của người nghe.",
+    "dialogue": [
+      {
+        "zh": "开场要先介绍全部经历吗？",
+        "py": "Kāichǎng yào xiān jièshào quánbù jīnglì ma?",
+        "vi": "Mở đầu phải kể hết kinh nghiệm sao?"
+      },
+      {
+        "zh": "之所以先提问题，是因为听众需要知道报告的目的。",
+        "py": "Zhī suǒyǐ xiān tí wèntí, shì yīnwèi tīngzhòng xūyào zhīdào bàogào de mùdì.",
+        "vi": "Nêu vấn đề trước là vì người nghe cần biết mục đích báo cáo."
+      },
+      {
+        "zh": "背景只保留理解问题所必需的部分。",
+        "py": "Bèijǐng zhǐ bǎoliú lǐjiě wèntí suǒ bìxū de bùfen.",
+        "vi": "Bối cảnh chỉ giữ phần cần để hiểu vấn đề."
+      },
+      {
+        "zh": "再用一句话预告结构。",
+        "py": "Zài yòng yí jù huà yùgào jiégòu.",
+        "vi": "Rồi báo trước cấu trúc trong một câu."
+      }
+    ],
+    "reading": {
+      "passage": "专业表达的目标是帮助听众理解问题并作出适当回应，而不是尽可能展示说话者知道多少术语。报告应交代背景、核心发现、依据与限制，并让每一部分之间的关系清楚可见。视觉材料需要与口头说明分工：图表承载结构，讲解补充意义，不应迫使听众同时阅读密集段落和聆听另一套句子。回答问题时，可以先确认问题指向哪一个层面，再区分已知结论和需要补充核实的事项。清楚承认边界并提供后续路径，往往比临时编造一个完整答案更能建立信任。报告结束后，听众应知道最重要的信息是什么，以及下一步可以做什么。研究生原来用五分钟介绍个人经历，听众直到后半场才知道他要解决什么问题。修改后，他以为什么同一服务对不同人产生不同效果开场，接着说明将介绍观察、解释与改进三个部分。经历只在说明研究背景时简短出现，听众因此更容易判断每段内容的用途。",
+      "questions": [
+        {
+          "prompt": "开场修改改善了什么？",
+          "options": [
+            "使听众更早理解问题与结构",
+            "证明个人经历没有任何价值",
+            "增加更多背景细节"
+          ],
+          "explanation": "Mở mới đưa câu hỏi và ba phần ngay đầu."
+        },
+        {
+          "prompt": "经历应如何取舍？",
+          "options": [
+            "保留与理解研究背景有关的部分",
+            "必须全部删除",
+            "必须占据前半场"
+          ],
+          "explanation": "Đoạn chỉ rút ngắn và đặt đúng chỗ."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "为什么先提问题？",
+      "options": [
+        "让听众了解目的",
+        "延长个人介绍",
+        "隐藏结论"
+      ],
+      "explanation": "Lượt hai giải thích mục đích."
+    },
+    "speaking": "Trình bày mở đầu 60 giây có vấn đề, ý nghĩa, ba phần.",
+    "writingPrompt": "Viết lại lời mở đầu bỏ thông tin không giúp hiểu câu hỏi."
+  },
+  {
+    "title": "Thuyết minh đồ thị không đọc lại",
+    "targets": [
+      "图表",
+      "趋势",
+      "对照",
+      "单位",
+      "口径",
+      "突出",
+      "解读",
+      "配合"
+    ],
+    "pattern": "与…相比",
+    "explanation": "与…相比 so hai đối tượng có cùng tiêu chí và đơn vị.",
+    "dialogue": [
+      {
+        "zh": "要把图上每个数都念出来吗？",
+        "py": "Yào bǎ tú shàng měi ge shù dōu niàn chūlái ma?",
+        "vi": "Phải đọc từng số trên đồ thị sao?"
+      },
+      {
+        "zh": "与逐个念数相比，解释差异的含义更有帮助。",
+        "py": "Yǔ zhú ge niàn shù xiāngbǐ, jiěshì chāyì de hányì gèng yǒu bāngzhù.",
+        "vi": "So với đọc từng số, giải thích ý nghĩa khác biệt hữu ích hơn."
+      },
+      {
+        "zh": "先说明单位和比较范围。",
+        "py": "Xiān shuōmíng dānwèi hé bǐjiào fànwéi.",
+        "vi": "Trước nói đơn vị và phạm vi so sánh."
+      },
+      {
+        "zh": "再指出最值得注意的变化。",
+        "py": "Zài zhǐchū zuì zhíde zhùyì de biànhuà.",
+        "vi": "Rồi chỉ thay đổi đáng chú ý nhất."
+      }
+    ],
+    "reading": {
+      "passage": "专业表达的目标是帮助听众理解问题并作出适当回应，而不是尽可能展示说话者知道多少术语。报告应交代背景、核心发现、依据与限制，并让每一部分之间的关系清楚可见。视觉材料需要与口头说明分工：图表承载结构，讲解补充意义，不应迫使听众同时阅读密集段落和聆听另一套句子。回答问题时，可以先确认问题指向哪一个层面，再区分已知结论和需要补充核实的事项。清楚承认边界并提供后续路径，往往比临时编造一个完整答案更能建立信任。报告结束后，听众应知道最重要的信息是什么，以及下一步可以做什么。演示者把一张包含十二个月数据的表投到屏幕上，逐格朗读，听众难以抓住重点。下一次他保留完整表作为附录，主图只突出两个阶段，并说明变化发生在统计口径调整之后。因此他没有把折线的转折直接解释为行为改变，而是提醒听众先核对可比性。",
+      "questions": [
+        {
+          "prompt": "为什么不能直接解释为行为改变？",
+          "options": [
+            "统计口径在转折前后不同",
+            "图表没有任何数字",
+            "十二个月一定太长"
+          ],
+          "explanation": "Thay đổi cách thống kê ảnh hưởng so sánh."
+        },
+        {
+          "prompt": "附录与主图怎样分工？",
+          "options": [
+            "附录保留细节，主图突出结构",
+            "附录隐藏来源，主图删除单位",
+            "两者必须逐字重复"
+          ],
+          "explanation": "Dữ kiện đầy đủ ở phụ lục, đồ thị chính làm nổi hai giai đoạn."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "逐个念数之外更有帮助的是什么？",
+      "options": [
+        "解释差异含义",
+        "只放大字体",
+        "完全不说单位"
+      ],
+      "explanation": "Lượt hai so cách trình bày."
+    },
+    "speaking": "Thuyết minh đồ thị trong90giây có đơn vị, thay đổi và giới hạn.",
+    "writingPrompt": "Viết ghi chú người thuyết trình bổ sung ý nghĩa thay vì đọc từng ô."
+  },
+  {
+    "title": "Trả lời câu hỏi ngoài phạm vi",
+    "targets": [
+      "提问",
+      "澄清",
+      "范围",
+      "追问",
+      "坦诚",
+      "核实",
+      "后续",
+      "边界"
+    ],
+    "pattern": "就目前资料而言",
+    "explanation": "就目前资料而言 giới hạn trả lời trong dữ kiện hiện có.",
+    "dialogue": [
+      {
+        "zh": "有人问全国是否都一样。",
+        "py": "Yǒu rén wèn quánguó shìfǒu dōu yíyàng.",
+        "vi": "Có người hỏi cả nước có như vậy không."
+      },
+      {
+        "zh": "就目前资料而言，我们只能说明三个社区。",
+        "py": "Jiù mùqián zīliào éryán, wǒmen zhǐ néng shuōmíng sān ge shèqū.",
+        "vi": "Với dữ liệu hiện tại, ta chỉ nói được ba cộng đồng."
+      },
+      {
+        "zh": "我可以解释怎样扩大调查。",
+        "py": "Wǒ kěyǐ jiěshì zěnyàng kuòdà diàochá.",
+        "vi": "Tôi có thể giải thích cách mở khảo sát."
+      },
+      {
+        "zh": "不要临时补出没有依据的结论。",
+        "py": "Bú yào línshí bǔ chū méiyǒu yījù de jiélùn.",
+        "vi": "Đừng ứng biến kết luận thiếu căn cứ."
+      }
+    ],
+    "reading": {
+      "passage": "专业表达的目标是帮助听众理解问题并作出适当回应，而不是尽可能展示说话者知道多少术语。报告应交代背景、核心发现、依据与限制，并让每一部分之间的关系清楚可见。视觉材料需要与口头说明分工：图表承载结构，讲解补充意义，不应迫使听众同时阅读密集段落和聆听另一套句子。回答问题时，可以先确认问题指向哪一个层面，再区分已知结论和需要补充核实的事项。清楚承认边界并提供后续路径，往往比临时编造一个完整答案更能建立信任。报告结束后，听众应知道最重要的信息是什么，以及下一步可以做什么。听众询问研究能否预测未来十年的变化，报告者手里只有一年记录。他先说明现有资料适合描述已观察到的现象，不足以作长期预测，再列出若要研究趋势需要补充的连续记录和条件。回答没有满足一个确定数字的期待，却把问题转化为可以继续工作的方向。",
+      "questions": [
+        {
+          "prompt": "报告者没有直接给数字，是因为什么？",
+          "options": [
+            "现有一年资料不足以支持长期预测",
+            "故意回避所有问题",
+            "认为未来不能研究"
+          ],
+          "explanation": "Một năm ghi chép chưa đủ dự báo10năm."
+        },
+        {
+          "prompt": "列出补充资料的作用是什么？",
+          "options": [
+            "提供继续研究的路径",
+            "证明已有结果毫无价值",
+            "用术语代替所有回答"
+          ],
+          "explanation": "Nêu dữ kiện cần thu giúp tiếp tục nghiên cứu."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "当前范围能说明哪里？",
+      "options": [
+        "三个社区",
+        "全国所有地区",
+        "未来十年"
+      ],
+      "explanation": "Lượt hai giới hạn3cộng đồng."
+    },
+    "speaking": "Luyện trả lời điều chưa biết bằng phạm vi và bước tiếp.",
+    "writingPrompt": "Viết năm câu trả lời có ranh giới rõ và đề nghị kiểm tra sau."
+  },
+  {
+    "title": "Phản biện khi bị hiểu nhầm",
+    "targets": [
+      "误解",
+      "复述",
+      "澄清",
+      "立场",
+      "依据",
+      "对焦",
+      "礼貌",
+      "分歧"
+    ],
+    "pattern": "我所说的…并不是…",
+    "explanation": "我所说的…并不是… xác định lại khái niệm bị hiểu lệch trước phản biện.",
+    "dialogue": [
+      {
+        "zh": "听众以为你主张取消服务。",
+        "py": "Tīngzhòng yǐwéi nǐ zhǔzhāng qǔxiāo fúwù.",
+        "vi": "Người nghe tưởng anh muốn bỏ dịch vụ."
+      },
+      {
+        "zh": "我所说的调整并不是取消，而是改变开放时段。",
+        "py": "Wǒ suǒ shuō de tiáozhěng bìng bú shì qǔxiāo, ér shì gǎibiàn kāifàng shíduàn.",
+        "vi": "Điều tôi gọi điều chỉnh không là hủy mà đổi giờ mở."
+      },
+      {
+        "zh": "先确认我们讨论的是同一个方案。",
+        "py": "Xiān quèrèn wǒmen tǎolùn de shì tóng yí ge fāng'àn.",
+        "vi": "Trước xác nhận ta bàn cùng phương án."
+      },
+      {
+        "zh": "然后再解释理由与限制。",
+        "py": "Ránhòu zài jiěshì lǐyóu yǔ xiànzhì.",
+        "vi": "Sau đó giải thích lý do và giới hạn."
+      }
+    ],
+    "reading": {
+      "passage": "专业表达的目标是帮助听众理解问题并作出适当回应，而不是尽可能展示说话者知道多少术语。报告应交代背景、核心发现、依据与限制，并让每一部分之间的关系清楚可见。视觉材料需要与口头说明分工：图表承载结构，讲解补充意义，不应迫使听众同时阅读密集段落和聆听另一套句子。回答问题时，可以先确认问题指向哪一个层面，再区分已知结论和需要补充核实的事项。清楚承认边界并提供后续路径，往往比临时编造一个完整答案更能建立信任。报告结束后，听众应知道最重要的信息是什么，以及下一步可以做什么。报告提出把夜间服务从每天调整为需求较高的几个晚上，一位听众批评研究者不关心夜间使用者。报告者先复述对方担忧，再说明提议保留夜间服务，只调整时段；同时承认低需求日仍有人需要，并介绍替代预约。澄清没有把批评者视为敌人，而是把讨论重新对准方案实际内容。",
+      "questions": [
+        {
+          "prompt": "澄清的第一目标是什么？",
+          "options": [
+            "纠正对方案内容的误解",
+            "证明批评者不懂研究",
+            "否认任何人有夜间需要"
+          ],
+          "explanation": "Điều chỉnh khung giờ chứ không hủy dịch vụ."
+        },
+        {
+          "prompt": "承认低需求日仍有需要体现什么？",
+          "options": [
+            "回应方案的实际限制",
+            "放弃全部数据",
+            "保证替代预约无条件足够"
+          ],
+          "explanation": "Không dùng ít người làm lý do phủ nhận nhu cầu còn lại."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "调整在对话中是什么意思？",
+      "options": [
+        "改变开放时段",
+        "完全取消服务",
+        "拒绝一切解释"
+      ],
+      "explanation": "Lượt hai xác định lại."
+    },
+    "speaking": "Đóng vai tiếp nhận phản đối, nhắc lại và làm rõ đề xuất.",
+    "writingPrompt": "Viết đoạn trả lời có thừa nhận lo ngại và giới hạn phương án."
+  },
+  {
+    "title": "Kết thúc bằng quyết định khả thi",
+    "targets": [
+      "结尾",
+      "行动",
+      "优先",
+      "责任",
+      "时限",
+      "复查",
+      "总结",
+      "落地"
+    ],
+    "pattern": "下一步…",
+    "explanation": "下一步… báo chuyển từ phân tích sang hành động cụ thể.",
+    "dialogue": [
+      {
+        "zh": "结尾只说谢谢够吗？",
+        "py": "Jiéwěi zhǐ shuō xièxie gòu ma?",
+        "vi": "Kết chỉ nói cảm ơn đủ không?"
+      },
+      {
+        "zh": "下一步，我们先核实需求，再决定试行规模。",
+        "py": "Xià yí bù, wǒmen xiān héshí xūqiú, zài juédìng shìxíng guīmó.",
+        "vi": "Bước tiếp ta xác minh nhu cầu rồi quyết quy mô thử."
+      },
+      {
+        "zh": "谁负责，什么时候回复？",
+        "py": "Shuí fùzé, shénme shíhou huífù?",
+        "vi": "Ai phụ trách, lúc nào trả lời?"
+      },
+      {
+        "zh": "这些都应在结束前说明。",
+        "py": "Zhèxiē dōu yīng zài jiéshù qián shuōmíng.",
+        "vi": "Các điều này cần nói trước khi kết."
+      }
+    ],
+    "reading": {
+      "passage": "专业表达的目标是帮助听众理解问题并作出适当回应，而不是尽可能展示说话者知道多少术语。报告应交代背景、核心发现、依据与限制，并让每一部分之间的关系清楚可见。视觉材料需要与口头说明分工：图表承载结构，讲解补充意义，不应迫使听众同时阅读密集段落和聆听另一套句子。回答问题时，可以先确认问题指向哪一个层面，再区分已知结论和需要补充核实的事项。清楚承认边界并提供后续路径，往往比临时编造一个完整答案更能建立信任。报告结束后，听众应知道最重要的信息是什么，以及下一步可以做什么。项目汇报列出很多问题，结束时却没有说明需要听众决定什么。修改后，报告者只保留两个待确认事项，分别说明责任人、补充资料和回复日期，并把尚无足够依据的长期计划列为后续研究。结尾因此没有把所有愿望包装成承诺，而是使最先可以完成的行动变得明确。",
+      "questions": [
+        {
+          "prompt": "修改后的结尾突出什么？",
+          "options": [
+            "近期可完成的明确行动",
+            "所有长期愿望同时落实",
+            "没有责任人的口号"
+          ],
+          "explanation": "Hai việc có người, dữ kiện, hạn trả lời cụ thể."
+        },
+        {
+          "prompt": "长期计划为何列为后续研究？",
+          "options": [
+            "目前依据尚不充分",
+            "永远不应讨论长期目标",
+            "听众全部反对"
+          ],
+          "explanation": "Chưa đủ căn cứ nên chưa hứa thực hiện."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "对话中的第一步是什么？",
+      "options": [
+        "核实需求",
+        "立即扩大规模",
+        "省略负责人"
+      ],
+      "explanation": "Lượt hai nêu kiểm nhu cầu trước."
+    },
+    "speaking": "Kết một bài nói bằng ba câu: phát hiện, quyết định cần, bước tiếp.",
+    "writingPrompt": "Viết lời kết có trách nhiệm, hạn trả lời và điều chưa thể hứa."
+  },
+  {
+    "title": "Tự đánh giá bằng sản phẩm mới",
+    "targets": [
+      "自主",
+      "迁移",
+      "熟悉",
+      "回忆",
+      "样本",
+      "表现",
+      "反思",
+      "验证"
+    ],
+    "pattern": "并非…而是…",
+    "explanation": "并非…而是… thay thước đo cảm giác bằng biểu hiện thực tế.",
+    "dialogue": [
+      {
+        "zh": "看过课文觉得很熟，就是掌握了吗？",
+        "py": "Kàn guo kèwén juéde hěn shú, jiù shì zhǎngwò le ma?",
+        "vi": "Đọc thấy quen là nắm rồi sao?"
+      },
+      {
+        "zh": "掌握并非只是觉得熟悉，而是能在新任务中运用。",
+        "py": "Zhǎngwò bìngfēi zhǐ shì juéde shúxī, ér shì néng zài xīn rènwu zhōng yùnyòng.",
+        "vi": "Nắm không chỉ thấy quen mà là dùng được trong nhiệm vụ mới."
+      },
+      {
+        "zh": "我试着不看原文讲一遍。",
+        "py": "Wǒ shì zhe bú kàn yuánwén jiǎng yí biàn.",
+        "vi": "Tôi thử không nhìn bản gốc kể lại."
+      },
+      {
+        "zh": "再用新主题检验同样的表达。",
+        "py": "Zài yòng xīn zhǔtí jiǎnyàn tóngyàng de biǎodá.",
+        "vi": "Rồi dùng chủ đề mới kiểm cùng cách diễn đạt."
+      }
+    ],
+    "reading": {
+      "passage": "语言学习的自主性并不意味着独自完成一切，而是能够说明目标、选择材料、检查表现并主动寻找合适反馈。高级阶段的困难常不再只是认识多少词，而在于能否在陌生情境中准确理解关系、组织连贯表达和调整语气。复习应包含主动回忆与迁移运用，不能只凭再次阅读时的熟悉感判断掌握。保留不同时间的录音和写作样本，可以帮助区分偶然波动与持续变化。计划也需要给休息、返工和求助留下空间：当证据显示方法无效时，调整路径并不是失败。学习结束的标志不应只是一张完成表，而应是能够在新的任务中更独立地理解、表达与自我修正。学习者反复读一篇文章，几乎能预测下一句，却在解释另一篇相近主题时停顿很多。他把复习改为先关掉原文复述，再更换例子表达同一种因果关系。错误数量短期增加，但错误开始暴露真正需要练习的部分，而不再被熟悉的文字遮住。",
+      "questions": [
+        {
+          "prompt": "为什么错误增加未必是退步？",
+          "options": [
+            "新任务暴露了原先被熟悉感掩盖的问题",
+            "学习者已经忘记全部知识",
+            "复述不需要理解内容"
+          ],
+          "explanation": "Đổi nhiệm vụ lộ điểm yếu trước bị văn quen che."
+        },
+        {
+          "prompt": "新方法检验什么？",
+          "options": [
+            "能否迁移同一种表达关系",
+            "能否记住文章版式",
+            "能否预测每个标点"
+          ],
+          "explanation": "Dùng ví dụ mới diễn đạt cùng quan hệ nhân quả."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "怎样检验熟悉感之外的掌握？",
+      "options": [
+        "在新任务中运用",
+        "继续只看原文",
+        "只数阅读次数"
+      ],
+      "explanation": "Lượt hai dùng nhiệm vụ mới."
+    },
+    "speaking": "Không nhìn bài, tóm tắt rồi đổi tình huống dùng lại mẫu câu.",
+    "writingPrompt": "Viết tự đánh giá dựa hai sản phẩm mới, chỉ ra lỗi cụ thể cần luyện."
+  },
+  {
+    "title": "Sổ lỗi gắn nguyên nhân",
+    "targets": [
+      "误差",
+      "归类",
+      "根源",
+      "纠正",
+      "复现",
+      "反馈",
+      "模式",
+      "优先"
+    ],
+    "pattern": "与其…不如…",
+    "explanation": "与其…不如… ưu tiên sửa mẫu lỗi có thể tái diễn thay việc thu thập.",
+    "dialogue": [
+      {
+        "zh": "错题已经记满一本了。",
+        "py": "Cuòtí yǐjīng jì mǎn yì běn le.",
+        "vi": "Tôi ghi sai đầy một cuốn rồi."
+      },
+      {
+        "zh": "与其继续堆积记录，不如先找反复出现的模式。",
+        "py": "Yǔqí jìxù duījī jìlù, bùrú xiān zhǎo fǎnfù chūxiàn de móshì.",
+        "vi": "Thay vì chất thêm ghi chép, hãy tìm mẫu lỗi lặp trước."
+      },
+      {
+        "zh": "我常把转折关系听成因果。",
+        "py": "Wǒ cháng bǎ zhuǎnzhé guānxì tīng chéng yīnguǒ.",
+        "vi": "Tôi hay nghe nhầm chuyển ý thành nhân quả."
+      },
+      {
+        "zh": "那就集中练习连接词和语气。",
+        "py": "Nà jiù jízhōng liànxí liánjiēcí hé yǔqì.",
+        "vi": "Vậy tập trung từ nối và ngữ khí."
+      }
+    ],
+    "reading": {
+      "passage": "语言学习的自主性并不意味着独自完成一切，而是能够说明目标、选择材料、检查表现并主动寻找合适反馈。高级阶段的困难常不再只是认识多少词，而在于能否在陌生情境中准确理解关系、组织连贯表达和调整语气。复习应包含主动回忆与迁移运用，不能只凭再次阅读时的熟悉感判断掌握。保留不同时间的录音和写作样本，可以帮助区分偶然波动与持续变化。计划也需要给休息、返工和求助留下空间：当证据显示方法无效时，调整路径并不是失败。学习结束的标志不应只是一张完成表，而应是能够在新的任务中更独立地理解、表达与自我修正。一名学习者把每道错题抄进笔记，却很少回看。整理后发现，多数听力错误集中在说话者先赞同后保留的结构。他不再按日期堆放题目，而是按转折、让步、范围限制分类，每类用陌生材料再测一次。笔记的价值由记录数量转向能否改变下一次理解。",
+      "questions": [
+        {
+          "prompt": "整理后的关键发现是什么？",
+          "options": [
+            "错误集中在特定表达关系",
+            "所有错误都由生词造成",
+            "题目日期完全无用"
+          ],
+          "explanation": "听力常错在先赞同后保留结构."
+        },
+        {
+          "prompt": "分类后为什么用陌生材料？",
+          "options": [
+            "检验修正是否能够迁移",
+            "避免任何重复结构",
+            "只增加笔记页数"
+          ],
+          "explanation": "Mới cùng loại giúp kiểm kỹ năng thay nhớ đáp án."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "说话者常混淆什么？",
+      "options": [
+        "转折与因果",
+        "日期与地点",
+        "声调与字体"
+      ],
+      "explanation": "Lượt ba nói nhầm chuyển ý với nhân quả."
+    },
+    "speaking": "Giải thích một mẫu lỗi và kế hoạch kiểm bằng tư liệu mới.",
+    "writingPrompt": "Viết sổ lỗi gồm biểu hiện, nguyên nhân giả định, bài sửa và lần kiểm lại."
+  },
+  {
+    "title": "Xin phản hồi có trọng tâm",
+    "targets": [
+      "反馈",
+      "重点",
+      "请求",
+      "具体",
+      "取舍",
+      "修改",
+      "轮次",
+      "负担"
+    ],
+    "pattern": "只要…就…",
+    "explanation": "只要…就… chọn điều kiện khả thi để nhận phản hồi có ích.",
+    "dialogue": [
+      {
+        "zh": "请老师把所有问题都改掉好吗？",
+        "py": "Qǐng lǎoshī bǎ suǒyǒu wèntí dōu gǎi diào hǎo ma?",
+        "vi": "Nhờ giáo viên sửa mọi vấn đề có tốt không?"
+      },
+      {
+        "zh": "只要先明确一个重点，就能得到更有针对性的反馈。",
+        "py": "Zhǐyào xiān míngquè yí ge zhòngdiǎn, jiù néng dédào gèng yǒu zhēnduìxìng de fǎnkuì.",
+        "vi": "Chỉ cần rõ một trọng tâm trước thì nhận phản hồi có đích hơn."
+      },
+      {
+        "zh": "这次我想检查论点是否连贯。",
+        "py": "Zhè cì wǒ xiǎng jiǎnchá lùndiǎn shìfǒu liánguàn.",
+        "vi": "Lần này tôi muốn kiểm lập luận có liền mạch không."
+      },
+      {
+        "zh": "下一轮再处理用词细节。",
+        "py": "Xià yì lún zài chǔlǐ yòngcí xìjié.",
+        "vi": "Vòng sau mới xử lý chi tiết từ dùng."
+      }
+    ],
+    "reading": {
+      "passage": "语言学习的自主性并不意味着独自完成一切，而是能够说明目标、选择材料、检查表现并主动寻找合适反馈。高级阶段的困难常不再只是认识多少词，而在于能否在陌生情境中准确理解关系、组织连贯表达和调整语气。复习应包含主动回忆与迁移运用，不能只凭再次阅读时的熟悉感判断掌握。保留不同时间的录音和写作样本，可以帮助区分偶然波动与持续变化。计划也需要给休息、返工和求助留下空间：当证据显示方法无效时，调整路径并不是失败。学习结束的标志不应只是一张完成表，而应是能够在新的任务中更独立地理解、表达与自我修正。学习者把长文发给同伴，只说帮我看看，得到的意见零散且难以落实。后来他先说明目标是让不熟悉主题的读者理解论点，请同伴标出逻辑跳跃处。修改完结构后，再请求检查语气与搭配。分轮反馈没有降低要求，而是让每轮修改可以看出实际效果。",
+      "questions": [
+        {
+          "prompt": "第一次反馈为何难落实？",
+          "options": [
+            "请求没有明确评价重点",
+            "同伴完全不懂中文",
+            "文章没有任何结构"
+          ],
+          "explanation": "帮我看看 quá rộng làm nhận xét rời rạc."
+        },
+        {
+          "prompt": "分轮反馈有什么好处？",
+          "options": [
+            "使每轮修改目标和效果更清楚",
+            "永远不处理用词问题",
+            "让同伴承担全部写作"
+          ],
+          "explanation": "Tách cấu trúc và ngữ khí giúp đánh giá từng vòng."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "这轮优先检查什么？",
+      "options": [
+        "论点连贯性",
+        "全部标点颜色",
+        "所有词汇字数"
+      ],
+      "explanation": "Lượt ba nêu tính liền mạch lập luận."
+    },
+    "speaking": "Luyện yêu cầu phản hồi cụ thể và xác nhận điều cần xem.",
+    "writingPrompt": "Viết thư nhờ góp ý nêu người đọc, mục tiêu và hai câu hỏi trọng tâm."
+  },
+  {
+    "title": "Lịch học có khoảng sửa và nghỉ",
+    "targets": [
+      "节奏",
+      "休息",
+      "返工",
+      "调整",
+      "恢复",
+      "持续",
+      "弹性",
+      "负荷"
+    ],
+    "pattern": "倘若…便…",
+    "explanation": "倘若…便… đặt giả định và hành động điều chỉnh phù hợp.",
+    "dialogue": [
+      {
+        "zh": "每天任务都排满才有效吗？",
+        "py": "Měitiān rènwu dōu pái mǎn cái yǒuxiào ma?",
+        "vi": "Ngày nào xếp kín mới hiệu quả sao?"
+      },
+      {
+        "zh": "倘若没有返工时间，错误便容易持续累积。",
+        "py": "Tǎngruò méiyǒu fǎngōng shíjiān, cuòwù biàn róngyì chíxù lěijī.",
+        "vi": "Nếu không có giờ làm lại thì lỗi dễ tích lũy liên tục."
+      },
+      {
+        "zh": "我每周留一天重做薄弱任务。",
+        "py": "Wǒ měi zhōu liú yì tiān chóngzuò bóruò rènwu.",
+        "vi": "Mỗi tuần tôi chừa một ngày làm lại nhiệm vụ yếu."
+      },
+      {
+        "zh": "也要根据状态调整负荷。",
+        "py": "Yě yào gēnjù zhuàngtài tiáozhěng fùhè.",
+        "vi": "Cũng cần điều chỉnh tải theo trạng thái."
+      }
+    ],
+    "reading": {
+      "passage": "语言学习的自主性并不意味着独自完成一切，而是能够说明目标、选择材料、检查表现并主动寻找合适反馈。高级阶段的困难常不再只是认识多少词，而在于能否在陌生情境中准确理解关系、组织连贯表达和调整语气。复习应包含主动回忆与迁移运用，不能只凭再次阅读时的熟悉感判断掌握。保留不同时间的录音和写作样本，可以帮助区分偶然波动与持续变化。计划也需要给休息、返工和求助留下空间：当证据显示方法无效时，调整路径并不是失败。学习结束的标志不应只是一张完成表，而应是能够在新的任务中更独立地理解、表达与自我修正。一名学习者连续完成新课，却没有时间修改旧作文。月底他发现同类错误始终保留。新计划减少每天新内容，加入短复习、每周返工和适当休息。进度表上的完成速度变慢，但修订后的作品开始显示更稳定的衔接。这说明安排弹性并非放弃目标，而是把纠错过程纳入目标。",
+      "questions": [
+        {
+          "prompt": "原计划忽略了什么？",
+          "options": [
+            "修改旧任务与纠错所需时间",
+            "新课数量",
+            "月底日期"
+          ],
+          "explanation": "Hoàn thành bài mới nhưng không sửa bài cũ."
+        },
+        {
+          "prompt": "完成速度变慢为何仍可能有价值？",
+          "options": [
+            "实际作品的稳定性开始改善",
+            "学习目标已经取消",
+            "所有错误自动消失"
+          ],
+          "explanation": "Sản phẩm sửa liên kết ổn định hơn."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "没有返工时间会有什么风险？",
+      "options": [
+        "错误持续累积",
+        "所有任务自动变好",
+        "不需要复习"
+      ],
+      "explanation": "Lượt hai nêu tích lỗi."
+    },
+    "speaking": "Giới thiệu lịch tuần có học mới, sửa lại và nghỉ hợp lý.",
+    "writingPrompt": "Viết điều chỉnh lịch dựa bằng chứng sản phẩm thay vì chỉ số bài xong."
+  },
+  {
+    "title": "Kế hoạch sau khóa học",
+    "targets": [
+      "维持",
+      "长期",
+      "自评",
+      "实际",
+      "交流",
+      "规划",
+      "成果",
+      "延续"
+    ],
+    "pattern": "只有…才…",
+    "explanation": "只有…才… nêu điều kiện cần để duy trì năng lực qua sử dụng thực tế.",
+    "dialogue": [
+      {
+        "zh": "学完课程以后怎样保持水平？",
+        "py": "Xué wán kèchéng yǐhòu zěnyàng bǎochí shuǐpíng?",
+        "vi": "Hết khóa làm sao giữ trình độ?"
+      },
+      {
+        "zh": "只有持续理解和表达，所学内容才可能保持活跃。",
+        "py": "Zhǐyǒu chíxù lǐjiě hé biǎodá, suǒ xué nèiróng cái kěnéng bǎochí huóyuè.",
+        "vi": "Chỉ khi tiếp tục hiểu và biểu đạt, kiến thức mới có thể giữ hoạt động."
+      },
+      {
+        "zh": "我每月选择一个真实主题。",
+        "py": "Wǒ měi yuè xuǎnzé yí ge zhēnshí zhǔtí.",
+        "vi": "Mỗi tháng tôi chọn một chủ đề thực."
+      },
+      {
+        "zh": "用阅读、访谈和写作留下可比较的成果。",
+        "py": "Yòng yuèdú, fǎngtán hé xiězuò liú xià kě bǐjiào de chéngguǒ.",
+        "vi": "Qua đọc, phỏng vấn và viết giữ sản phẩm để so."
+      }
+    ],
+    "reading": {
+      "passage": "语言学习的自主性并不意味着独自完成一切，而是能够说明目标、选择材料、检查表现并主动寻找合适反馈。高级阶段的困难常不再只是认识多少词，而在于能否在陌生情境中准确理解关系、组织连贯表达和调整语气。复习应包含主动回忆与迁移运用，不能只凭再次阅读时的熟悉感判断掌握。保留不同时间的录音和写作样本，可以帮助区分偶然波动与持续变化。计划也需要给休息、返工和求助留下空间：当证据显示方法无效时，调整路径并不是失败。学习结束的标志不应只是一张完成表，而应是能够在新的任务中更独立地理解、表达与自我修正。课程结束后，学习者不再只重复旧题，而是每月围绕一个真实议题阅读两种观点，录一段口头比较，再写简短总结。他保留首稿和修改稿，每三个月请同伴听读一次。计划没有保证任何证书结果，却把维持能力转化为可持续、有反馈、能够检查的日常任务。",
+      "questions": [
+        {
+          "prompt": "计划为什么选择真实议题与两种观点？",
+          "options": [
+            "练习在新情境中理解和比较",
+            "只为了增加旧题数量",
+            "避免接触不同意见"
+          ],
+          "explanation": "So sánh hai góc nhìn về một vấn đề thực tế giúp kiểm tra khả năng vận dụng vào tình huống mới."
+        },
+        {
+          "prompt": "保留首稿和修改稿有什么用？",
+          "options": [
+            "观察修改过程与长期变化",
+            "证明首稿永远错误",
+            "让学习者不再需要反馈"
+          ],
+          "explanation": "Sản phẩm ở các giai đoạn giúp xem thay đổi."
+        }
+      ]
+    },
+    "listening": {
+      "prompt": "维持活跃所需条件是什么？",
+      "options": [
+        "持续理解与表达",
+        "只保存完成表",
+        "只重复旧分数"
+      ],
+      "explanation": "Lượt hai nêu sử dụng tiếp."
+    },
+    "speaking": "Trình bày dự án học ba tháng có nguồn, sản phẩm và phản hồi.",
+    "writingPrompt": "Viết cam kết học sau khóa có nhiệm vụ khả thi và mốc tự đánh giá."
+  }
+]
