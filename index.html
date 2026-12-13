@@ -213,6 +213,12 @@
 
     .quiz-q{padding:14px;border:1px solid rgba(255,255,255,.8);border-radius:14px;margin:12px 0;background:rgba(255,255,255,.6);box-shadow:0 4px 0 rgba(31,122,85,.10),0 8px 14px rgba(31,122,85,.08)}
     .quiz-q label{display:block;margin:9px 0;font-size:13px;cursor:pointer}
+    .quiz-listen{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0 16px}
+    .quiz-listen .btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 18px;font-size:16px;background:#12633f;color:white;box-shadow:none}
+    .quiz-listen .btn::before{content:"";border:solid transparent;border-width:8px 0 8px 13px;border-left-color:currentColor}
+    .quiz-listen .btn.playing::before{width:5px;height:16px;border-width:0 4px;border-color:currentColor}
+    .quiz-listen audio{width:min(100%,340px);height:44px}
+    .quiz-listen span{font-size:14px;color:#264d3a}
     .study-tools{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:14px 0 20px}
     .study-tools>div{flex:1;min-width:160px}.study-tools .btn{margin-bottom:4px}
     .study-list{padding-left:22px;margin:8px 0;line-height:1.8;font-size:13px}
@@ -364,7 +370,7 @@
 
     <section class="view" id="view-quiz">
       <div class="section-head" style="margin-top:0"><div><h3>Kiểm tra kiến thức</h3><small class="muted">Nghe, đọc và viết theo nội dung khóa học</small></div></div>
-      <div class="panel"><div class="study-tools"><div><label class="label" for="quizSource">Phạm vi kiểm tra</label><select class="field" id="quizSource" onchange="changeQuizSource()"><option value="lesson">Bài đang chọn</option><option value="cumulative">Tích lũy từ bài đã học và bài ôn</option><option value="mock">Đề cuối khóa</option></select></div><div><label class="label" for="quizDay">Bài học</label><select class="field" id="quizDay" onchange="setStudyDay(this.value)"></select></div><div id="mockDayBox" hidden><label class="label" for="mockDay">Chọn đề mô phỏng</label><select class="field" id="mockDay" onchange="changeQuizSource()"></select></div><button class="btn ghost small" onclick="renderQuiz(true)">Làm lại bộ câu hỏi</button></div><p class="muted" id="quizScope"></p><p id="quizTimer" role="timer" aria-label="Thời gian còn lại" hidden></p><p class="muted">Câu nghe dùng giọng đọc của trình duyệt. Đọc lại câu hỏi bằng nút nghe; lời đọc và giải thích sẽ hiện sau khi nộp. Đề mô phỏng HSK2 có 55 phút, HSK3 có 78 phút, HSK4 có 80 phút, HSK5 có 105 phút và HSK6 có 120 phút kể từ khi bấm Bắt đầu đề; hết giờ tự chấm, câu chưa trả lời tính sai. Bài viết mở chỉ hiện trong lượt làm để tự đối chiếu, không tính vào điểm tự động. Đây là bài luyện tập, không phải đề thi chính thức.</p><button class="btn" id="quizStart" onclick="startQuiz()" hidden>Bắt đầu đề</button><div id="quizQuestions"></div><button class="btn" id="quizSubmit" onclick="submitQuiz()">Nộp bài và chấm điểm</button><div id="quizResult" style="margin-top:16px" aria-live="polite"></div></div>
+      <div class="panel"><div class="study-tools"><div><label class="label" for="quizSource">Phạm vi kiểm tra</label><select class="field" id="quizSource" onchange="changeQuizSource()"><option value="lesson">Bài đang chọn</option><option value="cumulative">Tích lũy từ bài đã học và bài ôn</option><option value="mock">Đề cuối khóa</option></select></div><div><label class="label" for="quizDay">Bài học</label><select class="field" id="quizDay" onchange="setStudyDay(this.value)"></select></div><div id="mockDayBox" hidden><label class="label" for="mockDay">Chọn đề mô phỏng</label><select class="field" id="mockDay" onchange="changeQuizSource()"></select></div><button class="btn ghost small" onclick="renderQuiz(true)">Làm lại bộ câu hỏi</button></div><p class="muted" id="quizScope"></p><p id="quizTimer" role="timer" aria-label="Thời gian còn lại" hidden></p><p class="muted">Bấm Nghe câu ngay dưới câu hỏi rồi chọn đáp án. Lời đọc và giải thích sẽ hiện sau khi nộp. Đề mô phỏng HSK2 có 55 phút, HSK3 có 78 phút, HSK4 có 80 phút, HSK5 có 105 phút và HSK6 có 120 phút kể từ khi bấm Bắt đầu đề; hết giờ tự chấm, câu chưa trả lời tính sai. Bài viết mở chỉ hiện trong lượt làm để tự đối chiếu, không tính vào điểm tự động. Đây là bài luyện tập, không phải đề thi chính thức.</p><button class="btn" id="quizStart" onclick="startQuiz()" hidden>Bắt đầu đề</button><div id="quizQuestions"></div><button class="btn" id="quizSubmit" onclick="submitQuiz()">Nộp bài và chấm điểm</button><div id="quizResult" style="margin-top:16px" aria-live="polite"></div></div>
     </section>
 
     <section class="view" id="view-progress">
@@ -575,6 +581,7 @@ function renderMiniDays(){
   $('miniDays').innerHTML=DATA.curriculum.map(c=>`<div class="day ${done.includes(c.day)?'done':''} ${c.day===currentDay?'current':''}" onclick="openLesson(${c.day})"><b>${c.day}${done.includes(c.day)?' ✓':''}</b></div>`).join('')||'<div class="empty" style="grid-column:1/-1">Chưa có bài học.</div>';
 }
 function showView(name){
+  if(name!=='quiz')stopQuizAudio();
   if(name==='quiz')renderQuiz();
   if(name==='flashcards')renderFlashcard();
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
@@ -769,6 +776,7 @@ function renderQuiz(force){
   const key=[DATA.courseId,currentDay,source,source==='mock'?$('mockDay').value:'',completedDays].join('|');
   if(!force&&quizState&&quizState.key===key)return;
   if(quizState&&quizState.saving)return;
+  stopQuizAudio();
   stopQuizTimer();
   const built=Learning.buildQuiz({curriculum:DATA.curriculum,progress:DATA.progress,day:currentDay,courseId:DATA.courseId,source,mockDay:Number($('mockDay').value)});
   quizState={...built,key,saving:false,saved:false,submitted:false};
@@ -780,7 +788,7 @@ function renderQuiz(force){
   const parts=[counts.listening.total+' nghe',counts.reading.total+' đọc'];
   if(writingTotal)parts.push(writingTotal+' viết');
   $('quizScope').textContent=`${curCourse().name} · ngày ${built.day} · ${built.questions.length} câu (${parts.join(', ')}).${openWriting?' '+openWriting+' đoạn văn tự đánh giá; '+assessment.total+' câu chấm tự động.':''}`;
-  $('quizQuestions').innerHTML=built.questions.length?built.questions.map((q,i)=>`<div class="quiz-q"><fieldset><legend>Câu ${i+1} · ${q.kind==='writing'?'Viết':q.kind==='listening'?'Nghe':'Đọc'}. ${esc(q.prompt)}</legend>${q.kind==='listening'?`<button class="btn light small" type="button" onclick="playQuizAudio(${i})" aria-label="Nghe câu ${i+1}">Nghe câu ${i+1}</button>`:''}${q.input?quizInput(q,i):q.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</fieldset></div>`).join(''):'<div class="empty">Phạm vi này chưa đủ câu hỏi. Hãy chọn một bài có nội dung hoặc thêm ít nhất hai từ có nghĩa khác nhau vào bài học.</div>';
+  $('quizQuestions').innerHTML=built.questions.length?built.questions.map((q,i)=>`<div class="quiz-q"><fieldset><legend>Câu ${i+1} · ${q.kind==='writing'?'Viết':q.kind==='listening'?'Nghe':'Đọc'}. ${esc(q.prompt)}</legend>${q.kind==='listening'?listenControls(q,i):''}${q.input?quizInput(q,i):q.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</fieldset></div>`).join(''):'<div class="empty">Phạm vi này chưa đủ câu hỏi. Hãy chọn một bài có nội dung hoặc thêm ít nhất hai từ có nghĩa khác nhau vào bài học.</div>';
   $('quizQuestions').hidden=!!built.timeLimitSeconds&&built.courseId==='hsk6-180';
   $('quizStart').hidden=!built.timeLimitSeconds;
   $('quizStart').textContent=built.timeLimitSeconds?'Bắt đầu đề · '+Math.round(built.timeLimitSeconds/60)+' phút':'Bắt đầu đề';
@@ -788,8 +796,83 @@ function renderQuiz(force){
   $('quizTimer').textContent=built.timeLimitSeconds?'Chưa bắt đầu · '+Math.round(built.timeLimitSeconds/60)+' phút':'';
   if(built.timeLimitSeconds)document.querySelectorAll('#quizQuestions input, #quizQuestions textarea').forEach(input=>input.disabled=true);
 }
-function playQuizAudio(index){
-  const q=quizState&&quizState.questions[index];if(q&&q.kind==='listening')speakText(q.audio);
+// Match the content-based filenames generated by scripts/build-hsk6-audio.ps1.
+function quizClip(text){
+  let hash=2166136261;
+  for(let i=0;i<text.length;i++)hash=Math.imul(hash^text.charCodeAt(i),16777619);
+  return (hash>>>0).toString(16).padStart(8,'0')+'.mp3';
+}
+function listenControls(q,i){
+  const clip=quizState.courseId==='hsk6-180'
+    ? `<audio id="clip${i}" controls preload="none" aria-label="Bản nghe câu ${i+1}" src="https://huynhcokho.github.io/Chinese/assets/audio/hsk6/${quizClip(q.audio)}" onplay="clipStarted(${i})" onpause="clipPaused(${i})" onended="clipPaused(${i})" onerror="clipFailed(${i})"></audio>`:'';
+  return `<div class="quiz-listen"><button class="btn" type="button" id="listen${i}" onclick="playQuizAudio(${i})">Nghe câu ${i+1}</button>${clip}<span role="status" id="listenStatus${i}"></span></div>`;
+}
+let activeSound=null;
+function soundLabel(i,playing,label){
+  const button=$('listen'+i);
+  if(!button)return;
+  button.classList.toggle('playing',playing);
+  button.textContent=label+' '+(i+1);
+}
+function stopQuizAudio(){
+  if(!activeSound)return;
+  const {i,player}=activeSound;
+  activeSound=null;
+  if(player)player.pause();
+  else window.speechSynthesis.cancel();
+  soundLabel(i,false,player&&!player.ended?'Nghe tiếp câu':'Nghe lại câu');
+}
+function clipStarted(i){
+  const player=$('clip'+i);
+  if(activeSound?.player!==player)stopQuizAudio();
+  activeSound={i,player};
+  soundLabel(i,true,'Tạm dừng câu');
+  $('listenStatus'+i).textContent='';
+}
+function clipPaused(i){
+  const player=$('clip'+i);
+  if(!player||!player.paused)return;
+  if(activeSound?.player===player)activeSound=null;
+  soundLabel(i,false,player.ended?'Nghe lại câu':'Nghe tiếp câu');
+}
+function clipFailed(i){
+  const player=$('clip'+i);
+  if(!player||player.hidden)return;
+  player.hidden=true;
+  if(activeSound?.player===player)activeSound=null;
+  soundLabel(i,false,'Nghe câu');
+  $('listenStatus'+i).textContent='Không tải được MP3. Bấm Nghe để dùng giọng đọc trên thiết bị.';
+}
+function playQuizAudio(i){
+  const q=quizState?.questions[i];
+  if(q?.kind!=='listening')return;
+  if(activeSound?.i===i){stopQuizAudio();return}
+  stopQuizAudio();
+  const player=$('clip'+i),status=$('listenStatus'+i);
+  if(player&&!player.hidden){
+    status.textContent='Đang tải âm thanh…';
+    player.play().catch(error=>{
+      if(error.name!=='AbortError'&&player===$('clip'+i))clipFailed(i);
+    });
+    return;
+  }
+  const synth=window.speechSynthesis;
+  if(!synth||!window.SpeechSynthesisUtterance){status.textContent='Thiết bị chưa hỗ trợ giọng đọc tiếng Trung.';return}
+  const speech=new window.SpeechSynthesisUtterance(q.audio);
+  speech.lang='zh-CN';speech.rate=.85;
+  const voice=synth.getVoices().find(v=>/^zh[-_]CN/i.test(v.lang));
+  if(voice)speech.voice=voice;
+  synth.cancel();
+  activeSound={i,speech};
+  soundLabel(i,true,'Dừng câu');
+  status.textContent='Giọng đọc trên thiết bị';
+  speech.onend=speech.onerror=e=>{
+    if(activeSound?.speech!==speech)return;
+    activeSound=null;
+    soundLabel(i,false,'Nghe lại câu');
+    status.textContent=e.error?'Không phát được. Kiểm tra giọng tiếng Trung trên thiết bị.':'';
+  };
+  synth.speak(speech);
 }
 function quizReview(state,answers,grade){
   const sections=grade.sections;
@@ -805,7 +888,7 @@ function submitQuiz(expired){
   const answers=state.answers||state.questions.map((q,i)=>{if(q.input)return $('quizAnswer'+i).value;const a=document.querySelector(`input[name="q${i}"]:checked`);return a?Number(a.value):null});
   const grade=Learning.gradeQuiz(state.questions,answers);
   if(!grade.total||(!grade.complete&&!expired&&!state.timedOut)){toast(state.questions.length?'Hãy trả lời đủ '+state.questions.length+' câu; câu điền nhập một chữ Hán, câu viết nhập câu tiếng Trung (tối đa 500 ký tự), đoạn văn tối đa 2.000 ký tự.':'Chưa có câu hỏi để nộp.');return}
-  state.timedOut=state.timedOut||expired===true;stopQuizTimer();
+  state.timedOut=state.timedOut||expired===true;stopQuizTimer();stopQuizAudio();
   state.answers=answers;state.submitted=true;state.saving=true;
   $('quizSubmit').disabled=true;$('quizSubmit').textContent='Đang lưu kết quả...';
   document.querySelectorAll('#quizQuestions input, #quizQuestions textarea').forEach(input=>input.disabled=true);

@@ -217,3 +217,19 @@ test('HSK4 submits open writing separately from automatic marks and recognizes i
   assert.match(h.element('practiceFeedback').textContent,/cần tự đối chiếu/);
   assert.doesNotMatch(h.element('practiceFeedback').textContent,/Chính xác/);
 });
+test('HSK6 listening prompts resolve to real clips without showing the transcript',()=>{
+  const h=harness(),course=require('../data/hsk6-180.json');
+  h.setData({...data(),courseId:course.course.id,courses:[course.course],curriculum:course.lessons});
+  h.eval('currentDay=1;renderQuiz()');
+  const markup=h.element('quizQuestions').innerHTML;
+  assert.match(markup,/Nghe câu 1/);
+  assert.ok(!markup.includes(course.lessons[0].content.quiz[0].audio));
+  const seen=new Map();
+  for(const lesson of course.lessons)for(const q of lesson.content.quiz.filter(q=>q.kind==='listening')){
+    const filename=h.context.quizClip(q.audio);
+    assert.match(filename,/^[a-f0-9]{8}\.mp3$/);
+    if(seen.has(filename))assert.equal(seen.get(filename),q.audio);
+    seen.set(filename,q.audio);
+    assert.ok(fs.statSync(path.join(root,'assets/audio/hsk6',filename)).size>1024);
+  }
+});
