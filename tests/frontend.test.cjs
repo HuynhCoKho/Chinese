@@ -217,6 +217,20 @@ test('HSK4 submits open writing separately from automatic marks and recognizes i
   assert.match(h.element('practiceFeedback').textContent,/cần tự đối chiếu/);
   assert.doesNotMatch(h.element('practiceFeedback').textContent,/Chính xác/);
 });
+test('Travel lessons, flashcards and listening questions have playable MP3 sources',()=>{
+  const h=harness(),{course,lessons}=require('../scripts/export-travel.cjs').build();
+  h.setData({...data(),courseId:course.id,courses:[course],curriculum:lessons});
+  h.eval('currentDay=60;renderQuiz()');
+  assert.match(h.element('quizQuestions').innerHTML,/assets\/audio\/travel\/[a-f0-9]{8}\.mp3/);
+  for(const {vocab,content} of lessons){
+    const words=vocab.map(v=>v[0]);
+    for(const line of [...words,words.join('，')+'。',...content.dialogue.map(d=>d.zh),
+      ...content.grammar.map(g=>g.example),...content.quiz.filter(q=>q.audio).map(q=>q.audio)]){
+      const clip=h.context.quizClip(line);
+      assert.ok(fs.statSync(path.join(root,'assets/audio/travel',clip)).size>1024,line);
+    }
+  }
+});
 test('HSK6 listening prompts resolve to real clips without showing the transcript',()=>{
   const h=harness(),course=require('../data/hsk6-180.json');
   h.setData({...data(),courseId:course.course.id,courses:[course.course],curriculum:course.lessons});

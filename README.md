@@ -24,7 +24,7 @@ Khóa **HSK6** gồm **180 ngày học tiếp sau HSK5**, bổ sung 1.800 mục 
 
 ## Du lịch
 
-Chọn **Du lịch** để học độc lập trong 60 ngày, mỗi ngày 30 phút. Mỗi chặng có năm tình huống và một buổi nhập vai. Bạn nói lượt 1 và 3, nghe hai lượt còn lại rồi tự xử lý tình huống đã thay đổi. Ngày 60 nối ba cảnh trả phòng, đổi vé tàu và ra sân bay. Phần nói tự đánh giá theo ba tiêu chí trong bài. Phần nghe dùng giọng tiếng Trung của thiết bị.
+Chọn **Du lịch** để học độc lập trong 60 ngày, mỗi ngày 30 phút. Mỗi chặng có năm tình huống và một buổi nhập vai. Bạn nói lượt 1 và 3, nghe hai lượt còn lại rồi tự xử lý tình huống đã thay đổi. Ngày 60 nối ba cảnh trả phòng, đổi vé tàu và ra sân bay. Phần nói tự đánh giá theo ba tiêu chí trong bài. Phần nghe dùng MP3 tổng hợp bằng Microsoft Huihui Desktop, dự phòng bằng giọng thiết bị. Để dựng lại âm thanh, chạy `./scripts/build-travel-audio.ps1` trong PowerShell 7 từ thư mục gốc trên Windows có giọng này và FFmpeg.
 
 Nguồn gồm ba tập 20 ngày trong `data/travel-{a,b,c}.json`, câu nghe hiểu trong `data/travel-listening.json` và câu gợi ý trong `data/travel-speaking.json`. Trường `model` và `line` đánh số lượt thoại từ 1. Chạy `node --test tests/travel.test.cjs` rồi `node scripts/export-travel.cjs <thư-mục-mới>` để xuất giáo trình, JSON và hai bảng TSV không kèm tiêu đề. Đối chiếu mã `du-lich-60` trước khi thêm. Ghi 60 dòng Curriculum vào A:H, kiểm tra nội dung rồi mới thêm một dòng Courses vào A:D. Hai giao diện đọc chung các bảng này.
 

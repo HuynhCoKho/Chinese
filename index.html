@@ -581,6 +581,7 @@ function renderMiniDays(){
   $('miniDays').innerHTML=DATA.curriculum.map(c=>`<div class="day ${done.includes(c.day)?'done':''} ${c.day===currentDay?'current':''}" onclick="openLesson(${c.day})"><b>${c.day}${done.includes(c.day)?' ✓':''}</b></div>`).join('')||'<div class="empty" style="grid-column:1/-1">Chưa có bài học.</div>';
 }
 function showView(name){
+  stopTravelClip();
   if(name!=='quiz')stopQuizAudio();
   if(name==='quiz')renderQuiz();
   if(name==='flashcards')renderFlashcard();
@@ -694,7 +695,23 @@ function prevCard(){const n=flashWords().length;if(n){flashIndex=(flashIndex-1+n
 function speakCurrentCard(){const w=flashWords()[flashIndex];if(w)speakText(w.word)}
 
 /* ===== Giọng nói & hội thoại ===== */
+let travelPlayer=null;
+function stopTravelClip(){
+  if(travelPlayer){travelPlayer.pause();travelPlayer=null}
+}
 function speakText(text){
+  stopTravelClip();
+  if(DATA?.courseId==='du-lich-60'&&DATA.curriculum.some(l=>
+    l.vocab.some(v=>v[0]===text)||l.vocab.map(v=>v[0]).join('，')+'。'===text||
+    l.content?.dialogue?.some(d=>d.zh===text)||l.content?.grammar?.some(g=>g.example===text))){
+    window.speechSynthesis?.cancel();
+    const player=travelPlayer=new Audio('https://huynhcokho.github.io/Chinese/assets/audio/travel/'+quizClip(text));
+    player.play().catch(()=>{if(travelPlayer===player)readAloud(text)});
+    return;
+  }
+  readAloud(text);
+}
+function readAloud(text){
   if(!('speechSynthesis' in window)){toast('Trình duyệt không hỗ trợ đọc văn bản.');return}
   speechSynthesis.cancel();
   const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';u.rate=.78;
@@ -803,8 +820,9 @@ function quizClip(text){
   return (hash>>>0).toString(16).padStart(8,'0')+'.mp3';
 }
 function listenControls(q,i){
-  const clip=quizState.courseId==='hsk6-180'
-    ? `<audio id="clip${i}" controls preload="none" aria-label="Bản nghe câu ${i+1}" src="https://huynhcokho.github.io/Chinese/assets/audio/hsk6/${quizClip(q.audio)}" onplay="clipStarted(${i})" onpause="clipPaused(${i})" onended="clipPaused(${i})" onerror="clipFailed(${i})"></audio>`:'';
+  const folder=quizState.courseId==='hsk6-180'?'hsk6':quizState.courseId==='du-lich-60'?'travel':'';
+  const clip=folder
+    ? `<audio id="clip${i}" controls preload="none" aria-label="Bản nghe câu ${i+1}" src="https://huynhcokho.github.io/Chinese/assets/audio/${folder}/${quizClip(q.audio)}" onplay="clipStarted(${i})" onpause="clipPaused(${i})" onended="clipPaused(${i})" onerror="clipFailed(${i})"></audio>`:'';
   return `<div class="quiz-listen"><button class="btn" type="button" id="listen${i}" onclick="playQuizAudio(${i})">Nghe câu ${i+1}</button>${clip}<span role="status" id="listenStatus${i}"></span></div>`;
 }
 let activeSound=null;
